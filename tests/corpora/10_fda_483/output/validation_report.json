@@ -1,0 +1,44 @@
+{
+  "status": "ok",
+  "documents_validated": 20,
+  "errors": 0,
+  "warnings": 1,
+  "issues": [
+    {
+      "document_id": "483_fei3002806419_2024_08_27_baxter_oncology_gmbh_189489",
+      "check": "observation_count",
+      "level": "warning",
+      "entity": null,
+      "message": "6 OBSERVATION entities but only 5 markers found (OCR may have garbled a marker; check by hand)"
+    },
+    {
+      "document_id": "483_fei3010683157_2015_07_10_sca_pharmaceuticals_llc_88411",
+      "check": "record_date",
+      "level": "info",
+      "entity": "FEI3010683157/2014-03-17..2014-04-01",
+      "message": "RECORD DATE 2015-07-10 is not the printed issue date 2014-04-01; observation keys and timelines use the printed date"
+    },
+    {
+      "document_id": "483_fei3010683157_2018_01_08_sca_pharmaceuticals_llc_109984",
+      "check": "record_date",
+      "level": "info",
+      "entity": "FEI3010683157/2017-09-25..2017-09-29",
+      "message": "RECORD DATE 2018-01-08 is not the printed issue date 2017-09-29; observation keys and timelines use the printed date"
+    },
+    {
+      "document_id": "483_fei3013736415_2018_04_09_sca_pharmaceuticals_llc_112499",
+      "check": "record_date",
+      "level": "info",
+      "entity": "FEI3013736415/2018-02-12..2018-03-05",
+      "message": "RECORD DATE 2018-04-09 is not the printed issue date 2018-03-05; observation keys and timelines use the printed date"
+    },
+    {
+      "document_id": "483_fei3013736415_2018_10_24_sca_pharmaceuticals_llc_112089",
+      "check": "record_date",
+      "level": "info",
+      "entity": "FEI3013736415/2018-02-12..2018-03-05",
+      "message": "RECORD DATE 2018-10-24 is not the printed issue date 2018-03-05; observation keys and timelines use the printed date"
+    }
+  ],
+  "read_errors": []
+}

@@ -1,0 +1,1043 @@
+{
+  "document_id": "483_fei3010683157_2019_11_07_sca_pharmaceuticals_inc_133949",
+  "document_path": "",
+  "chunks_processed": 1,
+  "entities": [
+    {
+      "name": "SCA Pharmaceuticals (FEI 3010683157)",
+      "entity_type": "ESTABLISHMENT",
+      "attributes": {
+        "fei": "3010683157",
+        "firm_name_printed": "SCA Pharmaceuticals, Inc.",
+        "address": "8821 Knoedl Ct",
+        "city": "Little Rock",
+        "state": "AR",
+        "zip": "72205-4600",
+        "country": "USA",
+        "establishment_type": "Outsourcing Facility"
+      },
+      "confidence": 0.98,
+      "context": "SCA Phannaceuticals, Inc.                                                              8821 Knoedl Ct."
+    },
+    {
+      "name": "FEI3010683157/2019-10-28..2019-11-07",
+      "entity_type": "INSPECTION",
+      "attributes": {
+        "start_date": "2019-10-28",
+        "end_date": "2019-11-07",
+        "issue_date": "2019-11-07",
+        "district": "Dallas, TX",
+        "observation_count": 6,
+        "record_type": "483",
+        "record_date": "2019-11-07"
+      },
+      "confidence": 0.97,
+      "context": "10/28/2019-11/7/2019*"
+    },
+    {
+      "name": "James Boyer",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_official",
+        "title": "Chief Executive Officer",
+        "name_printed": "James M. Boyer"
+      },
+      "confidence": 0.95,
+      "context": "TO: James M. Boyer, Chief Executive Officer"
+    },
+    {
+      "name": "Claire Minden",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "investigator",
+        "title": "Investigator",
+        "name_printed": "Claire M. Minden"
+      },
+      "confidence": 0.95,
+      "context": "Claire M. Minden, Investigator"
+    },
+    {
+      "name": "FEI3010683157/2019-11-07/OBS1",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "1",
+        "headline": "Each batch of drug product required to be free of objectionable microorganisms is not tested through appropriate laboratory testing",
+        "evidence_summary": "The firm's sterility test method allows (redacted) testing that is not equivalent to USP <71>.",
+        "record_type": "483",
+        "redacted": true,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "Each batch of chug product required to be free of objectionable microorganisms is not tested through"
+    },
+    {
+      "name": "Each batch of drug product required to be free of objectionable microorganisms is not tested through appropriate laboratory testing",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Each batch of chug product required to be free of objectionable microorganisms is not tested through appropriate laborato1y testing."
+      },
+      "confidence": 0.95,
+      "context": "Each batch of chug product required to be free of objectionable microorganisms is not tested through"
+    },
+    {
+      "name": "21 CFR 211.165(b)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.87,
+      "context": "Each batch of chug product required to be free of objectionable microorganisms is not tested through"
+    },
+    {
+      "name": "Laboratory Control System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.87,
+      "context": "Each batch of chug product required to be free of objectionable microorganisms is not tested through"
+    },
+    {
+      "name": "Sterility and Endotoxin Testing",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.88,
+      "context": "testing which is not equivalent to USP <71>."
+    },
+    {
+      "name": "Method Validation",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.65,
+      "context": "testing which is not equivalent to USP <71>."
+    },
+    {
+      "name": "Sterility test method",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "Specifically, your method allows for[(o) (4)"
+    },
+    {
+      "name": "FEI3010683157/2019-11-07/OBS2",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "2",
+        "headline": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has already been distributed",
+        "evidence_summary": "After a confirmed potency failure of Vasopressin 0.4 units/mL at the 50-day BUD timepoint (notified 4/5/2019), the firm kept a 90-day BUD until 5/7/2019 and did not notify customers of distributed lots; the complaint procedure does not say when retain samples are tested or inspected (complaints CUS 19-020-LR etc.).",
+        "record_type": "483",
+        "redacted": true,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "There is a failure to thoroughly review any unexplained discrepan cy an d the fa ilure of a batch or any of its"
+    },
+    {
+      "name": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "There is a failure to thoroughly review any unexplained discrepan cy an d the fa ilure of a batch or any of its components to meet any of its specifications whether or not the batch has been ah-eady distributed."
+      },
+      "confidence": 0.95,
+      "context": "There is a failure to thoroughly review any unexplained discrepan cy an d the fa ilure of a batch or any of its"
+    },
+    {
+      "name": "21 CFR 211.192",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.85,
+      "context": "There is a failure to thoroughly review any unexplained discrepan cy an d the fa ilure of a batch or any of its"
+    },
+    {
+      "name": "Quality System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "There is a failure to thoroughly review any unexplained discrepan cy an d the fa ilure of a batch or any of its"
+    },
+    {
+      "name": "Investigations and OOS",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.88,
+      "context": "Specifically, on April 5, 2019, you were notified of a confumed potency failure for Vasopressin 0.4 units/ml in"
+    },
+    {
+      "name": "Stability Program",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.7,
+      "context": "You assigned a 90-day BUD until May 7, 2019 when you changed the BUD to 50 days. You did not notify your"
+    },
+    {
+      "name": "Complaint Handling",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.75,
+      "context": "In addition, your complaint procedure does not specifically include directions when a reserve/retain sample will"
+    },
+    {
+      "name": "Vasopressin 0.4 units/mL in 0.9% Sodium Chloride bag",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "vasopressin",
+        "strength": "0.4 units/mL",
+        "dosage_form": "bag",
+        "name_printed": "Vasopressin 0.4 units/ml in 0.9% NaCl ~ bag",
+        "redacted": true,
+        "product_type": "drug"
+      },
+      "confidence": 0.88,
+      "context": "Specifically, on April 5, 2019, you were notified of a confumed potency failure for Vasopressin 0.4 units/ml in"
+    },
+    {
+      "name": "Complaint handling procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "In addition, your complaint procedure does not specifically include directions when a reserve/retain sample will"
+    },
+    {
+      "name": "Complaint record",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "CUS 19-020-LR, CUS 19-058-LR, CUS 10-059-LR, CUS 19-060-LR, CUS 19-069-LR, CUS 19-079-LR, CUS 19-094-LR"
+      },
+      "confidence": 0.85,
+      "context": "be tested or visually inspected as part of the complaint investigation as evidenced by CUS 19-020-LR, CUS 19-"
+    },
+    {
+      "name": "Stability study",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "note": "contract laboratory beyond-use-date potency testing"
+      },
+      "confidence": 0.65,
+      "context": "0.9% NaCl ~        bag at the 50-day timepoint for beyond use dating (BUD) by your contract testing laborato1y."
+    },
+    {
+      "name": "FEI3010683157/2019-11-07/OBS3",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "3",
+        "headline": "Appropriate controls are not exercised over computers or related systems to assure that changes in master production and control records or other records are instituted only by authorized personnel",
+        "evidence_summary": "No audit trail review of the Scan RDI sterility-analysis system has ever been performed since 2013 and there is no procedure for one; an employee performing most scans signs in with Administrator access.",
+        "record_type": "483",
+        "redacted": false,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "Appropriate controls are not exercised over computers or related systems to assure that changes in master"
+    },
+    {
+      "name": "Appropriate controls are not exercised over computers or related systems to assure that changes in master production and control records or other records are instituted only by authorized personnel",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Appropriate controls are not exercised over computers or related systems to assure that changes in master production an d control records or other records are instituted only by authorized personnel."
+      },
+      "confidence": 0.95,
+      "context": "Appropriate controls are not exercised over computers or related systems to assure that changes in master"
+    },
+    {
+      "name": "21 CFR 211.68(b)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.87,
+      "context": "Appropriate controls are not exercised over computers or related systems to assure that changes in master"
+    },
+    {
+      "name": "Facilities and Equipment System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.87,
+      "context": "Appropriate controls are not exercised over computers or related systems to assure that changes in master"
+    },
+    {
+      "name": "Data Integrity",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Specifically, you have never conducted an audit trail review of the SCAN RDI system since you began using it in"
+    },
+    {
+      "name": "Computerized Systems",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.88,
+      "context": "employee who perfonns most of the scanning for the sterility analysis signs in with her Administrator access to"
+    },
+    {
+      "name": "Scan RDI",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "kind": "computerized system"
+      },
+      "confidence": 0.92,
+      "context": "Specifically, you have never conducted an audit trail review of the SCAN RDI system since you began using it in"
+    },
+    {
+      "name": "Audit trail",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Specifically, you have never conducted an audit trail review of the SCAN RDI system since you began using it in"
+    },
+    {
+      "name": "Audit trail review procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "missing": true
+      },
+      "confidence": 0.85,
+      "context": "2013 for sterility analysis nor do you have a procedure for conducting an audit trail review. Additionally, an"
+    },
+    {
+      "name": "FEI3010683157/2019-11-07/OBS4",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "4",
+        "headline": "The results of the examination of the packaged and labeled products were not documented in the batch production or control records",
+        "evidence_summary": "During visual inspection, rejects from the 100% inspection and the AQL inspection were placed in the same bin, preventing accurate batch-record data; counting both as 100% rejects could let a failing lot pass.",
+        "record_type": "483",
+        "redacted": true,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "The results of the examination of the packaged and labeled products were not documented in the batch production"
+    },
+    {
+      "name": "The results of the examination of the packaged and labeled products were not documented in the batch production or control records",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "The results of the examination of the packaged and labeled products were not documented in the batch production or control records."
+      },
+      "confidence": 0.95,
+      "context": "The results of the examination of the packaged and labeled products were not documented in the batch production"
+    },
+    {
+      "name": "21 CFR 211.134(c)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.87,
+      "context": "The results of the examination of the packaged and labeled products were not documented in the batch production"
+    },
+    {
+      "name": "Packaging and Labeling System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.87,
+      "context": "The results of the examination of the packaged and labeled products were not documented in the batch production"
+    },
+    {
+      "name": "Batch Records",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "placed in the same bin, thus not allowing for accurate data to be entered in the batch records to determine if both"
+    },
+    {
+      "name": "Release Testing",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.6,
+      "context": "Specifically, I observed during the visual inspection by employees rejects from the 100% and the AQL were"
+    },
+    {
+      "name": "Batch production record",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "placed in the same bin, thus not allowing for accurate data to be entered in the batch records to determine if both"
+    },
+    {
+      "name": "Visual inspection procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "COM-013-LR"
+      },
+      "confidence": 0.85,
+      "context": "passed your specification for visual inspection as defined in SOP COM-013-LR. For the AQL, critical defect limit"
+    },
+    {
+      "name": "FEI3010683157/2019-11-07/OBS5",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "5",
+        "headline": "You compound drugs that are essentially a copy of one or more approved drugs within the meaning of sections 503B(a)(5) and 503B(d)(2)",
+        "evidence_summary": "The firm compounds products identical or nearly identical to approved drugs not on the shortage list, or containing a bulk substance in an approved drug without a prescriber-determined clinical difference (e.g. succinylcholine, glycopyrrolate, fentanyl, phenylephrine injections).",
+        "sub_items": "a, b",
+        "record_type": "483",
+        "redacted": false,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "You compound diugs that are essentially a copy of one or more approved diugs within the meaning of sections"
+    },
+    {
+      "name": "You compound drugs that are essentially a copy of one or more approved drugs",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "You compound diugs that are essentially a copy of one or more approved diugs within the meaning of sections 503B(a)(5) and 503B(d)(2)."
+      },
+      "confidence": 0.95,
+      "context": "You compound diugs that are essentially a copy of one or more approved diugs within the meaning of sections"
+    },
+    {
+      "name": "FD&C Act 503B(a)(5)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "stated",
+        "part": "FD&C Act"
+      },
+      "confidence": 0.93,
+      "context": "503B(a)(5) and 503B(d)(2)."
+    },
+    {
+      "name": "FD&C Act 503B(d)(2)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "stated",
+        "part": "FD&C Act"
+      },
+      "confidence": 0.93,
+      "context": "503B(a)(5) and 503B(d)(2)."
+    },
+    {
+      "name": "Compounding Eligibility",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.93,
+      "context": "Examples of compounded chug products that are essentially a copy of one or more approved chugs include;"
+    },
+    {
+      "name": "Succinylcholine 20 mg/mL injection",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "succinylcholine",
+        "strength": "20 mg/mL",
+        "dosage_form": "injection",
+        "product_type": "drug"
+      },
+      "confidence": 0.9,
+      "context": "\u2022 Succinylcholine 20 mg/ml injection"
+    },
+    {
+      "name": "Glycopyrrolate 0.2 mg/mL injection",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "glycopyrrolate",
+        "strength": "0.2 mg/mL",
+        "dosage_form": "injection",
+        "name_printed": "Glycopynolate 0.2 mg/ml injection",
+        "product_type": "drug"
+      },
+      "confidence": 0.9,
+      "context": "\u2022 Glycopynolate 0.2 mg/ml injection"
+    },
+    {
+      "name": "Fentanyl 50 mcg/mL injection",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "fentanyl",
+        "strength": "50 mcg/mL",
+        "dosage_form": "injection",
+        "product_type": "drug"
+      },
+      "confidence": 0.9,
+      "context": "\u2022 Fentanyl 50 mcg/ml injection and"
+    },
+    {
+      "name": "Phenylephrine 0.2 mg/mL injection",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "phenylephrine",
+        "strength": "0.2 mg/mL",
+        "dosage_form": "injection",
+        "product_type": "drug"
+      },
+      "confidence": 0.9,
+      "context": "\u2022 Phenylephrine 0.2 mg/ml, and 0.8 mg/ml injection."
+    },
+    {
+      "name": "Phenylephrine 0.8 mg/mL injection",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "phenylephrine",
+        "strength": "0.8 mg/mL",
+        "dosage_form": "injection",
+        "product_type": "drug"
+      },
+      "confidence": 0.9,
+      "context": "\u2022 Phenylephrine 0.2 mg/ml, and 0.8 mg/ml injection."
+    },
+    {
+      "name": "FEI3010683157/2019-11-07/OBS6",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "6",
+        "headline": "Employees engaged in the processing of a drug product lack the training required to perform their assigned functions",
+        "evidence_summary": "Employees performing Scan RDI sterility analysis are two months late for recertification and continue to run sterility analyses.",
+        "record_type": "483",
+        "redacted": true,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "Employees engaged in the processing of a chug product lack the training required to perfo1m their assigned"
+    },
+    {
+      "name": "Employees engaged in the manufacture and processing of a drug product lack the training required to perform their assigned functions",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Employees engaged in the processing of a chug product lack the training required to perfo1m their assigned functions."
+      },
+      "confidence": 0.95,
+      "context": "Employees engaged in the processing of a chug product lack the training required to perfo1m their assigned"
+    },
+    {
+      "name": "21 CFR 211.25(a)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.85,
+      "context": "Employees engaged in the processing of a chug product lack the training required to perfo1m their assigned"
+    },
+    {
+      "name": "Training",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.92,
+      "context": "Specifically, employees responsible for the sterility analysis by Scan RDI are two months late in their[(l5) (4 ~"
+    },
+    {
+      "name": "Training record",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "note": "analyst recertification"
+      },
+      "confidence": 0.6,
+      "context": "rece1i ification and continue to process sterility analysis using Scan RDI."
+    }
+  ],
+  "relations": [
+    {
+      "relation_type": "HAS_INSPECTION",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "FEI3010683157/2019-10-28..2019-11-07",
+      "confidence": 0.98,
+      "evidence": "10/28/2019-11/7/2019*"
+    },
+    {
+      "relation_type": "RECEIVES_REPORT",
+      "source_entity": "James Boyer",
+      "target_entity": "FEI3010683157/2019-10-28..2019-11-07",
+      "confidence": 0.95,
+      "evidence": "TO: James M. Boyer, Chief Executive Officer"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "James Boyer",
+      "confidence": 0.93,
+      "evidence": "TO: James M. Boyer, Chief Executive Officer"
+    },
+    {
+      "relation_type": "INSPECTS",
+      "source_entity": "Claire Minden",
+      "target_entity": "FEI3010683157/2019-10-28..2019-11-07",
+      "confidence": 0.95,
+      "evidence": "Claire M. Minden, Investigator"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3010683157/2019-10-28..2019-11-07",
+      "target_entity": "FEI3010683157/2019-11-07/OBS1",
+      "confidence": 0.98,
+      "evidence": "Each batch of chug product required to be free of objectionable microorganisms is not tested through"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3010683157/2019-11-07/OBS1",
+      "target_entity": "Each batch of drug product required to be free of objectionable microorganisms is not tested through appropriate laboratory testing",
+      "confidence": 0.95,
+      "evidence": "Each batch of chug product required to be free of objectionable microorganisms is not tested through"
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3010683157/2019-11-07/OBS1",
+      "target_entity": "21 CFR 211.165(b)",
+      "confidence": 0.87,
+      "evidence": "Each batch of chug product required to be free of objectionable microorganisms is not tested through",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Each batch of drug product required to be free of objectionable microorganisms is not tested through appropriate laboratory testing",
+      "target_entity": "21 CFR 211.165(b)",
+      "confidence": 0.87,
+      "evidence": "Each batch of chug product required to be free of objectionable microorganisms is not tested through"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3010683157/2019-11-07/OBS1",
+      "target_entity": "Laboratory Control System",
+      "confidence": 0.87,
+      "evidence": "Each batch of chug product required to be free of objectionable microorganisms is not tested through"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2019-11-07/OBS1",
+      "target_entity": "Sterility and Endotoxin Testing",
+      "confidence": 0.88,
+      "evidence": "testing which is not equivalent to USP <71>."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2019-11-07/OBS1",
+      "target_entity": "Method Validation",
+      "confidence": 0.65,
+      "evidence": "testing which is not equivalent to USP <71>."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2019-11-07/OBS1",
+      "target_entity": "Sterility test method",
+      "confidence": 0.8,
+      "evidence": "Specifically, your method allows for[(o) (4)"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3010683157/2019-10-28..2019-11-07",
+      "target_entity": "FEI3010683157/2019-11-07/OBS2",
+      "confidence": 0.98,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepan cy an d the fa ilure of a batch or any of its"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3010683157/2019-11-07/OBS2",
+      "target_entity": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed",
+      "confidence": 0.95,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepan cy an d the fa ilure of a batch or any of its"
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3010683157/2019-11-07/OBS2",
+      "target_entity": "21 CFR 211.192",
+      "confidence": 0.85,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepan cy an d the fa ilure of a batch or any of its",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed",
+      "target_entity": "21 CFR 211.192",
+      "confidence": 0.85,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepan cy an d the fa ilure of a batch or any of its"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3010683157/2019-11-07/OBS2",
+      "target_entity": "Quality System",
+      "confidence": 0.85,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepan cy an d the fa ilure of a batch or any of its"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2019-11-07/OBS2",
+      "target_entity": "Investigations and OOS",
+      "confidence": 0.88,
+      "evidence": "Specifically, on April 5, 2019, you were notified of a confumed potency failure for Vasopressin 0.4 units/ml in"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2019-11-07/OBS2",
+      "target_entity": "Stability Program",
+      "confidence": 0.7,
+      "evidence": "You assigned a 90-day BUD until May 7, 2019 when you changed the BUD to 50 days. You did not notify your"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2019-11-07/OBS2",
+      "target_entity": "Complaint Handling",
+      "confidence": 0.75,
+      "evidence": "In addition, your complaint procedure does not specifically include directions when a reserve/retain sample will"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2019-11-07/OBS2",
+      "target_entity": "Vasopressin 0.4 units/mL in 0.9% Sodium Chloride bag",
+      "confidence": 0.88,
+      "evidence": "Specifically, on April 5, 2019, you were notified of a confumed potency failure for Vasopressin 0.4 units/ml in"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Vasopressin 0.4 units/mL in 0.9% Sodium Chloride bag",
+      "confidence": 0.88,
+      "evidence": "Specifically, on April 5, 2019, you were notified of a confumed potency failure for Vasopressin 0.4 units/ml in"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2019-11-07/OBS2",
+      "target_entity": "Complaint handling procedure",
+      "confidence": 0.85,
+      "evidence": "In addition, your complaint procedure does not specifically include directions when a reserve/retain sample will"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2019-11-07/OBS2",
+      "target_entity": "Complaint record",
+      "confidence": 0.85,
+      "evidence": "be tested or visually inspected as part of the complaint investigation as evidenced by CUS 19-020-LR, CUS 19-"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2019-11-07/OBS2",
+      "target_entity": "Stability study",
+      "confidence": 0.65,
+      "evidence": "0.9% NaCl ~        bag at the 50-day timepoint for beyond use dating (BUD) by your contract testing laborato1y."
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3010683157/2019-10-28..2019-11-07",
+      "target_entity": "FEI3010683157/2019-11-07/OBS3",
+      "confidence": 0.98,
+      "evidence": "Appropriate controls are not exercised over computers or related systems to assure that changes in master"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3010683157/2019-11-07/OBS3",
+      "target_entity": "Appropriate controls are not exercised over computers or related systems to assure that changes in master production and control records or other records are instituted only by authorized personnel",
+      "confidence": 0.95,
+      "evidence": "Appropriate controls are not exercised over computers or related systems to assure that changes in master"
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3010683157/2019-11-07/OBS3",
+      "target_entity": "21 CFR 211.68(b)",
+      "confidence": 0.87,
+      "evidence": "Appropriate controls are not exercised over computers or related systems to assure that changes in master",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Appropriate controls are not exercised over computers or related systems to assure that changes in master production and control records or other records are instituted only by authorized personnel",
+      "target_entity": "21 CFR 211.68(b)",
+      "confidence": 0.87,
+      "evidence": "Appropriate controls are not exercised over computers or related systems to assure that changes in master"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3010683157/2019-11-07/OBS3",
+      "target_entity": "Facilities and Equipment System",
+      "confidence": 0.87,
+      "evidence": "Appropriate controls are not exercised over computers or related systems to assure that changes in master"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2019-11-07/OBS3",
+      "target_entity": "Data Integrity",
+      "confidence": 0.9,
+      "evidence": "Specifically, you have never conducted an audit trail review of the SCAN RDI system since you began using it in"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2019-11-07/OBS3",
+      "target_entity": "Computerized Systems",
+      "confidence": 0.88,
+      "evidence": "employee who perfonns most of the scanning for the sterility analysis signs in with her Administrator access to"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2019-11-07/OBS3",
+      "target_entity": "Scan RDI",
+      "confidence": 0.92,
+      "evidence": "Specifically, you have never conducted an audit trail review of the SCAN RDI system since you began using it in"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2019-11-07/OBS3",
+      "target_entity": "Audit trail",
+      "confidence": 0.9,
+      "evidence": "Specifically, you have never conducted an audit trail review of the SCAN RDI system since you began using it in"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2019-11-07/OBS3",
+      "target_entity": "Audit trail review procedure",
+      "confidence": 0.85,
+      "evidence": "2013 for sterility analysis nor do you have a procedure for conducting an audit trail review. Additionally, an"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3010683157/2019-10-28..2019-11-07",
+      "target_entity": "FEI3010683157/2019-11-07/OBS4",
+      "confidence": 0.98,
+      "evidence": "The results of the examination of the packaged and labeled products were not documented in the batch production"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3010683157/2019-11-07/OBS4",
+      "target_entity": "The results of the examination of the packaged and labeled products were not documented in the batch production or control records",
+      "confidence": 0.95,
+      "evidence": "The results of the examination of the packaged and labeled products were not documented in the batch production"
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3010683157/2019-11-07/OBS4",
+      "target_entity": "21 CFR 211.134(c)",
+      "confidence": 0.87,
+      "evidence": "The results of the examination of the packaged and labeled products were not documented in the batch production",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "The results of the examination of the packaged and labeled products were not documented in the batch production or control records",
+      "target_entity": "21 CFR 211.134(c)",
+      "confidence": 0.87,
+      "evidence": "The results of the examination of the packaged and labeled products were not documented in the batch production"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3010683157/2019-11-07/OBS4",
+      "target_entity": "Packaging and Labeling System",
+      "confidence": 0.87,
+      "evidence": "The results of the examination of the packaged and labeled products were not documented in the batch production"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2019-11-07/OBS4",
+      "target_entity": "Batch Records",
+      "confidence": 0.85,
+      "evidence": "placed in the same bin, thus not allowing for accurate data to be entered in the batch records to determine if both"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2019-11-07/OBS4",
+      "target_entity": "Release Testing",
+      "confidence": 0.6,
+      "evidence": "Specifically, I observed during the visual inspection by employees rejects from the 100% and the AQL were"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2019-11-07/OBS4",
+      "target_entity": "Batch production record",
+      "confidence": 0.85,
+      "evidence": "placed in the same bin, thus not allowing for accurate data to be entered in the batch records to determine if both"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2019-11-07/OBS4",
+      "target_entity": "Visual inspection procedure",
+      "confidence": 0.85,
+      "evidence": "passed your specification for visual inspection as defined in SOP COM-013-LR. For the AQL, critical defect limit"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3010683157/2019-10-28..2019-11-07",
+      "target_entity": "FEI3010683157/2019-11-07/OBS5",
+      "confidence": 0.98,
+      "evidence": "You compound diugs that are essentially a copy of one or more approved diugs within the meaning of sections"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3010683157/2019-11-07/OBS5",
+      "target_entity": "You compound drugs that are essentially a copy of one or more approved drugs",
+      "confidence": 0.95,
+      "evidence": "You compound diugs that are essentially a copy of one or more approved diugs within the meaning of sections"
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3010683157/2019-11-07/OBS5",
+      "target_entity": "FD&C Act 503B(a)(5)",
+      "confidence": 0.93,
+      "evidence": "503B(a)(5) and 503B(d)(2).",
+      "attributes": {
+        "basis": "stated"
+      }
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3010683157/2019-11-07/OBS5",
+      "target_entity": "FD&C Act 503B(d)(2)",
+      "confidence": 0.93,
+      "evidence": "503B(a)(5) and 503B(d)(2).",
+      "attributes": {
+        "basis": "stated"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "You compound drugs that are essentially a copy of one or more approved drugs",
+      "target_entity": "FD&C Act 503B(a)(5)",
+      "confidence": 0.88,
+      "evidence": "You compound diugs that are essentially a copy of one or more approved diugs within the meaning of sections"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3010683157/2019-11-07/OBS5",
+      "target_entity": "Quality System",
+      "confidence": 0.75,
+      "evidence": "You compound diugs that are essentially a copy of one or more approved diugs within the meaning of sections"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2019-11-07/OBS5",
+      "target_entity": "Compounding Eligibility",
+      "confidence": 0.93,
+      "evidence": "Examples of compounded chug products that are essentially a copy of one or more approved chugs include;"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2019-11-07/OBS5",
+      "target_entity": "Succinylcholine 20 mg/mL injection",
+      "confidence": 0.9,
+      "evidence": "\u2022 Succinylcholine 20 mg/ml injection"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Succinylcholine 20 mg/mL injection",
+      "confidence": 0.9,
+      "evidence": "\u2022 Succinylcholine 20 mg/ml injection"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2019-11-07/OBS5",
+      "target_entity": "Glycopyrrolate 0.2 mg/mL injection",
+      "confidence": 0.9,
+      "evidence": "\u2022 Glycopynolate 0.2 mg/ml injection"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Glycopyrrolate 0.2 mg/mL injection",
+      "confidence": 0.9,
+      "evidence": "\u2022 Glycopynolate 0.2 mg/ml injection"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2019-11-07/OBS5",
+      "target_entity": "Fentanyl 50 mcg/mL injection",
+      "confidence": 0.9,
+      "evidence": "\u2022 Fentanyl 50 mcg/ml injection and"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Fentanyl 50 mcg/mL injection",
+      "confidence": 0.9,
+      "evidence": "\u2022 Fentanyl 50 mcg/ml injection and"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2019-11-07/OBS5",
+      "target_entity": "Phenylephrine 0.2 mg/mL injection",
+      "confidence": 0.9,
+      "evidence": "\u2022 Phenylephrine 0.2 mg/ml, and 0.8 mg/ml injection."
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Phenylephrine 0.2 mg/mL injection",
+      "confidence": 0.9,
+      "evidence": "\u2022 Phenylephrine 0.2 mg/ml, and 0.8 mg/ml injection."
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2019-11-07/OBS5",
+      "target_entity": "Phenylephrine 0.8 mg/mL injection",
+      "confidence": 0.9,
+      "evidence": "\u2022 Phenylephrine 0.2 mg/ml, and 0.8 mg/ml injection."
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Phenylephrine 0.8 mg/mL injection",
+      "confidence": 0.9,
+      "evidence": "\u2022 Phenylephrine 0.2 mg/ml, and 0.8 mg/ml injection."
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3010683157/2019-10-28..2019-11-07",
+      "target_entity": "FEI3010683157/2019-11-07/OBS6",
+      "confidence": 0.98,
+      "evidence": "Employees engaged in the processing of a chug product lack the training required to perfo1m their assigned"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3010683157/2019-11-07/OBS6",
+      "target_entity": "Employees engaged in the manufacture and processing of a drug product lack the training required to perform their assigned functions",
+      "confidence": 0.95,
+      "evidence": "Employees engaged in the processing of a chug product lack the training required to perfo1m their assigned"
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3010683157/2019-11-07/OBS6",
+      "target_entity": "21 CFR 211.25(a)",
+      "confidence": 0.85,
+      "evidence": "Employees engaged in the processing of a chug product lack the training required to perfo1m their assigned",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Employees engaged in the manufacture and processing of a drug product lack the training required to perform their assigned functions",
+      "target_entity": "21 CFR 211.25(a)",
+      "confidence": 0.85,
+      "evidence": "Employees engaged in the processing of a chug product lack the training required to perfo1m their assigned"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3010683157/2019-11-07/OBS6",
+      "target_entity": "Quality System",
+      "confidence": 0.85,
+      "evidence": "Employees engaged in the processing of a chug product lack the training required to perfo1m their assigned"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2019-11-07/OBS6",
+      "target_entity": "Training",
+      "confidence": 0.92,
+      "evidence": "Specifically, employees responsible for the sterility analysis by Scan RDI are two months late in their[(l5) (4 ~"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2019-11-07/OBS6",
+      "target_entity": "Scan RDI",
+      "confidence": 0.85,
+      "evidence": "Specifically, employees responsible for the sterility analysis by Scan RDI are two months late in their[(l5) (4 ~"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2019-11-07/OBS6",
+      "target_entity": "Training record",
+      "confidence": 0.6,
+      "evidence": "rece1i ification and continue to process sterility analysis using Scan RDI."
+    }
+  ],
+  "cost_usd": 0,
+  "model_used": "claude-subagent",
+  "domain_name": "fda-483",
+  "chunk_size": 0,
+  "extracted_at": "2026-12-01T22:21:20.406242+00:00",
+  "error": null
+}

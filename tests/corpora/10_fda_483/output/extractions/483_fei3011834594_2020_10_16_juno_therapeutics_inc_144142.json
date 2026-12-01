@@ -1,0 +1,973 @@
+{
+  "document_id": "483_fei3011834594_2020_10_16_juno_therapeutics_inc_144142",
+  "document_path": "",
+  "chunks_processed": 1,
+  "entities": [
+    {
+      "name": "Juno Therapeutics (FEI 3011834594)",
+      "entity_type": "ESTABLISHMENT",
+      "attributes": {
+        "fei": "3011834594",
+        "firm_name_printed": "Juno Therapeutics, lnc.; Juno Therapeutics, Inc.",
+        "address": "1522 217th Pl. SE",
+        "city": "Bothell",
+        "state": "WA",
+        "zip": "98021",
+        "country": "USA",
+        "establishment_type": "CAR-T Cell Therapy Manufacturer"
+      },
+      "confidence": 0.98,
+      "context": "Juno Therapeutics, Inc.                                            1522 217th Pl. SE"
+    },
+    {
+      "name": "FEI3011834594/2020-10-07..2020-10-16",
+      "entity_type": "INSPECTION",
+      "attributes": {
+        "start_date": "2020-10-07",
+        "end_date": "2020-10-16",
+        "issue_date": "2020-10-16",
+        "district": "FDA/CBER/OCBQ/Division of Manufacturing and Product Quality, Silver Spring, MD",
+        "observation_count": 6,
+        "record_type": "483",
+        "record_date": "2020-10-16"
+      },
+      "confidence": 0.96,
+      "context": "FDA/CBER/OCBQ/Division of Manufacturing and Product Quality                                     10/7-16/2020"
+    },
+    {
+      "name": "Snehal Patel",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_official",
+        "title": "Vice President, Site Head Bothell",
+        "name_printed": "Mr. Snehal Patel"
+      },
+      "confidence": 0.97,
+      "context": "TO: Mr. Snehal Patel , Vice President, Site Head Bothell"
+    },
+    {
+      "name": "Prabhu Raju",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "investigator",
+        "title": "Investigator",
+        "name_printed": "Prabhu P. Raju"
+      },
+      "confidence": 0.97,
+      "context": "Prabhu P. Raju, Investigator"
+    },
+    {
+      "name": "Eileen Liu",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "investigator",
+        "title": "Investigator",
+        "name_printed": "Eileen Liu"
+      },
+      "confidence": 0.97,
+      "context": "Eileen Liu, Investigator"
+    },
+    {
+      "name": "Jay Eltermann",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "fda_official",
+        "name_printed": "Jay Eltermann"
+      },
+      "confidence": 0.85,
+      "context": "Attention: Jay Eltermann, Building 71 , Room 6038"
+    },
+    {
+      "name": "FEI3011834594/2020-10-16/OBS1",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "1",
+        "record_type": "483",
+        "redacted": true,
+        "hedged": false,
+        "repeat_flag": false,
+        "headline": "There is a failure to thoroughly review any unexplained discrepancy, the failure of a batch or any of its components to meet any of its specifications, whether or not the batch has been already distributed",
+        "evidence_summary": "Critical deviation DEV-2019-03442 (created 10Dec2019) had deficient root cause, impact analysis and corrective actions: vendor CoA reliability for supplied lots was not established, the clinical impact analysis omitted adverse events of treated patients, no CAPA with effectiveness checks was opened for the conflict between contract-lab OOS results and vendor CoA negative results, and no vendor OOS investigation was obtained per the Global Deviation SOP.",
+        "sub_items": "a, b, c, d"
+      },
+      "confidence": 0.97,
+      "context": "] .There is a failure to thoroughly review any unexplained discrepancy, the failure of a batch or any of its\ncomponents to meet any of its specifications, whether or not the batch has been already distributed."
+    },
+    {
+      "name": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "There is a failure to thoroughly review any unexplained discrepancy, the failure of a batch or any of its components to meet any of its specifications, whether or not the batch has been already distributed."
+      },
+      "confidence": 0.95,
+      "context": "There is a failure to thoroughly review any unexplained discrepancy, the failure of a batch or any of its components to meet any of its specifications, whether or not the batch has been already distributed."
+    },
+    {
+      "name": "21 CFR 211.192",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.87,
+      "context": "There is a failure to thoroughly review any unexplained discrepancy, the failure of a batch or any of its components to meet any of its specifications, whether or not the batch has been already distributed."
+    },
+    {
+      "name": "Quality System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Quality System"
+    },
+    {
+      "name": "Investigations and OOS",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Investigations and OOS"
+    },
+    {
+      "name": "CAPA Effectiveness",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "CAPA Effectiveness"
+    },
+    {
+      "name": "Supplier Control",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Supplier Control"
+    },
+    {
+      "name": "Deviation report",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "DEV-2019-03442, DEV-2020-02527, DEV-2020-02599, DEV-2020-02726"
+      },
+      "confidence": 0.95,
+      "context": "DEV-2019-03442 (Critical Classification), created on I 0Dec2019, reported a [REDACTED-b4]"
+    },
+    {
+      "name": "Certificate of analysis",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "a) The reliability of CoA from the vendor supplying [REDACTED-b4]                Lots was not established"
+    },
+    {
+      "name": "Clinical impact analysis",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.88,
+      "context": "The clinical impact analysis did not include an assessment of\nadverse events for patients treated with -[REDACTED-b4]"
+    },
+    {
+      "name": "CAPA procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "SOP-001151, SOP-00151",
+        "title": "Global CAPA Management"
+      },
+      "confidence": 0.92,
+      "context": "A CAPA with Effectiveness Checks, per SOP-001151 , Global CAPA Management, dated 17Dec2018, was not\nopened specifically for DEV-2019-03442"
+    },
+    {
+      "name": "OOS investigation",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "redacted": true
+      },
+      "confidence": 0.88,
+      "context": "The contract test lab. that repo1ted the positiv~[REDACTED-b4] result conducted an OOS Investigation (Record ID:\n - (4) dated 07NOV2019)"
+    },
+    {
+      "name": "Deviation procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "SOP-001145",
+        "title": "Global Deviation SOP"
+      },
+      "confidence": 0.92,
+      "context": "Attachment C\n (GMP Material Supplier Jnvestigations) of the Global Deviation SOP, SOP-001145 , dated 07Jun2019"
+    },
+    {
+      "name": "QC laboratory",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "area": "QC/Microbiology"
+      },
+      "confidence": 0.6,
+      "context": "the cleaning of QC/Microbiology locations where (-b) (4)\n Juno Lot -[REDACTED-b4] was used."
+    },
+    {
+      "name": "FEI3011834594/2020-10-16/OBS2",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "2",
+        "record_type": "483",
+        "redacted": true,
+        "hedged": false,
+        "repeat_flag": false,
+        "headline": "Written records of investigations into unexplained discrepancies, the failure of a batch or any of its components to meet specifications, do not always include the appropriate conclusions and follow-up",
+        "evidence_summary": "Three events were classified Notice of Event (NOE) only rather than deviations: DEV-2020-02527 (suspected contamination-type event, although SOP-000236 requires a deviation), DEV-2020-02599 (pipette out of tolerance on calibration with lots having invalid test results), and DEV-2020-02726 (operator error attributed to personnel inattention, with counseling but no CAPA with effectiveness checks per the Global CAPA Management SOP).",
+        "sub_items": "a, b, c"
+      },
+      "confidence": 0.97,
+      "context": "2. Written records of investigations into unexplained discrepancies, the failure of a batch or any of its components\n to meet specifications, do not always include the appropriate conclusions and follow-up."
+    },
+    {
+      "name": "Written records of investigations into unexplained discrepancies do not always include the conclusions and follow-up",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Written records of investigations into unexplained discrepancies, the failure of a batch or any of its components to meet specifications, do not always include the appropriate conclusions and follow-up."
+      },
+      "confidence": 0.9,
+      "context": "Written records of investigations into unexplained discrepancies, the failure of a batch or any of its components to meet specifications, do not always include the appropriate conclusions and follow-up."
+    },
+    {
+      "name": "Equipment Qualification",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Equipment Qualification"
+    },
+    {
+      "name": "SOP",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "SOP-000236",
+        "redacted": true
+      },
+      "confidence": 0.85,
+      "context": "SOP-000236   [REDACTED-b4]                  Response, dated\n02Apr2020, requires a deviation be initiated in the event of suspected [REDACTED-b4]"
+    },
+    {
+      "name": "Pipette",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "kind": "equipment",
+        "redacted": true
+      },
+      "confidence": 0.85,
+      "context": "reported [REDACTED-b4]                       Pipette\n-[REDACTED-b4]     Found to be Out of Process Tolerance During On Demand Calibration."
+    },
+    {
+      "name": "FEI3011834594/2020-10-16/OBS3",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "3",
+        "record_type": "483",
+        "redacted": true,
+        "hedged": false,
+        "repeat_flag": false,
+        "headline": "The written procedure for Manufacturing Material Visual Inspection, SOP-000512, dated 20Jun2020, defines the method used to inspect raw, intermediate, and Formulated Drug Product (FDP) materials for foreign particulates and defects, and applies to the visual inspection of GMP materials used throughout the manufacturing process",
+        "headline_basis": "first_sentence",
+        "evidence_summary": "SOP-000512 (Manufacturing Material Visual Inspection) does not specify when in the manufacturing process certain intermediate materials, another material class, and their immediate containers are inspected (inspection target redacted).",
+        "truncated": true
+      },
+      "confidence": 0.97,
+      "context": "3. The written procedure for Manufacturing Material Visual Inspection, SOP-000512, dated 20Jun2020, defines\nthe method used to inspect raw, intermediate, and Formulated Drug Product (FDP) materials for foreign\nparticulates and defects"
+    },
+    {
+      "name": "Production System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Production System"
+    },
+    {
+      "name": "Written Procedures",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Written Procedures"
+    },
+    {
+      "name": "Component Testing",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Component Testing"
+    },
+    {
+      "name": "Visual inspection procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "SOP-000512",
+        "title": "Manufacturing Material Visual Inspection"
+      },
+      "confidence": 0.95,
+      "context": "The written procedure for Manufacturing Material Visual Inspection, SOP-000512, dated 20Jun2020"
+    },
+    {
+      "name": "FEI3011834594/2020-10-16/OBS4",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "4",
+        "record_type": "483",
+        "redacted": true,
+        "hedged": false,
+        "repeat_flag": false,
+        "headline": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established or followed",
+        "evidence_summary": "On 10/08/2020 during aseptic filling of a drug product lot, an aseptic verifier treated his gloves with a sterile agent before personnel monitoring of the gloves, and an aseptic operator performed glove personnel monitoring after surface monitoring in a manner contrary to SOP-000567 sections 15.2 and 13.6.",
+        "sub_items": "a, b"
+      },
+      "confidence": 0.97,
+      "context": "4. Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not\nestablished or followed."
+    },
+    {
+      "name": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established and followed",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established or followed."
+      },
+      "confidence": 0.9,
+      "context": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established or followed."
+    },
+    {
+      "name": "21 CFR 211.113(b)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.84,
+      "context": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established or followed."
+    },
+    {
+      "name": "Aseptic Practice",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Aseptic Practice"
+    },
+    {
+      "name": "Environmental Monitoring",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Environmental Monitoring"
+    },
+    {
+      "name": "Personnel monitoring procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "SOP-000567",
+        "redacted": true
+      },
+      "confidence": 0.92,
+      "context": "SOP-000567, entitled \"ISO [REDACTED-b4]\nPersonnel Monitoring\", Vt 0.0, section 15.2 states [REDACTED-b4]"
+    },
+    {
+      "name": "FEI3011834594/2020-10-16/OBS5",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "5",
+        "record_type": "483",
+        "redacted": true,
+        "hedged": false,
+        "repeat_flag": false,
+        "headline": "Laboratory controls do not include the establishment of scientifically sound and appropriate specifications and test procedures designed to assure that drug products conform to appropriate standards of identity, strength, quality and purity",
+        "evidence_summary": "Bacterial Endotoxin Test Method MET-000054 V8.0 fails to specify a minimum time for a redacted step; on 10/13/2020 an analyst performing visual appearance assessments in the Analytical Chemistry lab did not use reference standards as required by the Appearance by Visual Inspection method sections 11.6 and 11.7.1.",
+        "sub_items": "a, b"
+      },
+      "confidence": 0.97,
+      "context": "5. Laboratory controls do not include the establishment of scientifically sound and appropriate specifications and\ntest procedures designed to assure that drug products conform to appropriate standards of identity, strength, quality\nand purity."
+    },
+    {
+      "name": "Laboratory controls do not include the establishment of scientifically sound and appropriate specifications and test procedures designed to assure that drug products conform to appropriate standards of identity, strength, quality and purity",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Laboratory controls do not include the establishment of scientifically sound and appropriate specifications and test procedures designed to assure that drug products conform to appropriate standards of identity, strength, quality and purity."
+      },
+      "confidence": 0.9,
+      "context": "Laboratory controls do not include the establishment of scientifically sound and appropriate specifications and test procedures designed to assure that drug products conform to appropriate standards of identity, strength, quality and purity."
+    },
+    {
+      "name": "21 CFR 211.160(b)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.78,
+      "context": "Laboratory controls do not include the establishment of scientifically sound and appropriate specifications and test procedures designed to assure that drug products conform to appropriate standards of identity, strength, quality and purity."
+    },
+    {
+      "name": "Laboratory Control System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Laboratory Control System"
+    },
+    {
+      "name": "Laboratory Controls",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Laboratory Controls"
+    },
+    {
+      "name": "Sterility and Endotoxin Testing",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Sterility and Endotoxin Testing"
+    },
+    {
+      "name": "Test method",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "MET-000054",
+        "title": "Bacterial Endotoxin Test Method; Appearance by Visual Inspection",
+        "redacted": true
+      },
+      "confidence": 0.92,
+      "context": "MET-000054 entitled \"Bacterial Endotoxin Test Method\", V8 .0 is deficient in that it fails to specify the\nminimum time required for the adequate [REDACTED-b4]"
+    },
+    {
+      "name": "FEI3011834594/2020-10-16/OBS6",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "6",
+        "record_type": "483",
+        "redacted": true,
+        "hedged": false,
+        "repeat_flag": false,
+        "headline": "Deviations from written test procedures are not justified to assure compliance with established specifications and standards",
+        "evidence_summary": "On 10/07/2020 in the Environmental Monitoring Laboratory, a redacted number of randomly selected EM plates that had been enumerated, second-person verified and recorded in LIMS showed discrepant enumeration results, confirmed by firm management."
+      },
+      "confidence": 0.97,
+      "context": "6. Deviations from written test procedures are not justified to assure compliance with established specifications\nand standards."
+    },
+    {
+      "name": "Deviations from written test procedures are not justified to assure compliance with established specifications and standards",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Deviations from written test procedures are not justified to assure compliance with established specifications and standards."
+      },
+      "confidence": 0.95,
+      "context": "Deviations from written test procedures are not justified to assure compliance with established specifications and standards."
+    },
+    {
+      "name": "21 CFR 211.160(a)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.86,
+      "context": "Deviations from written test procedures are not justified to assure compliance with established specifications and standards."
+    },
+    {
+      "name": "Data Integrity",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Data Integrity"
+    },
+    {
+      "name": "Environmental monitoring laboratory",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "redacted": true
+      },
+      "confidence": 0.9,
+      "context": "On l 0/07/2020 in the Environmental Monitoring Laboratory ~ [REDACTED-b4] we randomly selected and inspected EM\nplates"
+    },
+    {
+      "name": "LIMS",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "counts verified by a second verifier, and results recorded in LIMS earlier the\nsame day ."
+    },
+    {
+      "name": "Environmental monitoring program",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "we randomly selected and inspected EM\nplates that had been enumerated"
+    }
+  ],
+  "relations": [
+    {
+      "relation_type": "HAS_INSPECTION",
+      "source_entity": "Juno Therapeutics (FEI 3011834594)",
+      "target_entity": "FEI3011834594/2020-10-07..2020-10-16",
+      "confidence": 0.98,
+      "evidence": "FDA/CBER/OCBQ/Division of Manufacturing and Product Quality                                     10/7-16/2020"
+    },
+    {
+      "relation_type": "INSPECTS",
+      "source_entity": "Prabhu Raju",
+      "target_entity": "FEI3011834594/2020-10-07..2020-10-16",
+      "confidence": 0.97,
+      "evidence": "Prabhu P. Raju, Investigator"
+    },
+    {
+      "relation_type": "INSPECTS",
+      "source_entity": "Eileen Liu",
+      "target_entity": "FEI3011834594/2020-10-07..2020-10-16",
+      "confidence": 0.97,
+      "evidence": "Eileen Liu, Investigator"
+    },
+    {
+      "relation_type": "RECEIVES_REPORT",
+      "source_entity": "Snehal Patel",
+      "target_entity": "FEI3011834594/2020-10-07..2020-10-16",
+      "confidence": 0.97,
+      "evidence": "TO: Mr. Snehal Patel , Vice President, Site Head Bothell"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "Juno Therapeutics (FEI 3011834594)",
+      "target_entity": "Snehal Patel",
+      "confidence": 0.93,
+      "evidence": "TO: Mr. Snehal Patel , Vice President, Site Head Bothell"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3011834594/2020-10-07..2020-10-16",
+      "target_entity": "FEI3011834594/2020-10-16/OBS1",
+      "confidence": 0.98,
+      "evidence": "] .There is a failure to thoroughly review any unexplained discrepancy, the failure of a batch or any of its\ncomponents to meet any of its specifications, whether or not the batch has been already distributed."
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3011834594/2020-10-16/OBS1",
+      "target_entity": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed",
+      "confidence": 0.95,
+      "evidence": "] .There is a failure to thoroughly review any unexplained discrepancy, the failure of a batch or any of its\ncomponents to meet any of its specifications, whether or not the batch has been already distributed."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3011834594/2020-10-16/OBS1",
+      "target_entity": "21 CFR 211.192",
+      "confidence": 0.87,
+      "evidence": "] .There is a failure to thoroughly review any unexplained discrepancy, the failure of a batch or any of its\ncomponents to meet any of its specifications, whether or not the batch has been already distributed.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed",
+      "target_entity": "21 CFR 211.192",
+      "confidence": 0.87,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy, the failure of a batch or any of its components to meet any of its specifications, whether or not the batch has been already distributed."
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3011834594/2020-10-16/OBS1",
+      "target_entity": "Quality System",
+      "confidence": 0.85,
+      "evidence": "] .There is a failure to thoroughly review any unexplained discrepancy, the failure of a batch or any of its\ncomponents to meet any of its specifications, whether or not the batch has been already distributed."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3011834594/2020-10-16/OBS1",
+      "target_entity": "Investigations and OOS",
+      "confidence": 0.9,
+      "evidence": "DEV-2019-03442 Root Cause Analysis, Final Impact Analysis, and CotTective Actions\nwere deficient for the following reasons."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3011834594/2020-10-16/OBS1",
+      "target_entity": "CAPA Effectiveness",
+      "confidence": 0.85,
+      "evidence": "A CAPA with Effectiveness Checks, per SOP-001151 , Global CAPA Management, dated 17Dec2018, was not\nopened specifically for DEV-2019-03442"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3011834594/2020-10-16/OBS1",
+      "target_entity": "Supplier Control",
+      "confidence": 0.65,
+      "evidence": "The reliability of CoA from the vendor supplying [REDACTED-b4]                Lots was not established"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS1",
+      "target_entity": "Deviation report",
+      "confidence": 0.95,
+      "evidence": "DEV-2019-03442 (Critical Classification), created on I 0Dec2019, reported a [REDACTED-b4]"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS1",
+      "target_entity": "Certificate of analysis",
+      "confidence": 0.9,
+      "evidence": "a) The reliability of CoA from the vendor supplying [REDACTED-b4]                Lots was not established"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS1",
+      "target_entity": "Clinical impact analysis",
+      "confidence": 0.88,
+      "evidence": "The clinical impact analysis did not include an assessment of\nadverse events for patients treated with -[REDACTED-b4]"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS1",
+      "target_entity": "CAPA procedure",
+      "confidence": 0.92,
+      "evidence": "A CAPA with Effectiveness Checks, per SOP-001151 , Global CAPA Management, dated 17Dec2018, was not\nopened specifically for DEV-2019-03442"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS1",
+      "target_entity": "OOS investigation",
+      "confidence": 0.88,
+      "evidence": "The contract test lab. that repo1ted the positiv~[REDACTED-b4] result conducted an OOS Investigation (Record ID:\n - (4) dated 07NOV2019)"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS1",
+      "target_entity": "Deviation procedure",
+      "confidence": 0.92,
+      "evidence": "Attachment C\n (GMP Material Supplier Jnvestigations) of the Global Deviation SOP, SOP-001145 , dated 07Jun2019"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3011834594/2020-10-16/OBS1",
+      "target_entity": "QC laboratory",
+      "confidence": 0.6,
+      "evidence": "the cleaning of QC/Microbiology locations where (-b) (4)\n Juno Lot -[REDACTED-b4] was used."
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3011834594/2020-10-07..2020-10-16",
+      "target_entity": "FEI3011834594/2020-10-16/OBS2",
+      "confidence": 0.98,
+      "evidence": "2. Written records of investigations into unexplained discrepancies, the failure of a batch or any of its components\n to meet specifications, do not always include the appropriate conclusions and follow-up."
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3011834594/2020-10-16/OBS2",
+      "target_entity": "Written records of investigations into unexplained discrepancies do not always include the conclusions and follow-up",
+      "confidence": 0.9,
+      "evidence": "2. Written records of investigations into unexplained discrepancies, the failure of a batch or any of its components\n to meet specifications, do not always include the appropriate conclusions and follow-up."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3011834594/2020-10-16/OBS2",
+      "target_entity": "21 CFR 211.192",
+      "confidence": 0.82,
+      "evidence": "2. Written records of investigations into unexplained discrepancies, the failure of a batch or any of its components\n to meet specifications, do not always include the appropriate conclusions and follow-up.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Written records of investigations into unexplained discrepancies do not always include the conclusions and follow-up",
+      "target_entity": "21 CFR 211.192",
+      "confidence": 0.82,
+      "evidence": "Written records of investigations into unexplained discrepancies, the failure of a batch or any of its components to meet specifications, do not always include the appropriate conclusions and follow-up."
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3011834594/2020-10-16/OBS2",
+      "target_entity": "Quality System",
+      "confidence": 0.82,
+      "evidence": "2. Written records of investigations into unexplained discrepancies, the failure of a batch or any of its components\n to meet specifications, do not always include the appropriate conclusions and follow-up."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3011834594/2020-10-16/OBS2",
+      "target_entity": "Investigations and OOS",
+      "confidence": 0.9,
+      "evidence": "The following Notice of\n Events (NOEs) were not classified as Deviations."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3011834594/2020-10-16/OBS2",
+      "target_entity": "CAPA Effectiveness",
+      "confidence": 0.8,
+      "evidence": "a CAPA, per SOP-00151 (Global CAPA Management dated\nl 7Dec2018), with Effectiveness Checks for the management counseling conective action was not implemented ."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3011834594/2020-10-16/OBS2",
+      "target_entity": "Equipment Qualification",
+      "confidence": 0.6,
+      "evidence": "Pipette\n-[REDACTED-b4]     Found to be Out of Process Tolerance During On Demand Calibration."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS2",
+      "target_entity": "Deviation report",
+      "confidence": 0.95,
+      "evidence": "The following Notice of\n Events (NOEs) were not classified as Deviations."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS2",
+      "target_entity": "SOP",
+      "confidence": 0.85,
+      "evidence": "SOP-000236   [REDACTED-b4]                  Response, dated\n02Apr2020, requires a deviation be initiated in the event of suspected [REDACTED-b4]"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS2",
+      "target_entity": "CAPA procedure",
+      "confidence": 0.88,
+      "evidence": "a CAPA, per SOP-00151 (Global CAPA Management dated\nl 7Dec2018), with Effectiveness Checks for the management counseling conective action was not implemented ."
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3011834594/2020-10-16/OBS2",
+      "target_entity": "Pipette",
+      "confidence": 0.85,
+      "evidence": "reported [REDACTED-b4]                       Pipette\n-[REDACTED-b4]     Found to be Out of Process Tolerance During On Demand Calibration."
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3011834594/2020-10-07..2020-10-16",
+      "target_entity": "FEI3011834594/2020-10-16/OBS3",
+      "confidence": 0.98,
+      "evidence": "3. The written procedure for Manufacturing Material Visual Inspection, SOP-000512, dated 20Jun2020, defines\nthe method used to inspect raw, intermediate, and Formulated Drug Product (FDP) materials for foreign\nparticulates and defects"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3011834594/2020-10-16/OBS3",
+      "target_entity": "Production System",
+      "confidence": 0.55,
+      "evidence": "3. The written procedure for Manufacturing Material Visual Inspection, SOP-000512, dated 20Jun2020, defines\nthe method used to inspect raw, intermediate, and Formulated Drug Product (FDP) materials for foreign\nparticulates and defects"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3011834594/2020-10-16/OBS3",
+      "target_entity": "Written Procedures",
+      "confidence": 0.65,
+      "evidence": "SOP-000512 does not specify when in the manufacturing process [REDACTED-b4]            inte1mediate materials,\n[REDACTED-b4]             , and their immediate containers are inspected fo [REDACTED-b4]"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3011834594/2020-10-16/OBS3",
+      "target_entity": "Component Testing",
+      "confidence": 0.55,
+      "evidence": "applies to the visual inspection of GMP materials used throughout the manufacturing\nprocess."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS3",
+      "target_entity": "Visual inspection procedure",
+      "confidence": 0.95,
+      "evidence": "The written procedure for Manufacturing Material Visual Inspection, SOP-000512, dated 20Jun2020"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3011834594/2020-10-07..2020-10-16",
+      "target_entity": "FEI3011834594/2020-10-16/OBS4",
+      "confidence": 0.98,
+      "evidence": "4. Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not\nestablished or followed."
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3011834594/2020-10-16/OBS4",
+      "target_entity": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established and followed",
+      "confidence": 0.9,
+      "evidence": "4. Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not\nestablished or followed."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3011834594/2020-10-16/OBS4",
+      "target_entity": "21 CFR 211.113(b)",
+      "confidence": 0.84,
+      "evidence": "4. Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not\nestablished or followed.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established and followed",
+      "target_entity": "21 CFR 211.113(b)",
+      "confidence": 0.84,
+      "evidence": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established or followed."
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3011834594/2020-10-16/OBS4",
+      "target_entity": "Production System",
+      "confidence": 0.84,
+      "evidence": "4. Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not\nestablished or followed."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3011834594/2020-10-16/OBS4",
+      "target_entity": "Aseptic Practice",
+      "confidence": 0.9,
+      "evidence": "we observed the following deficient aseptic\npractice."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3011834594/2020-10-16/OBS4",
+      "target_entity": "Environmental Monitoring",
+      "confidence": 0.8,
+      "evidence": "We observed an aseptic verifier -[REDACTED-b4] his gloves with sterile [REDACTED-b4]\npersonnel monitoring (PM) of his gloves."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS4",
+      "target_entity": "Personnel monitoring procedure",
+      "confidence": 0.92,
+      "evidence": "SOP-000567, entitled \"ISO [REDACTED-b4]\nPersonnel Monitoring\", Vt 0.0, section 15.2 states [REDACTED-b4]"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3011834594/2020-10-07..2020-10-16",
+      "target_entity": "FEI3011834594/2020-10-16/OBS5",
+      "confidence": 0.98,
+      "evidence": "5. Laboratory controls do not include the establishment of scientifically sound and appropriate specifications and\ntest procedures designed to assure that drug products conform to appropriate standards of identity, strength, quality\nand purity."
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3011834594/2020-10-16/OBS5",
+      "target_entity": "Laboratory controls do not include the establishment of scientifically sound and appropriate specifications and test procedures designed to assure that drug products conform to appropriate standards of identity, strength, quality and purity",
+      "confidence": 0.9,
+      "evidence": "5. Laboratory controls do not include the establishment of scientifically sound and appropriate specifications and\ntest procedures designed to assure that drug products conform to appropriate standards of identity, strength, quality\nand purity."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3011834594/2020-10-16/OBS5",
+      "target_entity": "21 CFR 211.160(b)",
+      "confidence": 0.78,
+      "evidence": "5. Laboratory controls do not include the establishment of scientifically sound and appropriate specifications and\ntest procedures designed to assure that drug products conform to appropriate standards of identity, strength, quality\nand purity.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Laboratory controls do not include the establishment of scientifically sound and appropriate specifications and test procedures designed to assure that drug products conform to appropriate standards of identity, strength, quality and purity",
+      "target_entity": "21 CFR 211.160(b)",
+      "confidence": 0.78,
+      "evidence": "Laboratory controls do not include the establishment of scientifically sound and appropriate specifications and test procedures designed to assure that drug products conform to appropriate standards of identity, strength, quality and purity."
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3011834594/2020-10-16/OBS5",
+      "target_entity": "Laboratory Control System",
+      "confidence": 0.78,
+      "evidence": "5. Laboratory controls do not include the establishment of scientifically sound and appropriate specifications and\ntest procedures designed to assure that drug products conform to appropriate standards of identity, strength, quality\nand purity."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3011834594/2020-10-16/OBS5",
+      "target_entity": "Laboratory Controls",
+      "confidence": 0.9,
+      "evidence": "Laboratory controls do not include the establishment of scientifically sound and appropriate specifications and\ntest procedures"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3011834594/2020-10-16/OBS5",
+      "target_entity": "Sterility and Endotoxin Testing",
+      "confidence": 0.75,
+      "evidence": "MET-000054 entitled \"Bacterial Endotoxin Test Method\", V8 .0 is deficient in that it fails to specify the\nminimum time required for the adequate [REDACTED-b4]"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS5",
+      "target_entity": "Test method",
+      "confidence": 0.92,
+      "evidence": "MET-000054 entitled \"Bacterial Endotoxin Test Method\", V8 .0 is deficient in that it fails to specify the\nminimum time required for the adequate [REDACTED-b4]"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3011834594/2020-10-16/OBS5",
+      "target_entity": "QC laboratory",
+      "confidence": 0.6,
+      "evidence": "On 10/13/2020, we observed.___...,                                assessments in the Analytical Chemil,als.t.\\....,_,.~"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3011834594/2020-10-07..2020-10-16",
+      "target_entity": "FEI3011834594/2020-10-16/OBS6",
+      "confidence": 0.98,
+      "evidence": "6. Deviations from written test procedures are not justified to assure compliance with established specifications\nand standards."
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3011834594/2020-10-16/OBS6",
+      "target_entity": "Deviations from written test procedures are not justified to assure compliance with established specifications and standards",
+      "confidence": 0.95,
+      "evidence": "6. Deviations from written test procedures are not justified to assure compliance with established specifications\nand standards."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3011834594/2020-10-16/OBS6",
+      "target_entity": "21 CFR 211.160(a)",
+      "confidence": 0.86,
+      "evidence": "6. Deviations from written test procedures are not justified to assure compliance with established specifications\nand standards.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Deviations from written test procedures are not justified to assure compliance with established specifications and standards",
+      "target_entity": "21 CFR 211.160(a)",
+      "confidence": 0.86,
+      "evidence": "Deviations from written test procedures are not justified to assure compliance with established specifications and standards."
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3011834594/2020-10-16/OBS6",
+      "target_entity": "Laboratory Control System",
+      "confidence": 0.86,
+      "evidence": "6. Deviations from written test procedures are not justified to assure compliance with established specifications\nand standards."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3011834594/2020-10-16/OBS6",
+      "target_entity": "Laboratory Controls",
+      "confidence": 0.85,
+      "evidence": "6. Deviations from written test procedures are not justified to assure compliance with established specifications\nand standards."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3011834594/2020-10-16/OBS6",
+      "target_entity": "Data Integrity",
+      "confidence": 0.75,
+      "evidence": "We observed -[REDACTED-b4] of the inspected EM plates showed discrepant enumeration results."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3011834594/2020-10-16/OBS6",
+      "target_entity": "Environmental Monitoring",
+      "confidence": 0.7,
+      "evidence": "we randomly selected and inspected EM\nplates that had been enumerated, counts verified by a second verifier, and results recorded in LIMS"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3011834594/2020-10-16/OBS6",
+      "target_entity": "Environmental monitoring laboratory",
+      "confidence": 0.9,
+      "evidence": "On l 0/07/2020 in the Environmental Monitoring Laboratory ~ [REDACTED-b4] we randomly selected and inspected EM\nplates"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS6",
+      "target_entity": "LIMS",
+      "confidence": 0.9,
+      "evidence": "counts verified by a second verifier, and results recorded in LIMS earlier the\nsame day ."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS6",
+      "target_entity": "Environmental monitoring program",
+      "confidence": 0.8,
+      "evidence": "we randomly selected and inspected EM\nplates that had been enumerated"
+    }
+  ],
+  "cost_usd": 0,
+  "model_used": "claude-subagent",
+  "domain_name": "fda-483",
+  "chunk_size": 0,
+  "extracted_at": "2026-12-01T22:17:37.971058+00:00",
+  "error": null
+}

@@ -1,0 +1,1420 @@
+SOURCE: FDA OII FOIA Electronic Reading Room | RECORD TYPE: 483 Response | FEI: 3011834594
+FIRM: Juno Therapeutics, Inc. | LOCATION: Washington, United States | RECORD DATE: 2021-01-06 | PUBLISHED: 2021-01-25
+ESTABLISHMENT TYPE: CAR-T Cell Therapy Manufacturer | MEDIA ID: 145363 | URL: https://www.fda.gov/media/145363/download
+NOTE: Form 483 observations are an investigator's inspectional observations, not a final FDA determination.
+----
+
+JCAR017 (lisocabtagene maraleucel)                 Juno Therapeutics, Inc, a Celgene Company
+1.11.1 Quality Information Amendment
+
+            RESPONSE TO THE FDA FORM 483 OBSERVATION
+                    RECEIVED 16 OCTOBER 2020
+
+Product Name:                  JCAR017 (lisocabtagene maraleucel)
+Application Number:            BLA [REDACTED-b4]
+Sponsor:                       Juno Therapeutics, Inc, a Celgene Company
+
+Reference is made to the FDA Form 483 dated 16 October 2020 regarding the Pre-License
+Inspection of Juno (JuMP) manufacturing site located in Bothell, WA (FEI: 3011834594)
+conducted over seven days: October 7-9, and 13-16, 2020.
+Sponsor’s Response to the FDA Form 483 observation is provided in Attachment 1.
+
+Confidential and Proprietary                  1
+
+                                                                    Juno
+                                                                      '"""'"""" I \:1111 B ·nstoI M yers s qui·bb"'
+
+November 05, 2020
+
+Attention: Jay Ellermann
+FDA/CBER/OCBQ/Division of Manufacturing and Product Quality
+10903 New Hampshire Avenue
+Silver Spring, MD 20993
+Building 71, Room 6038
+
+Dear Mr. Ellermann,
+
+Enclosed you will find the Juno Therapeutics a wholly owned subsidiary of Bristol Myers Squibb
+("Juno-BMS") response to the FDA Form 483 observation received on October 16, 2020.
+Investigators, Prabhu P. Raju and Eileen Liu conducted the Pre-License Inspection for JCAR017
+(lisocabtagene maraleucel) over seven days: October 7-9, and 13-16, 2020. We would like to thank
+them for their insights and professional manner in which they conducted the inspection.
+
+Juno-BMS, is committed to manufacturing quality products in compliance with cGMP requirements
+and FDA expectations. As shown in our response to the inspection observations, we have
+considered the events discussed in the observation individually and from a holistic perspective and
+trust that we have addressed the observations in a satisfactory manner.
+
+If you have questions about our response or would like to discuss, please contact me at
+snehal.patel@bms.com (650) 303-9668 or Jeffrey Masten, Vice President and Head of Quality at
+jeffrey.masten@bms.com (415) 481-2180.
+
+Sincerely,
+
+   [REDACTED-b6]
+Snehal Patel
+Vice President, Cell Therapy Global Manufacturing
+
+Cc:
+Prabhu Raju, Investigator
+Eileen Liu, Investigator
+Jeffrey Masten, Vice President and Head of Quality
+
+Snehal Pntel                                  1522 217'0 Place SE                    Office (206) 880-2800
+                                                                                     Mobile (650) 303-9668
+Vice President I Cell                         Bothell, WA 98021
+Therapy Global                                                                       soehal.patel@brns.com
+Manufacturing
+
+                                                                 JU,Q,Q I ~11, Bristol Myers Squibb'"
+
+Executive Summary:
+Juno-BMS understands that patients and the Agency rely on us to manufacture safe and effective life
+saving products in conformance with current good manufacturing practices. Juno-BMS takes these
+observations very seriously and is committed to providing high quality drug products to our patients.
+
+Juno-BMS has fully evaluated each inspectional observation and associated events from an individual
+and holistic perspective, identified immediate actions to address the observations and confirmed we
+continue to operate in a state of control.
+
+A Juno-BMS response containing the following sections has been prepared for each observation:
+
+    •   Executive summary, including immediate actions to address the deficiency, impact statement and
+        applicable corrective actions
+    •   Overview of the process that was the subject of the observation
+    •   Details of the response to the observation
+    •   Summary of commitments to address the observation
+    •   Conclusion
+
+Although Juno-BMS remains highly confident in our systems, processes, and quality decisions, as part of its
+on-going commitment to continuous improvement, certain actions have been identified to further enhance our
+processes and controls and improve the overall effectiveness of our operations and quality system. These
+actions are described in detail as part of the specific response to each observation within this document.
+
+Juno-BMS Highly Confidential                                                                             2
+
+                                                                     J~.QQ I ~Iii Bristol Myers Squibb'"
+
+Observation #1 ;
+There is a failure to thoroughly review any unexplained discrepancy, the failure of a batch or any of its
+components to meet any of its specifications, whether or not the batch has already been distributed.
+Specifically,
+
+DEV-2019-03442 (Critical Classification), created on 10DEC2019, reported a [REDACTED-b4]
+
+(b} {4)                                              . DEV-2019-03442 Root Cause Analysis, Final Impact
+Analysis, and Corrective Actions were deficient for the following reasons:
+
+          a. The reliability of CoA from the vendor supplying b( )(4)                Lots was not established
+               and therefore the quality of previously supplied (b) 4}                   · lots, which were
+               released based on the vendor CoA {b) (4)                      negative results, was not
+               determined.
+
+          b_ A clinical impact analysis was requested to understand the potential clinlcal risk of[REDACTED-b4]
+             exposure to patients treated with JCAR017 where [REDACTED-b4] was used In the [REDACTED-b4]            J· The
+             clinical impact analysis stated there was no known transmission of(b} (4) to humans; The clinical
+             impact analysis did not Include an assessment of adverse events for patients treated with
+             JCAR017 where [REDACTED-b4] was used in the (b) (4           L
+
+          c. A CAPA with Effectiveness Checks, per SOP-01151, Global CAPA Management, dated
+               17Dec2018, was not opened specifically for DEV-2019-03442, to address the inconsistency
+              between the 00S results from the contract testing lab for Juno Lot b 4 (Vendor Lot
+             (b)
+             1
+                  (4)      ') and the vendor CoA negative (b} (4) results. CAPA effectiveness checks were not
+               conducted for the implemented corrections involving the (b} 4                                 , for
+               the purpose of b) (4)           , and the cleaning of QC/Microbiology locations where [REDACTED-b4]
+              Juno Lot[REDACTED-b4] · was used.
+
+          d.   The contract test lab, that reported the positive {b) (4) results. conducted an 00S Investigation
+               (Record ID: [REDACTED-b4] , dated 07NOV2019) and concluded that the assay controls performed as
+               expected and the assay is valid. The [REDACTED-b4]              assay for (b} (4)                    was
+               positive from the contract laboratory that testeo[REDACTED-b4] · Lot[REDACTED-b4]       , and negative from the
+               vendor that supplied [REDACTED-b4] Lot [REDACTED-b4]        j. DEV-2019-03442 did not include an OOS
+               investigation conducted by the [REDACTED-b4] vendor (Material Supplier), as per Attachment C (GMP
+               Material Supplier Investigations) of the Global Deviation SOP, SOP-001145, dated 07JUN2019,
+
+Juno BMS t l1ghly Conhdenlial                                                                                  3
+
+                                                                      JUNO         t1lt Bristol Myers Squibb
+
+             to determine if their assay produced a valid result, and the assay controls performed as
+             expected.
+
+Response:
+I. Response Summary
+Juno-BMS understands the importance of thoroughly investigating any unexplained discrepancy including
+the failure of a batch or any of its components to meet specifications. We are committed to ensuring that a
+robust investigation is performed for each deviating event as required by our procedures; thereby ensuring
+the safety and quality of our products for our patients. With respect to deviation DEV-2019-03442, we will
+supplement the record to include information regard1ng :
+     •   Impact to [REDACTED-b4] material received prior to the failed lot, Vendor Lot l b) (4)
+     •   The assessment of Adverse Events for patients treated with JCAR017 using material from [REDACTED-b4]
+         lots,
+     •   Documentation of the root cause analysis related to the discrepancy between the contract lab and
+         vendor (b) (4} test result for the same material lot tested and
+     •   The effectiveness check of the corrective action to change from [REDACTED-b4], to [REDACTED-b4] .
+
+Immediate actions to address the observation were taken including reopening deviation DEV-2019-03442 to
+add the required documentation, specifically:
+   a. Documentation of a Health Hazard Evaluation (HHE) which includes an assessment of Adverse
+        Events for patients treated w/JCAR017 using [REDACTED-b4] ,. This documentation along with the previously
+        completed clinical impact analysis expands the scope of potentially affected material beyond the one
+        vendor lot, [REDACTED-b4]       , with the failed (b} (4) result.
+    b. Documentation from the (b (4) vendor to demonstrate their assay produced a valid result, and the
+        assay controls performed as expected and to complete the causal analysis.
+   c. Initiation of a CAPA to track effectiveness monitoring for the implementation of 1[REDACTED-b4] . to [REDACTED-b4]    failed results/opportunity for inconsistent results.
+
+These actions will be completed by 30 November 2020.
+
+With respect to the Tnvestigation of DEV-2019-03442, Juno-BMS w tshes to emphasize at the outset that as a
+result of the investigation, finished product manufactured using [REDACTED-b4] Juno Lot (b} (4) (Vendor Parent Lot
+[REDACTED-b4]        ) was rejected and no product manufactured with that [REDACTED-b4] lot was distributed. After completion
+of the HHE, the impact analysis for DEV-2019-03442 was updated and concludes that previously released
+material produced with potentially affected [REDACTED-b4] , rots is not impacted by this deviation. This conclusion is
+supported by the previous assessment that {b) 4) if present, has no known transmission to humans and the
+H HE which concludes that there is insufficient evidence to suggest that '[REDACTED-b4]                    in [REDACTED-b4]
+played a role in causing adverse events in JCAR017 treated subjects. Previous product quality impact
+assessments remain unchanged ·and the investigation fully supports that patient safety is not impacted.
+
+ Juno-BMS is now using [REDACTED-b4]                                               method shown to be highly effective in
+ the [REDACTED-b4]                 '. [REDACTED-b4] lot of[REDACTED-b4] received at Juno-BMS is tested by the vendor and a contract
+ lab until qualification of the material is complete, and (b) (4} manufacturer lot will continue to be tested upon
+[REDACTED-b4] receipt thereafter; Qualification of the [REDACTED-b4] will consist of a minimum of testing [REDACTED-b4]    lots of
+ material by both the vendor and the contract lab.
+
+Juno-BMS Htghly Confidential                                                                                     4
+
+                                                                      JUNO I t1hBristol Myers Squibb"
+
+Section Ill summarizes corrective actions to address the observations as described in the body of the
+response.
+
+II. Overview of Deviation and Raw Material Qualification Processes
+Deviation Process
+As described in the procedure reviewed during the inspection, SOP-001145, Global Deviation Management,
+v10.0, each deviation investigation performed at Juno-BMS requires an assessment of root cause, product,
+process, equipment, and systems impact. a historical review for the same or similar events, and identification
+and implementation of corrective and preventive actions, as appropriate. If the event is determined to be a
+repeat occurrence, an assessment of any actions taken in response to the prior event is required as part of
+the investigation. If a previous corrective or preventive action is determined to be ineffective as part of this
+review, a new CAPA with a novel mechanism to address the failure will be required. Any deviating event
+classified as Minor, Major, or Critical requires documentation of the root cause analysis performed in support
+of the investigation. As part of the investigation phase, the documentation must include scope, impact. root
+cause, and CAPA determination with associated effectiveness checks. The Quality organization oversees
+and approves all deviation investigations prfor to closure. To further ensure the adequate oversight and
+appropriate response to deviating events across the Juno-BMS site, SOP-001216, Deviation Trending
+Program, v3.0, requires deviation trending at least , b) (4)            . Deviation trending includes an
+assessment of all events, during [REDACTED-b4]                 to Identify whether a trend of the same failure mode
+with the same cause or causal factors is emerging. If a trend is identified, a trend investigation is conducted
+to determine if further investigation is warranted and/or if additional corrective actions are needed . The
+effectiveness of previously implemented CAPAs and the need for additional CAPAs with novel mechanisms
+to address the identified failures are part of this assessment. Each of the three aspects of the deviation
+program; historical review, effectiveness checks and deviation trending, will identify if a corrective or
+preventive action had the intended effect to address the failure.
+
+Raw Material Qualification Process
+The process to introduce a raw material is governed by SOP-001066, Material Introduction, Revision and
+Withdrawal, v3.0. A change control is required to introduce a new raw material to the Juno-BMS
+manufacturing site. Management of a vendor throughout its lifecycle is outlined in SOP-002673, Global
+GMPIGDP Material Suppliers Quality Status Ufe-Cycfe, v1 .0. The risk-based approach outlined in this
+document requires that [REDACTED-b4]                                                            be conducted for
+(b} (4)                                         as it is used as [REDACTED-b4]                   JCAR017
+process. Quality agreements are also required to be in place with raw material providers and third-party
+testing labs as outlined in SOP-001 445, Global Quality Agreement Process. These agreements define the
+quality roles and responsibilities that are shared between Juno-BMS and the service/material provider.
+
+Further. our procedures for qualification of raw materials, governed by SOP-001048, Raw Material
+Qualification and Classification, v2.0, include establishing the reliability of the manufacturer's certificate of
+analysls (CoA) through validation of test attributes listed on the CoA. A risk-based approach is used to
+determine the number 'Of Tots (i.e. (b) (4} ) required for qualification [REDACTED-b4] ttesting). The qualification process
+is initiated for [REDACTED-b4]                                  . Each raw material specification defines the sampling
+plan (including [REDACTED-b4]               I testing requirements), acceptance criteria, and methods being used to
+validate CoA test attributes. Test methods for validating CoA test attributes are performed using a
+
+Juno-BMS Highly Conf1den11al                                                                                      5
+
+                                                                          JUNOI t1hBristol Myers Squibb'"
+
+combination of in-house and contract testing labs. To meet CoA validation requirements, each lot tested
+must meet [REDACTED-b4] testing requirements. Following the successful completion of CoA validation testing, the raw
+material is then eligible to move to [REDACTED-b4] ) testing where test results are accepted based on the
+manufacturers CoA along with [REDACTED-b4]                   as required by the individual raw material
+specification . Eligibility for [REDACTED-b4] testing also requires the raw material manufacturer to be in good
+standing (no significant audit findings and/or deviation events reported to BMS-Juno as required by the
+Quality Agreement, that could call into question the integrlty of their release testing on the CoA). Raw
+materials that are approved for [REDACTED-b4] I testing also require .[REDACTED-b4]
+(b){4)
+
+We have addressed each of the specific sections of this observation below and are committed to taking the
+appropriate corrective actions in any of the areas that did not meet the high standard established within our
+processes and procedures. We appreciate the feedback and the opportunity it provides to continuously
+improve.
+
+Response {a):
+The reliability of the vendor CoA was in the process of being established as part of our qualification process
+for b (4)                          processes per SOP-001048, Raw Material Qualification and Classification
+Procedure, when the positive '[REDACTED-b4] result was returned by the contract lab [REDACTED-b4]                                  )
+conducting the [REDACTED-b4]                  testing. As sta ted in deviation, DEV-20 19-03442, no positive results had
+been detected for any lot of [REDACTED-b4] that had been used for previous production when tested by the
+Manufacturer [REDACTED-b4] ) as this would result in the rejection of that lot. Review of the assay results conducted
+al the time of the event and further actions required are summarized in section (d) of this response. The lot
+that returned the positive result for [REDACTED-b4] per[REDACTED-b4]                   testing was theI[REDACTED-b4] lot tested during the[REDACTED-b4]
+       1
+[REDACTED-b4] auj:3lification orocess. The [REDACTED-b4]Manufacturer lot tested, [REDACTED-b4]                     Lot [REDACTED-b4]      ,, passed
+all [REDACTED-b4]              testing , including the [REDACTED-b4]test for the presence of [REDACTED-b4]
+
+The patient lots produced using the impacted lot of [REDACTED-b4]            were rejected and never distributed to
+patients as indicated in DEV-2019-03442. The clinical risk of utilizing b) (4) from lots previously released
+using only the vendor's CoA was addressed within the deviation investigation through a clinical impact
+assessment. This assessment concluded that [REDACTED-b4] has no known transmission to humans. As discussed in
+section (b) of this response, a Health Hazard Evaluation (HHE) has now been conducted in addition to the
+initial clinical impact assessment. The HHE concluded that there is insufficient evidence to suggest that
+[REDACTED-b4]                              played a role in causing adverse events in JCAR017 treated
+subjects. Previous product quality impact assessments remain unchanged and the investigation fully
+supports that patient safety is not impacted .
+
+(b) (4} has not been used in production of JCAR017 since this result was received from the contract testing
+lab and will not be used in JCAR017 production in the future. (b} (4)
+(b) (4                        has been implemented in the JCAR017 production process per Change Control
+DCR-2019-10831 . This provides an additional measure of safety to patient supply as this method of [REDACTED-b4]
+{b) (4) 1 treatment has been shown to be effective in '(b) 4)
+[REDACTED-b4]                                  Validation Summary demonstrates [REDACTED-b4]
+'[REDACTED-b4]                                                                                 (4) _ _ _ __..
+
+The [REDACTED-b4] raw material is undergoing qualification (utilizing the system outlined in the introduction to this
+response and reviewed during the inspection) for use in the JCAR017 process per SOP-001048, including
+establishing reliability of the CoA from the vendor. As required by our raw material qualification and
+
+Juno-BMS Highly Confidential                                                                                           6
+
+                                                                          JUNOI ~II, Bristol Myers Squibb'
+
+certification processes, 1(b} (4)   manufacturer lots of [REDACTED-b4] , are required to undergo [REDACTED-b4] release testing
+before [REDACTED-b4] testing can be approved. To date, [REDACTED-b4] manufacturer lots have been received at the
+Juno-BMS manufacturing site and have undergone ) (4)qualification testing, This testing included [REDACTED-b4]                            testing conducted by [REDACTED-b4]         All results have passed, confirming the
+results reported on the (b} (4 ) CofA. In addition, any significant deviations related to [REDACTED-b4]
+manufacturer) will be considered before the b) (4) testing level can be approved by Supplier Quality as
+outlined within the qualification procedures.
+
+Finally, the specification for [REDACTED-b4]             , (Specification (b} (4)
+(b} 4)                                       ) requires that all new manufacturer lots of[REDACTED-b4] received at the
+Juno-BMS facility [REDACTED-b4]                 have [REDACTED-b4]       testing completed (including i(b) 4)         testing for
+[REDACTED-b4]         ). This requirement applies to (b} (4)             t testing phases of qualification for [REDACTED-b4] .
+This will continue to ensure that the material supply remains suitable for use in the JCAR017 process. As
+stated above, ·[REDACTED-b4] manufacturer lots of 1[REDACTED-b4] have been received and tested with passing results that
+included the [REDACTED-b4]            testing.
+
+In order to explicitly relate the completion of the qualification process to this event, CAPA-2020-01113 has
+been opened to track the completion of the [REDACTED-b4] , qualification process. The GAPA will remain open until
+the initial qualification process is completed [REDACTED-b4]                    manufacturer's lots received at the
+Juno-BMS manufacturing site and approval by Supplier Quality as outlined within the qualification
+procedures). The target for completion of this CAPA will be [REDACTED-b4]          in order to allow for [REDACTED-b4]
+manufacturer lots to be received at the Juno-BMS slte (based on [REDACTED-b4]                                       ). This
+CAPA, along with the continued requirement to perform [REDACTED-b4]          testing (including [REDACTED-b4]           testing)
+for [REDACTED-b4]                                                           --.--                    will ensure that the
+quality of [REDACTED-b4] utilized in JCAR017 production has been and will continue to be confirmed. This CAPA has
+been added to the original deviation, DEV-2019-03442.
+
+Response Cb):
+Juno-BMS acknowledges that the clinical impact assessment included in the deviation did not explicitly
+assess the adverse event database. This exercise should have been performed to determine if there were
+any adverse events from previously undetected [REDACTED-b4]                       that may have been used in
+JCAR017 production. Further, we have reviewed our internal processes and procedures and determined that
+a Health Hazard Evaluation, as outlined in SOP-001133, Health Hazard Evaluation/Medical Assessment,
+v6.0, should have been completed, which includes assessment of adverse events, in conjunction with the
+Clinical Assessment that was provided at the time of the deviation. As the patient lots impacted by this event
+were rejected and never distributed to patients, it was determined at the time of the event that the
+requirements as outlined in this SOP did not apply. As a result of this observation and the revi ew of our
+processes and procedures, we have now completed a Health Hazard Evaluation (HHE). After both case
+level and population level analyses. there is insufficient evidence to suggest that [REDACTED-b4] ___            in
+[REDACTED-b4] played a role in causing adverse events in JCAR017 treated subjects . This assessment will be added
+to DEV-2019-03442 . Previous product quality impact assessments remain unchanged and the investigation
+fully supports that patient safety is not impacted.
+
+Further, CAPA-2020-01113 has been created to add training on the requirements outlined within SQP-
+001133, Health Hazard Evaluation/Medical Assessment, to ensure that the circumstances under which an
+
+Juno-BMS Hlghly Confidential                                                                                      7
+
+                                                                   JUNO I ~ti, Bristol Myers Squibb"
+
+HHE is required is clear to all investigators and Quality Assurance deviation approvers. This training will be
+added to the curriculum associated with the Health Hazard Evaluation procedure to ensure that the need to
+conduct an HHE is clearly understood by all investigators and Quality Assurance deviation approvers in the
+future. This CAPA will be completed by (b) {4)
+
+Finall.y, CAPA~2020-01113 has been created to perform a retrospective review of critical deviations since
+SOP-001133, Health Hazard Eva/uatfon/Medical Assessment, became applicable to Juno-BMS, after
+acquisition by Celgene Corporation to confirm that no additional HHEs should have been performed. This
+CAPA will be completed by 30NOV2020.
+
+Response (c):
+The failure to establish the reliability of the vendor's Certificate of Analysis was discovered during the
+execution of the raw material qualification process per SOP-001048 Raw Material Qualification and
+Classification Procedure , v2.0. As required by the qualification procedures, DEV-2019-03442 was opened to
+investigate the failure and determine the appropriate corrective and preventive actions. We acknowledge that
+an effectiveness check should have been included for this deviation that specifically confirmed the
+(b (4)
+
+As documented within the deviation investigation and reviewed during the inspection, {b) (4)
+(bl (4) is known to be {b) (4)                         . The investigation concluded that the inconsistency
+between the results was explained by {b) (4)
+[REDACTED-b4]                                                              . To further ensure that no elements of the
+laboratory testing as conducted at {b) (4) have been overlooked (including the execution of [REDACTED-b4]
+testing) that may have contributed to the inconsistency, CAPA-2020-01113 has been opened to add a
+specific lab practices review (including those related to (b) {4)            testing) during the next scheduled
+audit of [REDACTED-b4] This will be completed by [REDACTED-b4] I. This timeline takes into account the following
+considerations :
+     •   Current COVID-19 travel restrictions hamper the ability to rapidly schedule vendor on-site audit
+         activities
+                                                                       1
+              o In the event that COVID restrictions prevent travel, (b) [REDACTED-b4]
+                                                                          (4)
+
+    [REDACTED-b4]
+A Change Control (DCR-2019-108311 to introduce {b) {4) to the JCAR017 process was implemented on
+19DEC2019 to [REDACTED-b4]                            . Testing by (b (4)          of all manufacturer parent lots
+received at the Juno-BMS production site was added as part of the introduction of [REDACTED-b4] . Subsequent to
+the implementation of {b) (4) , we have received {b) (4) manufacturer lots and have not obtained any
+                        1
+
+positive results for {b} (4) As this continues to be a requirement for each receipt of a new parent lot, the
+effectiveness of this correction will continue to be monitored. The requirement for effectiveness checks for
+CAPAs is clearly outlined within our CAPA procedure (SOP-001151 ). We acknowledge that an effectiveness
+check should have been included for this deviation that specifically confirmed the [REDACTED-b4]                . As
+
+Juno-BMS Highly •... confidential                                                                            8
+
+                                                                      JUNO l ~lh Bristol Myers Squibb"
+
+documented in the response to Part (a) of this observation, we have opened CAPA-2020-01113 to document
+the effectiveness of the [REDACTED-b4]                                   in confirming the reliability of the vendor C of A
+and [REDACTED-b4]                ______                          , in the production of JCAR017. The due date for this
+CAPA will be [REDACTED-b4]        in order to allow for [REDACTED-b4]      manufacturer lots to be received at the Juno-BMS
+site (based on {b) (4) _ _ _ _ _ _ _                    ).
+
+Regarding the observation related to the effectiveness of the cleaning of the QC/Microbiology locations that
+may have come in contact with [REDACTED-b4] Juno Lot [REDACTED-b4]                  response memos were generated and
+attached to the deviation (DEV-2019-03442). These memos documented the assessment of risk associated
+with potential contact and the requirement for additional cleaning/disinfection that was completed in response
+to this event. Additionally, the assessments documented that all assays are conducted with (b} (4)
+[REDACTED-b4]
+
+                                                                                    per SOP-000166. Out of an
+abundance of caution, all QC [REDACTED-b4]                                                     were disinfected [REDACTED-b4]
+(b} (4)                                                                           This cleaning was also
+documented within our electronic work order system [REDACTED-b4]                                         ).
+Juno-BMS has com leted a [REDACTED-b4] effectiveness study as documented within RPT-000291 that indicates
+that [REDACTED-b4]                            are effective in [REDACTED-b4]                                                                                                           As
+a result of this assessment and the demonstration of the effectiveness of the disinfectants used in response.
+no further effectiveness check for the cleaning is required.
+
+Although appropriate actions were taken and documented during this event, the requirement to consider the
+QC areas potentially impacted by an event of this nature are not explicitly spelled out within the SOP that
+outlines the response to [REDACTED-b4]        within the Juno-BMS facility (SOP-000236 (b) (4
+Response). CAPA-2020-01113 has been opened to revise SOP-000236 to include specific requirements
+regarding the need to consider QC areas that may be impacted during a [REDACTED-b4] 1
+                                                                                           event due to
+handling/testing of samples/material related to the event. In addition, this CAPA will also make it clear that
+SOP-000236 applies to potential [REDACTED-b4]         of all types, including [REDACTED-b4]            . The due date for
+this CAPA is ,[REDACTED-b4]
+
+Response (d):
+A cross-functional meeting was held between Juno-BMS and [REDACTED-b4] on 16JAN2020 to determine and
+understand the cause for the [REDACTED-b4] test results. A review of the testing records was conducted as a result of
+this meeting and a statement provided by :[REDACTED-b4] indicated that no anomalies had been noted related to
+(b} (4) testing and that all testing for [REDACTED-b4]        had passed. In addition, they noted that no inquiries or
+complaints related to [REDACTED-b4] or testing for [REDACTED-b4] had been received related to [REDACTED-b4]           of material
+besides the inquiry received from Juno-BMS. We acknowledge, however, that the documentation of the
+assay review that was conducted by {b) (4) e, at     thet time of this event, in alignment with Attachment C
+(Additional Celgene Investigation Decision Tree) of SOP-001145, could have been more robust.
+
+In order to supplement the assay review documentation previously provided by [REDACTED-b4] related to this event,
+we have requested a detailed review of the [REDACTED-b4]          testing of [REDACTED-b4] Lot {b) (4}       by [REDACTED-b4]
+and will provide written documentation of the review of the validity of this assay and the performance of the
+assay controls used. This assessment will be tracked via CAPA-2020-01113 and attached to the deviation
+(DEV-2019-03442) related to this event. Further, CAPA-2020-01113 has been opened to provide clarification
+within SOP-001048 Raw Material Qualification and ClassificaUon Procedure that a laboratory investigation
+
+Juna-BMS Htghly Conftdent,al                                                                                     9
+
+                                                                    JUNO I ~It, Bristol Myers Squibb'
+
+for any failure that occurs during qualification will include input from both the testing lab and the vendor. The
+due date for this CAPA will be [REDACTED-b4]
+
+Ill. Summary of Commitments to Address the Observation
+In response to the subject observation, and as previously stated within the response to each specific
+observation above. Juno-BMS commits to the following:
+     •  Complete CAPA-2020-01113 to track the completion of the [REDACTED-b4]                        qualification
+        process. This action will be completed by [REDACTED-b4]
+     •  Complete CAPA-2020-01113 to perform training on the requirements outlined within SOP-001133
+        Health Hazard Evaluation to ensure that the circumstances under which a Health Hazard Evaluation
+        (HHE) is required is clear to all investigators and Quality Assurance deviation approvers. This action
+        will be completed by [REDACTED-b4]
+     •  Complete CAPA-2020-01113 to add a specific lab practices review (including those related to [REDACTED-b4] testing) during the next scheduled audit of [REDACTED-b4]     This action will be completed by
+        [REDACTED-b4]
+    •   Complete CAPA-2020-01113 to revise SOP-000236 [REDACTED-b4]                           , Response to include
+        specific requirements regarding the need to consider QC areas that may be impacted during a
+        [REDACTED-b4]         event due to handling/testing of samples/material related to the event. This action will
+        be completed by (b} (4)
+    •   Complete CAPA-2020-01113 to provide clarification within SOP-001048 Raw Material Qualification
+        and Classification Procedure that a laboratory investigation for any failure that occurs during
+        qualification will be required by both the testing lab and the vendor. This action will be completed by
+        [REDACTED-b4]
+    •   Complete CAPA-2020-01113 to perform a retrospective review of critical deviations since SOP-
+        001133 Health Hazard Evaluation became applicable to Juno-BMS operations (after acquisition by
+        Celgene Corporation) to confirm that no additional HHEs should have been performed . This action
+        will be completed by [REDACTED-b4]
+    •   Emphasize the points made within the inspection observation by adding the observation and
+        responses to the training curriculum assigned to deviation investigators. reviewers, and
+        approvers. This action will be completed by b (4)
+
+IV. Conclusion
+As outlined above, Juno-BMS has processes and procedures in place to ensure deviation root cause
+analysis, final impact analysis, corrective actions with effectiveness checks and raw material qualifications
+are completed. These systems and the related governing documents are based on scientifically sound
+just1fications as outlined within this response as well as the associated quality system
+documentation. Nonetheless, in response to the learnings from this inspection, we have reviewed the
+procedures involved in these activities and are committing to enhancing them for breadth and clarity as
+outlined in our response and in alignment with our commitment to continuously improve.
+
+Juno-BMS Highly Confidential                                                                                    10
+
+                                                                    JUNO I tll Bristol Myers Squibb'
+                                                                                    1
+
+Observation #2:
+Written records of investigations into unexplained discrepancies, the failure of a batch or any of its
+components to meet specifications, do not always include the appropriate conclusions and follow-up. The
+following Notice of Events (NOEs) were not classified as Deviations.
+
+        a.   DEV-2020-02527, dated 29AUG2020, NOE Classification, reported Suspected'(b) (4
+             [REDACTED-b4]        during [REDACTED-b4]           · of Lot[REDACTED-b4]        . The Deviation was classified NOE
+             only since there was no impact to product. The [REDACTED-b4]                    Material [REDACTED-b4] Lot [REDACTED-b4]
+                         1
+                                           had a [REDACTED-b4]             . [REDACTED-b4] typically has a [REDACTED-b4]
+             SOP-000236, [REDACTED-b4]                       · Response, dated 02APR2020, requires a deviation be
+             initiated in the event of suspected [REDACTED-b4] _ _
+
+        b. DEV-2020-02599, dated 04SEP2020, NOE Classification, reported [REDACTED-b4]                      Pipette
+           [REDACTED-b4]    ' found to be Out of Process Tolerance during On Demand Calibration. This Event was
+           classified NOE only since there was no impact to product quality. However, the description
+           section of this deviation stated the potential impact from out of tolerance pipettes would result in
+           invalid test results and failure to meet assay and sample acceptance criteria. Approximately
+           {b) (4) JCAR017 lots had invalid test results and were identified as lots that were potentially
+           affected by the pipettes out of tolerance failure.
+
+        c,   DEV-2020-02726, dated 17SEP2020, NOE Classification, reported Operators inadvertently
+             (b) (4                              during [REDACTED-b4]    for Lot(b) (4}      . The cause was
+             determined to be personnel inattention and DEV-2020-02726 was classified NOE-only,
+             Management counseling of the manufacturing operators was completed but a CAPA, per SOP-
+             00151 (Global CAPA Management, dated 17DEC2018), with Effectiveness Checks for the
+             management counseling corrective action was not implemented.
+
+Response:
+I. Response Summary
+Juno-BMS understands the importance of investigating unexplained discrepancies, or the failure of a
+batch or any of its components to meet specifications, to ensure appropriate root cause is determined,
+impact is adequately assessed, scientifically sound conclusions are reached, and appropriate corrective
+and preventative actions with effectiveness checks are implemented and documented.
+
+Juno-BMS wishes to clarify that, as described in detail below, Notice of Events (NOE) are classified as
+deviations under SOP-001145, Global Deviation Management, v10.0, which also specifies the investigational
+requirements. We included the outcome of the review of the specific events cited in Section II and describe
+the immediate and corrective actions to identify opportunities in the way we classify deviations to ensure that
+the appropriate investigation is conducted based upon the severity of each deviation with documented root
+cause, impact assessment and corrective and preventative actions.
+
+Immediate action was taken to review the three deviations, DEV-2020-02527, DEV-2020-02599 and DEV-
+2020-02726, to identify the additional documentation needed to complete the records and to revise the
+classification in accordance with SOP~001145, Global Deviation Management, v10.0. Details of the
+
+Juno-BMS Htghly Confidential                                                                                     11
+
+                                                                  JUNO I ~llt Bristol Myers Squibb"
+
+individual records reviewed are described in the Response sections below. Preliminary review of procedures
+for both the deviation and CAPA system, SOP-001145 and SOP-001151, respectlvefy, indicate that the
+requirements for classifying, investigating and documenting deviations and CAPAs are clearly defined.
+Although Investigators and approvers of deviation records are qualified and proficient in performing
+investigations and approving these records in accordance with the deviation and CAPA procedures, we will
+update existing training materials and instructions to improve consistency in the classification and
+documentation of the deviations at Juno-BMS.
+
+The impact of the misclassification of these NOE Only deviations has been fully evaluated. Based on the
+evaluation, we conclude that the previous assessments of impact with respect to each deviating event
+remain valid based on the following:
+    •   Product impact assessment and batch disposition status remains unaffected by the change in
+        classification of these records as the conclusions within these records remain unchanged.
+    •   Product test results remain unaffected by the reclassification of these records as the conclusions
+        within these records remain unchanged.
+
+To fully evaluate the scope of t
+                              the misclassification events, a retrospective analysis of a representative
+sample of closed deviations will be performed to further ldentify any impacted records and to better
+understand any potential inconsistencies in application of the deviation and CAPA system requirements. A
+new requirement to perform perlodic checks on closed deviations to confirm classification and consistent
+application of documentation requirements in deviation records will be added to the deviation trending
+procedure, SOP-001216, Deviation Trending Program.
+
+Section Ill summarizes corrective actions to addres.s the observations as described in the body of the
+response.
+
+II. Overview of Deviation Classification and Documentation Process
+SOP-001145, Global Deviation Management, v10.0, describes the global process for evaluating, recording,
+tracking, and investigating Go.od Manufacturing Practices (GMP) and Good Distribution Practices (GDP)
+deviations related to commercial and investigational products, materials, systems, and processes. Per SOP-
+001145, a deviation is an event that is determined to be a failure, non-conformance, or departure from
+approved procedures, established standards, processes, or regulation which may affect the safety, quality,
+identity, purity, or potency of product, have regulatory implications and/or an impact on a critical system.
+Detailed instruction for the management of deviations at the Cell Therapy Development and Operatlon
+(CTDO) sites is provided in WP-010024, CTDO Deviation Management, v3.0.
+
+To clarify the observation statement, "The following Notice of Events (NOEs) were not classified as
+Deviations", SOP-001145, Global Deviation Management, describes [REDACTED-b4]severity classifications for
+deviations and includes NOE Only as a deviation class. NOE Only events are those in which the event has
+no impact on materials, product, process, systems or equipment and the root cause of the event is known.
+Because the impact and cause are known, no furth er investigation is performed and all relevant information
+for impact and cause is documented in the deviation record.
+
+SOP-001145 defines the [REDACTED-b4] Deviation Severity Classifications as follows:
+
+Juno-BMS Highly Confidential                                                                                 12
+
+                                                                  J~.O,QI ~lh Bristol Myers Squibb ·
+
+Per SOP-001145, each deviation requires, at minimumJ documentation of the following
+
+In addition to the requirements above, any deviating event classified as Minor, Major, or Critical requires
+documentation of the root cause analysis performed in support of the investigation. As part of the
+investigation phase, the documentation must include scope, impact, root cause, and CAPA determination
+with associated effectiveness checks.
+
+Juno-BMS Highly Confidential                                                                                  13
+
+                                                                    JUNO ~llt Bristol Myers Squibb'
+
+If the deviating event is classified as NOE Only, the record is approved for closure by the record
+owner/1nvestlgator and Quality Operations. If the deviating event is classified as Minor, Major, or Critical, the
+record is approved for closure by the record owner, SME/Functional Area Management, and Quality
+Operations. For any deviating event classified as Critical, a Director level or above is required for the
+SME/Functional Area Management approval and the site Quality Head or Global Quality Head is required for
+the Quality approval.
+
+To further ensure the adequate oversight and appropriate response to deviating events across the Juno-BMS
+site, SOP-001216, Deviation Trending Program, v3.0, requires deviation trending at least (b} (4)
+Deviation trending includes an assessment of all events, including those classified as NOE Only, during the
+(b} (4}           to identify whether a trend of the same failure mode with the same cause or causal factors
+is emerging. If a trend is identified, a trend investigation may be initiated lo complete further investigation or
+root cause analysis and CAPA determination.
+
+Response (a):
+Juno-BMS will reclassify DEV-2020-02527 since the root cause of the event was not known at the time of
+initiation and investlgational sample testing was required In support of the causal analysis .
+
+Per SOP-000236, [REDACTED-b4]       ___           I Response, v6.0, processing was able to proceed as the triage
+team was unable to confirm the material was [REDACTED-b4]            In parallel to forward processing, investigational
+samples were taken and submitted to QC Microbiology for [REDACTED-b4]            and [REDACTED-b4] investigational testing.
+                                                                              1
+
+The investigational testing revealed no evidence of [REDACTED-b4]         ___ and there were no additional
+signals of [REDACTED-b4]         during downstream processing or testing. In addition, a review of the Certifica1e of
+Analysis (CoA) for the product lot, [REDACTED-b4]       , revealed all QC release testing of the final drug product
+met specifica1ion. Following the investigational testing, a decision was made to close the deviation record
+with the classification of NOE Only since the suspected [REDACTED-b4]            event was not confirmed.
+
+Juno-BMS recognizes the importance of thoroughly investigating suspected (b} (4)              and has
+performed a retrospective review from June 2019 (implementation of deviation classification system which
+includes NOE Only) to October 2020 for any prior suspected [REDACTED-b4]            events which may have been
+misclassified or closed without a full investigation. The review revealed two prior events of suspected
+[REDACTED-b4]        which were closed with a NOE Only classification.
+
+The two prior events, DEV-201.9-03253 and DEV-2019-03269, were initiated due to an observation of an
+abnormal background of a [REDACTED-b4]                 . At the time of the two prior events, the site was conducting a
+trend investigation for [REDACTED-b4]          across multiple lots, DEV-2019-03089. The [REDACTED-b4]                 for the
+two prior events were obtained following In-process testing for [REDACTED-b4]
+lnvestigational sampling and testing were performed in support of both events. The testing revealed no
+evidence of ((b) 4}                     and a decision was made to close the deviation with the classification of
+NOE Only since the suspected [REDACTED-b4]              event was not confirmed . The lots in scope of DEV-2019-
+03253 and DEV-2019-03269 were rejected due to DEV-2019-03089.
+In response to the subject observation, Juno-BMS commits to the following:
+     •   Reopen DEV-2020-02527 to reclassify the event and further investigate potential causes of the
+         abnormal [REDACTED-b4]        of the 1{b) (4)          . Target closure of the record is {b) (4) from reopening;
+         27NOV2020
+     •   Reopen DEV-2019-03253 and DEV-2019-03269 to appropriately classify each event. Target closure
+         of each record is [REDACTED-b4] from reopening; 27NOV2020
+
+Juno-SMS Hiqhly Confidential                                                                                   14
+
+                                                                     JUNO I ~lh Bristol Myers Squibb'~
+
+    •     Revise SOP-000236 to provide clear instruction that any suspected [REDACTED-b4]          event cannot be
+          closed as NOE Only when lnvestigational testing is required or a definitive root cause for the
+          observation of suspected [REDACTED-b4]       is unknown and update the appropriate training currlculums
+          to include information developed. CAPA-2020-01117 has been initiated to track the revision of SOP-
+          000236 and will be completed by1 7DEC2020
+
+Response (bl:
+Juno-BMS wishes to clarify the observation statement that, "Approximately [REDACTED-b4] JCAR0 17 lots had
+invalid test results and were identified as lots that were potentially affected by the pipettes out of tolerance
+failure." In accordance with SOP-001145, w hen [REDACTED-b4]
+
+As documented in the Interim Disposition Assessment (IDA) for the subject record, DEV-2020-02599-IDA-
+00004, Juno-BMS comprehensively evaluated affected lots for potential impact. The affected lots for the
+subject event were determined by reviewing any lots tested in Room [REDACTED-b4]
+                                            .. The assessment then focused on [REDACTED-b4]                        ___          , to assess the potential impact from the subject event. The
+assessment determined there were [REDACTED-b4] lots which had an invalid assay result during the timeframe
+evaluated, none of which were determined to have used the subject pipette. The remaining       ots in scope
+of the subject event were reviewed and each lot met the sample and assay acceptance criteria for %CV with
+no impact from the deviating event as documented in DEV-2020-02599-IDA-00004.
+
+The root cause determination and historical review performed for DEV-2020-02599 revealed the event
+required further investigation as documented in the Initial Impact Assessment field of the subject record. Prior
+to the initiation of DEV-2020-02599, an investigation was underway for a trend of QC pipettes found out of
+process tolerance during calibration, DEV-2020-01860. A review of the event description for DEV-2020-
+02599 revealed the event met the criteria used to identify the scope of the trend investigation. Therefore, the
+subject deviation was closed as NOE Only, due to the ongoing trend investigation, DEV-2020-01860, for
+cause analysis and CAPA determination.
+
+Juno-BMS recognizes the opportunity to strengthen the investigation report for DEV-2020-02599.
+
+In response to the subject observation, Juno-BMS commits to the followfng:
+     •  Reopen DEV-2020-02599 to re-classify and summarize the findings of the trend investigation into the
+        subject record. The target closure of the record is '[REDACTED-b4] from reopening: 27NOV2020
+
+Response (c):
+Juno-BMS wishes to clarify the observation statement that, "Management counseling of the manufacturing
+operators was completed but a CAPA, per SOP-001151, with Effectiveness Checks for the management
+counseling corrective action, was not implemented," SOP-001145, Global Deviation Management, states that
+if a CAPA is not requked a justification indicating why a CAPA will not be initiated must be documented. For
+each deviation record, [REDACTED-b4] , our electronic deviation management system, requires the record owner to
+answer the question "Is CAPA Required?" to advance the deviation workflow to closure. lf the answer is 'No',
+
+Juno-BMS Highly Confidential                                                                                   15
+
+                                                                   JUNO I ~11• Bristol Myers Squibb"
+
+[REDACTED-b4] requires the record owner to document a justification for the decision before advancing the workflow.
+The justification is then reviewed and approved by Quality as part of the record closure. With respect to the
+subject event, the action of personnel counseling was performed during the course of the investigation and
+documented within the deviation record .
+
+For the subject deviation, the failure of [REDACTED-b4]                                                     was an
+isolated event caused by operator error. As an immediate action to the observed event, the product was
+isolated from the process flow and new materials were obtained to forward process. After setting up with the
+new materials, the product was forward processed with the correct [REDACTED-b4]                         ·. The
+product impact was determined through a review of [REDACTED-b4]                                                                                       therefore there
+is no product impact due to this event. Based on this information, the decision was made for area
+management to counsel the involved personnel on the importance of maintaining focus during execution of
+GMP activities. As detailed In the investigation report, the personnel counseling was completed prior to the
+closure of the deviation record . Therefore, a CAPA record was not initiated to track the completion of the
+counsellng .
+
+The current practice at Juno-BMS for measuring effectiveness of personnel counseling completed during the
+course of an investigation is through event historical review and/or the deviation trending program . Each
+event requires a historical review to determ ine if the event is a repeat occurrence. If the event is determined
+to be a repeat occurrence, an assessment of any actions taken in response to the prior event is requited as
+part of the investigation . Therefore, if a previous corrective or preventive action ts determined to be
+ineffective, a new CAPA with a novel mechanism to address the failure will be required . For 1he subJect
+event, the personnel counseling is documented within the deviation record. So, if a subsequent event with
+the same failure mode was to occur the historical revrew would identify the prior event and the effectiveness
+of prior counseling would be assessed as part of the subsequent event investigation. A query of the Juno­
+BMS deviations revealed that the subject event is an isolated Incident which has not occurred outside of
+DEV-2020-02726.
+
+In addition to the historical review, SOP-001216, Deviation Trending Program, requires deviation trending at
+least {b) (4)           , Devtation trending includes an assessment of all events, including those classified as
+NOE-Only, during 1[REDACTED-b4]       _ _ ·. If a negative trend is identified, a trend investigation may be initiated
+to complete further investigation or root cause analysis and CAPA determination. Each of the f}i} (4) aspects
+of the deviation program, [REDACTED-b4]                                            _ _ _ _., will identify if a
+corrective or preventive action had the intended effect to address the failure.
+
+In response to the subject observation, Juno-BMS commits to the following:
+     •  Develop a procedure to ensure a consistent response process and documentation practices for
+        human error related events. This action will be tracked in CAPA-2020-01117 and will be completed
+        by [REDACTED-b4]
+     •  Revise WP-010024 to provide instruction for managing corrective actions and corresponding
+        effectiveness checks, which are implemented during an open Investigation . Thls action will be
+        tracked in CAPA-2020-0 1117 and will be completed by [REDACTED-b4]
+
+Juno-8MS Highly Confldential                                                                                 16
+
+                                                                  JUNO I ~11, Bristol Myers Squibb"
+
+Ill. Summary of Commitments to Address the Observation
+In response to the subject observation, and as previously stated within the response to each specific
+observation above, Juno-BMS commits to the following:
+      • Four deviation records will be reopened to address reclassification and to document relevant
+        information as described in this response, Target closure of each record is [REDACTED-b4] from reopening
+        27NOV2020:
+        a. DEV-2020-02527
+        b. DEV-2019-03253
+        c. DEV-2019-03269
+        d. DEV-2020-02599
+      • Complete CAPA-2020-01117 to track the revision of SOP-000236 to provide clear instruction that
+        any suspected [REDACTED-b4]          event cannot be closed as NOE Only when [REDACTED-b4]
+                                                                                   . Target completion
+        date: [REDACTED-b4]
+    •   Complete CAPA-2020-01117 to develop a procedure to ensure a consistent response process and
+        documentation practices for human error related events. Target completion date: 1[REDACTED-b4]
+    •   Complete CAPA-2020-01117 to track revision of WP-010024 to provide instruction for managing
+        corrective actions and corresponding effective checks, which are implemented during an open
+        investigation. Target completion date: [REDACTED-b4]
+
+Additionally, to ensure a holistic assessment of the deviation classification process, Juno-BMS commits to
+the following:
+     •   Complete CAPA-2020-01117 to review training materials specific to deviation classification and
+         revise as necessary to ensure comprehensive and clear training is delivered for classifying deviating
+         events . Target completion date: (b) {iC
+     •   Complete CAPA-2020-01117 to perform a retrospective review of a representative sampling of
+         deviation records completed between the period of June 2019 to October 2020, to evaluate deviation
+         records are appropriately classified, and conclusions are complete and justified . June 2019 marks
+         the start of the current deviation classification scheme at Juno-BMS . Target Completion Date:
+         {b) (4)
+     •   Complete CAPA-2020-01117 to track the revision to SOP-001216 to require a periodic review of a
+         representative sampling of deviation records to ensure each event is appropriately classified. Target
+         Completion Date: '{b) (4}
+
+IV. Conclusion
+Juno-BMS is confident in the effectiveness of our deviation management system , Nonetheless, in response
+to the learnings from this inspection , we are committed to reviewing our deviations management program to
+identify enhancement opportunities. The <:3ssessment of our training materials and update of our procedures
+will further enhance our investigations into deviating events and ensure that our deviation records are
+appropriately Classified, thorough, timely, unbiased. well-documented , and scientifically sound. consistent
+with the FDA's guidance.
+
+Juno-BMS Highly Confidential                                                                              17
+
+                                                                  JUNOI (111i sns· toIMyers sQUI·bb•
+                                                                   . NO
+
+Observation #3:
+The written procedure for Manufacturing Material Visual Inspection, SOP-000512, dated 20Jun2020, defines
+the method used to inspect raw, intermediate and Formulated Drug Product (FOP) materials for foreign
+particulates and defects, and applies to the visual inspection of GMP materials used throughout the
+manufacturing process. SOP-000512 does not specify when in the manufacturing process (b 4)
+intermediate materials, [REDACTED-b4]           1 and their immediate containers are inspected for [REDACTED-b4],
+Specifically,
+
+    a [REDACTED-b4]
+    b [REDACTED-b4]
+Response
+I. Response Summary
+Juno-BM$ understands the importance of clear written procedures to ensure production and process
+controls are established, executed and documented concurrently.
+
+We acknowledge that SOP-000512, Manufacturing Material Visual Inspect/on, v5.0, provides instructions for
+performing container [REDACTED-b4]           inspections and documenting in the Electronic Batch Record (EBR) at
+(b) 4                  of the process . However, we agree that SOP-000512 and the EBR should be
+strengthened to provide specific instructions regarding Inspection of intermediate containers during the
+ b 4                          steps of the JCAR017 manufacturing process .
+
+As an immediate action, SOP-000512 was reviewed and will be revised by (b) {4)           to fnclude the specific
+instructions on how to perform the inspection process during [REDACTED-b4]                      steps. In addition,
+the EBR will be revised to enable operators to document the inspection results directly into the EBR
+1
+ b) {4)                            and this will be completed by (b (4)
+
+Operators perform and document inspection of containers per SOP-000512 at[REDACTED-b4]                        of the
+process and are trained to inspect raw materials and intermediates using SOP-000512 prior to use of the
+material. Any material failures such as (b) 4)        are required to be investigated per WP-010024 CTDO
+Deviation Management, therefore there is no impact on product quality due to the lack of specificity in the
+current procedure.
+
+Corrective actions will be taken as defined in section IV to revise SOP-000512 and the associated electronic
+batch record to provide specific instructions on when to perform the inspection and to enable the
+documentation of the inspection results. Other manufacturing processes will also be evaluated to ensure we
+meet the same standards for documenting the performance of steps in the manufacturing process . These
+actions will be tracked in CAPA-2020-1089 and CAPA-2020-1090.
+
+Section Ill summarizes corrective actions to address the observations as described in the body of the
+response.
+
+Juno BMS Highly Consider tial                                                                               18
+
+                                                                    JUNOI ~lh Bristol Myers Squibb'
+
+II. Overview of Manufacturing Material Visual Inspection Process
+Visual inspection of product containers occurs and is documented in the [REDACTED-b4] Electronic Batch Record (EBR)
+during the following unit OQerations:
+                                                                                                  -
+    [REDACTED-b4]
+In addition to these inspections of product containers which are documented in the [REDACTED-b4] EBR, SOP-000512
+governs the general pre-use inspection of raw, intermediate, and in-process materials used throughout the
+manufacturing process . Operators are trained to inspect raw materials and intermediates using SOP-000512
+[REDACTED-b4]                                                                per WP-010024 CTDO Deviation
+Management. RPT-000591 , [REDACTED-b4]                Risk Assessment, is used when a deviation for [REDACTED-b4] is
+initiated to understand risk factors and mitigation for [REDACTED-b4]
+
+Response Ca) and (b):
+The existing visual inspection steps at '[REDACTED-b4]         ___            .,..--,-,-                  coupled
+with the execution of SOP-000512 requirements to inspect raw materials and intermediates at [REDACTED-b4].ensures high detectability of any [REDACTED-b4]        and that appropriate actions are subsequently taken.
+Juno-BMS recognizes the opportunity for improvement of the procedures and documentation related to the
+visual inspections and will revise, SOP-000512 and the (b) (4} electronic batch record will be revised to
+provide instructions governing the inspection of {b) (4}        containers and capture the documented
+evidence of the inspection at each of the following manufacturinq ste12s:
+
+    [REDACTED-b4]
+The revision to SOP-000512 and updates to the [REDACTED-b4] to collect the documented evidence of the Inspections
+on the JCAR017 commercial EBR will be implemented by [REDACTED-b4]
+
+It is important to note that Juno-BMS has taken a holistic approach in evaluating SOP-000512 and how
+visual inspections are documented in the [REDACTED-b4] electronic bateh records. As a part of this response, Juno­
+BMS has identified that the visual inspection of product containing materials can be further enhanced through
+the addition of an additional check to the list above:
+      • SOP-000211 [REDACTED-b4]        Operation and Maintenance will be revised to add '[REDACTED-b4]               check
+         to the b) (4} sampling block and a check       (4) __                                  . This change will
+         be completed by , b) (4)
+
+Additionally, as a post implementation activity related to changing the JCAR017 commercial EBR, all
+JCAR017 clinical EBR records will be aligned to collect the documented evidence of visual inspection
+described in SOP-000512. The update to JCAR017 clinical EBR record s will be completed by [REDACTED-b4]
+
+Juno-BMS Highly Confidential                                                                                  19
+
+                                                                    JUNO                    · toI Myers squi'bb'"
+                                                                     ,. ,...,.,." I ~111i Bns
+
+Ill. Summary of Commitments to Address the Observation
+In response to the subject observation , and as previously stated within the response to the observation
+above, Juno-BMS commits to the following:
+      •  Revise SOP-000512 to provide specific instructions for the inspection of 1[REDACTED-b4]         containers in
+        [REDACTED-b4]                                 . This action will be tracked in CAPA-2020~1089 and will be
+         completed by [REDACTED-b4]
+      •  Revise SOP-000211 1[REDACTED-b4]      Operation and Maintenance to add (b (4)                   check to the
+        [REDACTED-b4] sampling block and a check [REDACTED-b4]                  ~~=               . This action will be
+         tracked in CAPA-2020-1090 and will be completed by (b) {4 )
+      •  Revise the JCAR017 commercial EBR to enable the concurrent documentation of the inspection
+         outcomes described in SOP-000512 . This action will be tracked in CAPA-2020-1 089 and will be
+         completed by  [REDACTED-b4]
+      •  Revise the JCAR017 clinical EBR records to enable the concurrent documentation of the inspection
+         outcomes described in SOP-000512, This action will be tracked in CAPA-2020-1089 and will be
+         completed by [REDACTED-b4]
+
+IV . Conclusion
+Visual inspection of materials utilized during the manufacturing process is currently conducted to ensure
+detection of [REDACTED-b4] prior to use and that appropriate action is taken in response to any detected
+[REDACTED-b4]    Operators are trained to inspect raw materials and intermediates using SOP-000512 prior to use
+and escalate any material failures such as [REDACTED-b4]          per WP-010024, CTDO Deviation
+Management. Revisions to SOP-000512 and the [REDACTED-b4] electronic batch record described in Section Il l and
+Section IV of this response will be executed to more clearly specify when the visual inspections are
+conducted and to require documentation in the EBR. We believe that these enhancements will strengthen
+our procedures to ensure that raw and intermediate materials are free of defects.
+
+Juno BMS Hlghly Confidential                                                                                  20
+
+                                                                     JUNO I ti I Bristol Myers Squibb"
+
+Observation #4:
+Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are
+not established or folfowed. Specifically,
+
+On 08OCT2020, we observed the aseptic filling of drug product {DP) Lot [REDACTED-b4]              the ISO[REDACTED-b4]                   , in the [REDACTED-b4] __                    ;, Rm [REDACTED-b4] We observed the following
+deficient aseptic practice.
+
+    a.    We observed an aseptic verifier[REDACTED-b4] his gloves with sterile [REDACTED-b4]                 before
+          performing personnel monitoring (PM) of his gloves, SOP~000567, entitled "ISC[REDACTED-b4] Environmental
+          Monitoring and IS O[REDACTED-b4]Personnel Monitoring", VP10. 0, section 15. 2 states [REDACTED-b4]
+          (b) (4,                                                             ,
+                                                                                          (4)
+    b.    We also observed an aseptic operator performing viable surface monitoring of the [REDACTED-b4]
+                                                                                                 (4) For each
+          sample collected, the operator [REDACTED-b4]                                                 . After
+          completing the surface monitoring, he proceeded to perform PM of his gloves. SOP·000567, entitled.
+                                Monitoring and ISO [REDACTED-b4] Personnel Monitoring", V10.0, section 13.6 states[REDACTED-b4]
+          "ISO[REDACTED-b4]Environmental
+
+          [REDACTED-b4]
+Response:
+I. Response Summary
+Juno-BMS understands the importance of personnel consistently following established procedures for
+environmental and personnel monitoring , including SOP-000567, ISO[REDACTED-b4]EnvironmentalMonitoring and ISO
+[REDACTED-b4] Personnel Monitoring, v10 .0, In accordance with SOP-001145 , Global Deviation Management, a
+deviation DEV-2020-03108 was initiated on 15OCT2020 to investigate the observed failures to appropriately
+perform personnel monitoring ,
+
+Immediate action was taken to investigate this observation and to correct the contributing factors and known
+root cause.
+    •   A deviation DEV-2020-03108 was initiated to fully investigate both observations. Preliminary
+        analysis indicates that the sequence of steps defined in SOP-000567 was the root cause of the
+        observation related to the verifier[REDACTED-b4]  their hands prior to personnel monitoring and was a
+        contributing cause of the performer {b) (4)              prjor to performing environmental monitoring.
+        SOP-·000567 will be revised by 15DEC2020 to clarify sampling steps to ensure personnel [REDACTED-b4]
+    •     The operators involved with cleaning the [REDACTED-b4]        after surface monitoring were counselled on
+          the requirement in SOP-000567 to perfomib) (4)
+          [REDACTED-b4]    •. Awareness training will be delivered in November to all operators performing personnel
+          monitoring in ISO(b) an
+                               (4)asinterim measure until the SOP and training material revis·ions are
+          complete.
+                         [REDACTED-b4]
+Based on review of !SO EM data ahd finished product test data, there 1s no impact to product test results or
+product quality. This analysis is based on the evaluation of the history of ISO environmental dala in total
+and finished product sterility test results.
+
+Juno-BMS Highly Ccnfldential                                                                                   21
+
+                                                                    JUNO
+                                                                      ... . . .,,.", I t1111 srlS
+                                                                                               · tO·1Myers sQUI·bb'
+
+    1.   The followin q environmental data from ISO[REDACTED-b4]wasincluded in the imoact analvsis:
+
+    2. Finished product testing, specifically review of finished product sterility testing from the time period of
+       [REDACTED-b4]         through (b 4)         , indicates all results have met specifications, further supporting
+       control of the ISO environment.
+
+As mentioned, immediate actions have been taken to revise the affected procedures and training materials
+rela ted to personnel monitoring. Upon completion of D EV-2020-03108, the root cause will be further
+assessed to identify any additional corrective actions, The target date for closure of DEV-2020-03108 and
+initiation of CAPAs to document correction actions is 14NOV2020.
+
+Section Il l summarizes corrective actions to address the observations as described in the body of the
+response.
+
+II. Overview of Deviation Investigation and Personnel/Environmental Monitoring Process
+Personnel and Environmental Monitoring Process
+SOP-000567, ISO[REDACTED-b4] Environmental Monitoring and ISO[REDACTED-b4]Personnel Monitoring, governs the set-up,
+collection, [REDACTED-b4]
+             submission. plate management and results analysis of environmental monitoring data collected
+during ISO operations.
+         [REDACTED-b4]
+The ISO Environmental Monitoring program is an important laboratory control. This program provides
+meaningful information on the quality of the aseptic processing environment. Monitoring the quality of the
+ISO(b) environment includes the following:
+
+The EM program is designed to assess the quality of the ISO[REDACTED-b4]environment
+                                                                          lo ensure it meets all
+requirements defined in our procedures.
+
+Juno-BMS Highly Confidentlal                                                                                  22
+
+                                                                    JUNO                    · toIM yers squi'bb~
+                                                                     ,.,...,... " I t111a Bns
+
+Deviation Investigation
+The observation of an aseptic verifier (non-performer) [REDACTED-b4] gloves with sterile [REDACTED-b4]                _
+before performing personnel monitoring (PM) resulted in the initiation of investigation DEV-2020-03108
+(Procedure Misalignment for ISO [REDACTED-b4]               Between SOP-001094 and SOP-000567) on 15OCT2020,
+during the inspection. The additional observation of the operator (performer} performing personnel monitoring
+after sanitizing the viable surface monitoring site with sterile [REDACTED-b4] has been included in the scope of DEV-
+2020-03108. In this event, the operator cleaned (b) {4)                                                      after
+taking the surface sample. Although the surface sample was correctly collected, the operator handled an
+[REDACTED-b4] prior to personnel monitoring. SOP-000567 requires that personnel monitoring be completed [REDACTED-b4]
+(b) {4}
+
+Response (a):
+During the inspection, a verifier, during [REDACTED-b4] operation, was observed performing personnel monitoring
+[REDACTED-b4]                                                ,. Although instructions in SOP-000567 require that
+operators (b} (4)              __________ ____ p e r f o r                                     personnel
+                                                                                                 ming
+monitoring, it is acknowledged that the procedure should be clarified to more clearl'y state the sequence of
+actions that should be taken.
+
+The followino seauence is currently defined in SOP-000567:
+
+    [REDACTED-b4]
+Although a subsequent instruction in SOP-000567 requires that (b) ) ((4)
+[REDACTED-b4]                                     , the sequence above requires sanitization of gloves and
+{b) (4)                                             ;. This sequence of steps creates the condition where
+the verifier's (b 4                                          ),
+
+ To address this observation, SOP-000567 (ISO[REDACTED-b4]Environmental   Monitoring and ISO (b){4)Personnel
+ Monitoring) will be modified to ensure that verifier (non-performer) personnel monitoring occurs {b) (4)        ...
+[REDACTED-b4]                                                                              ). This will ensure that
+ verifier personnel monitoring does not occur [REDACTED-b4]      . More specifically, SOP-000567 will be modified to require that personnel monitoring
+ of the verifier occurs in the following, revised sequence:
+
+    [REDACTED-b4]
+Response Cb):
+During the inspection an aseptic performer, during '[REDACTED-b4]    operation, was observed to sanitize a sampling
+site with sterile [REDACTED-b4]                                          . SOP-000567, step [REDACTED-b4] states to :[REDACTED-b4]
+
+Juno-BM S Highly Confidential                                                                                   23
+
+                                                                 JUNO I ~lh Bristol Myers Squibb'"
+
+It should be noted that the operator did not[REDACTED-b4]                                       . The [REDACTED-b4]
+samples were correctly collected.
+
+The concern raised during the inspection was that since the operator handled the [REDACTED-b4]            , the subsequent personnel monitoring would not be representative of the aseptic
+manipulation activities performed within the ISO[REDACTED-b4]environment
+                                                               since the operator's glove [REDACTED-b4]   -
+[REDACTED-b4]
+To address the observation, SOP-000567 will be modif ied to ensure that the ISO Jerformer personnel
+monitoring occurs [REDACTED-b4]         - - ~ - - ~ - ____ . In the current state, SOP-000567
+provides instructions to the operator to collect EM samples in the following sequence:
+
+    [REDACTED-b4]
+Juno-BMS notes a review of the SOP found that the process could be enhanced by implementing the
+following, revised sequence:
+
+    [REDACTED-b4]
+By executing the sequence of EM sample collection in the revised order, the personnel monitoring samples
+are [REDACTED-b4]         and the potential failure mode of Inappropriately [REDACTED-b4]                                                      is eliminated from the process. Juno-BMS wishes
+to reiterate that historical EM results demonstrate that the site's-controlled environments have been
+maintained in a state of control. Therefore, there is no product impact associated with the existing SOP-
+000567 cleaning process.
+
+Ill. Summary of Commitments to Address the Observation
+In response to the observation and as previously stated within the response, Juno-BMS commits to the
+following:
+      • SOP-000567 will be modified to ensure that the ISO[REDACTED-b4]performer     personnel monitoring does not
+        occur [REDACTED-b4]                                       . This action will be tracked in CAPA-2020~0 1077
+         and wili be completed by 15DEC2020
+      •  SOP-000567 will be modified to en sure that the verifier (non-performer) personnel monltoringoccurs
+        [REDACTED-b4]                 to ensure that personnel monitoring is not performed [REDACTED-b4]                             . This action will be tracked in CAPA-2020-01077 ana will be
+        complete by 15DEC2020
+      • As a part of the 15DEC2020 updates to SOP-000567, training will be provided to SOP users
+         including operators, aseptic trainers and SOP authors on the following topics:
+              o The specific procedural changes implemented to correct the observations 4(a) and 4(b)
+
+Juno-BMS Highly Confidential                                                                              24
+
+                                                                       JUNO I ~lh Bristol Myers Squibb' '
+
+             o   The microbiological and quality rationaJe for the changes as they apply to the observations of
+                 (b (4)
+             o   A comprehensive review of procedures for environmental and personnel monitoring defined
+                 in SOP-000567 will be performed .
+
+The comprehensive review of SOP-000567 will be completed by [REDACTED-b4]
+
+IV. Conclusion
+To reduce the possibility for operator error, Juho-BMS will implement a revised SOP-000567 through CAPA-
+2020-01077; which will change the procedural flow to prevent recurrence of both subject observations. In
+addition, a holistic review of the procedure will be conducted under CAPA-2020-01077 to ensure that the
+requirements in SOP-000567 meet the environmental monitoring standards and provide tools for
+effectiveness evaluation .
+
+As previously stated , the disinfection of performer or verifier (non-performer) gloves 1[REDACTED-b4]
+   (4)                 does not affect the following ISO[REDACTED-b4]EM
+                                                              samples:
+
+    [REDACTED-b4]
+The environmental monitoring data collected from the ISO environment provides a high degree of
+assurance that the environmental quality of the ISO[REDACTED-b4]environrnent
+                                                                   was not affected by the subject
+observations. The proposed scope of CAPA-01077 defines the appropriate steps to improve the process and
+prevent recurrence of the subject observations.
+
+Juno-BMS Highly Confidential                                                                               25
+
+                                                                        JUNO ~It, Bristol Myers Squibb"
+
+Observation #5:
+Laboratory controls do not include the establishment of scientifically sound and appropriate specifications
+and test procedures designed to assure that drug products conform to appropriate standards of {dentity,
+strength, quality and purfty. Specifically,
+
+        a.   MET-000054, entitled, "Bacterial Endotoxin Test Method", VB.0 is deficient in that it fails to
+             specify the minimum time required for the adequate (b (4)
+                                                                    1
+
+             [REDACTED-b4]               ;
+
+        b.   On 13OCT2020, we observed [REDACTED-b4] DP lots [REDACTED-b4]                  assessments in the Analytical
+             Chemistry RM [REDACTED-b4] We observed the analyst did not [REDACTED-b4]reference standards for[REDACTED-b4]
+             assessment; she also did not [REDACTED-b4] test sample for [REDACTED-b4] assessment MET-001013., entitled
+             "Appearance by Visual Inspection", V6.0, section 11.6 states [REDACTED-b4]
+             (b) 4}                                1. Additionally, section 11. 7. 1 states to (b) (4}
+             [REDACTED-b4]
+
+Response:
+I. Response Summary
+Juno-BMS understands that laboratory controls must include the establishment of scientifically sound and
+appropriate test procedures and specifications designed to confirm identity, strength, quality, and purity.
+
+The company's qualification and validation program assures the accuracy and reliability of testing performed
+in quallty control laboratories, as described in Section II. Immediate actions were taken to investigate the
+discrepancies and correct potential contributing factors until corrective actions are completed:
+    1. Interviews were conducted with QC Microbiology trainers and laboratory analysts to determine the
+         [REDACTED-b4] practices of the endotoxin samples w hen performing the endotoxin tests.
+    2. Awareness training for all QC Microbiology analysts will be conducted, as an interim measure, to
+         ensure continued consistent practice for minimum [REDACTED-b4]
+
+                              .. The awareness training will be completed by 13NdV2020.
+    3. DEV-2020-03113 was initiated to investigate the devlation from MET-001013, Appearance by Visual
+       lnspection, v6.0.
+    4. Awareness training was provided to all QC associates who are qualified on MET-001013 on
+        16OCT2020, to ensure the following:
+           o The [REDACTED-b4] reference standard is [REDACTED-b4]4)
+             o    The test samples are [REDACTED-b4]
+
+Potential impact to product quality has been evaluated. Based on this assessment we conclude that the
+[REDACTED-b4] discrepancies have no impact to product test results.
+
+    •    Although the current method lacks the specificity on sample (b} (4)           for endotoxin testing, the
+        performance of the test in practice is (b} (4)
+        [REDACTED-b4]                                                   . A study to further evaluate (b} (4}
+        [REDACTED-b4] will be conducted to further substantiate the minfmum [REDACTED-b4]       ,
+
+Juno-BMS Highly Confidential                                                                                    26
+
+                                                                  JUNO tll Bristol Myers Squibb'
+
+    •     A review of the source for the Appearance Test Method, MET-001013 [REDACTED-b4]                         ) concluded that b) (4)               is not requ ired when
+          assessing for (b) (4}
+
+Section Ill summarizes corrective actions to address the observations as described in the body of the
+response .
+
+II. Overview of Laboratory Controls
+SOP- 000237, Analytfcat Method Qualification and Validation , v3.0, provides guidance for performing
+qualification and validation of test methods in compliance with current Good Manufacturing Practice
+requ irements. As per th is SOP , compendia! methods are verified to demonstrate that the analytical laboratory
+can replicate the standard method with an acceptable level of performance and that the rnethod is suitable
+under actual cunditions of use . Successful implementation of the bacterial endotoxln test method is
+documented in RPT-000396, Method Verification Report: JCAR017 Bacterial Endotoxin Test Method (TM-
+0054) and successful implementation of the Appearance test method Is documented in RPT-001222, Method
+Transfer Report of MET-001013 Appearance by Visual Inspection . SOP-000237 ensures alignment between
+the val idation/verification outcome and the test procedures that govern routine testing,
+
+Response (a):
+The test procedure, MET ~000054 , Bacteria{ Endotoxin Test Method, v8.0, is confirmed to be in alignment
+w ith the method verification report (RPT-000396); however, neither document contains specific detail
+regarding the minimum length of time required for (b) 4                      ,.
+
+A study will be conducted to establish [REDACTED-b4]                                                      will
+subsequently be incorporated into MET-000054, Bacterial Endotoxin Test Method, through the change
+control process per SOP-002081, Global Change Management in (b) (4} ·, v10 .0. CAPA-2020-01059 has
+been initiated to track this action and will be completed by [REDACTED-b4]
+
+Response (b):
+On 15OCT2020, DEV-2020-03113 was initiated to investigate the deviation frorn MET-001013, Appearance
+by Visual Inspection, v6.0 described in the observation . In addition , on 16OCT2020, an awareness training
+was provided to all QC associates who are ualified on MET -001013, to ensure the following :
+     a. {b) (4      reference standard is [REDACTED-b4]
+         assessment and
+     b. the test sample.s are [REDACTED-b4]
+
+MET-001013 is a compendia! method that describes the procedure for determining [REDACTED-b4]                                                                                   . A summary of
+the test method execution procedure is as follows :
+
+                                                                                                           27
+
+                                                                   JUNO I t1h Bristol Myers Squibb'
+
+    [REDACTED-b4]
+During the investigator's observation on 13OCT2020, the QC analyst was observed performing the
+assessment for [REDACTED-b4]              which are described in sections 11 .6 and 11.7 of MET-001013. Through
+interview with the QC analyst conducted as part of the investigation for DEV-2020-03113, the QC analyst
+indicated that the [REDACTED-b4]                 standards described in the note above step 11 .6.1 was performed
+during step 11 .4 of the method as part of the system suitability assessment and prior to [REDACTED-b4]
+assessment section 11 .6. Juno-BMS will revise the test method requires revision to ensure that the reference
+standard is [REDACTED-b4]                                                                              . The deviation
+did not have an impact to the reported results as the test results are [REDACTED-b4]              per section 12.0 of the method . During the deviation investigation interview, the data
+verifier confirmed that the results were verified by [REDACTED-b4]                         ner section 11.6.1 . The results of the verifier match those (b) (4
+[REDACTED-b4]
+Investigation DEV-2020-03113 also addresses the observation that the QC analyst did not (b) (4
+[REDACTED-b4]                       assessment as required in section 11. 7 of MET-001013, instead, the QC analyst
+[REDACTED-b4]                                          . A review of the source for the test method [REDACTED-b4]                                              ) concluded that (b) 4)
+[REDACTED-b4]                               was originally included in the method because it is part of the 1(b) (4}
+[REDACTED-b4]           method for visual inspection designed to assess [REDACTED-b4]                                 . MET-001013 is not used to assess for ,[REDACTED-b4]
+is unnecessary. [REDACTED-b4] of the test sample is performed as part of sample preparation and '[REDACTED-b4]
+assessment in test method sections 11.4 and 11.5. An investigation is initiated if the sample is not
+(b} (4)                            . Juno-BMS acknowledges that the test method requires revision to remove
+the requirement for [REDACTED-b4]                             assessment. The deviation did not have an impact on
+the test result as the test sample was [REDACTED-b4]                            assessment in test method section
+11 ,5 and [REDACTED-b4]                                       would have an impact on [REDACTED-b4]    as the test sample
+[REDACTED-b4]
+
+An evaluation of the MET-001013 training program, along with interviews of all qualified QC analysts and
+trainers of the test method indicates QC analysts understood the requirement for [REDACTED-b4]
+standard [REDACTED-b4]                         to test samples.
+
+Based on the findings from the deviation investigation, MET-001013, Appearance by Visual Inspection, v6.0,
+will be revised to clarify when to [REDACTED-b4]         reference standard and to remove the requirement of
+[REDACTED-b4]                                                  . Revisions will be managed through the change
+control process per SOP-002081 , Global Change Management        in [REDACTED-b4]   v10.0. CAPA-2020-01073 has
+been initiated to track the method and relevant training document revisions and will be completed by
+ b 4
+
+Juno-BMS Highly Confident1RI                                                                                28
+
+                                                                   JUNOI ~Iii Bristol Myers Squibb'"
+
+Ill. Summary of Commitments to Address the Observation
+In response to the subject observation , and as previously stated within the response to each specific
+observation above, Juno-BMS commits to the following:
+      • A study will be conducted to establish [REDACTED-b4]
+        will subsequently be incorporated into MET-000054, Bacterial Endotoxin Test Method, through the
+        change control process per SOP-002081, Global Change Management in [REDACTED-b4] :, v10.0. CAPA-
+        2020-01059 has been initiated to track this action and w ill be completed by [REDACTED-b4]   . Awareness
+        training for all QC Microbiology analysts will be conducted by 13NOV2020, as an interim measure, to
+        ensure continued consistent practice for minimum [REDACTED-b4]
+      • Revise MET-001013, Appearance by Visual Inspection, v6.0, to clarify [REDACTED-b4]
+        reference standard and to remove the requirement of [REDACTED-b4]    This action will be tracked in CAPA-2020-01073 and will be completed by [REDACTED-b4]
+
+Additionally, to ensure a holistic assessment of the release test methods, Juno-BMS commits to the
+following:
+     •   Perform a comprehensive review of release test methods to verify that the required level of clarity is
+         provided for each method. Opportunities to provide clearer instructions will be tracked and the
+         appropriate change notice will be performed. This action will be tracked in CAPA-2020-01114 and
+         will be completed by (b) {4)
+
+IV. Conclusion
+Laboratory controls include the establishment of scientifi cally sound and appropriate specifications and test
+procedures designed to assure that drug products conform to appropriate standards of identity, strength,
+quality and purity. SOP-000237 "Analytical Method Qualification and Validation" provides requirements for
+validation and verification of ana'lytical methods and ensures alignment between the protocol outcome and
+the test procedures . Juno-BMS is committed to continuous improvement of its test methods and validation
+process, as defined in the response.
+
+Juno-BMS Highly Conf1dent1al                                                                                29
+
+                                                                  JUNOI 1111 Bristol Myers Squibb"
+
+Observation #6:
+Deviations from written test procedures are not justified to assure compliance with established specifications
+and standards.
+
+On 07OCT2020 in the Environmental Monitoring Laboratory Rm (bl (4) we randomly selected and inspected
+EM plates that had been enumerated, counts verified by a second verifier, and results recorded in LIMS
+earlier the same day. We observed1[REDACTED-b4] 1 of the inspected EM plates showed discrepant enumeration
+results. The observed discrepancies were confirmed by the firm's management.
+
+Response:
+I. Response Summary
+Juno-BMS understands the importance of compliance with established specifications and standards.
+We acknowledge the dfscrepancy detected during the inspection where{b) (4) of the inspected EM plates
+showed discrepant enumeration results after the plates had been read, verified by a second verifier and
+recorded in LIMS.
+
+Immediate action was taken to Investigate the discrepancy and c.orrect potential contributing factors in the
+interim until a comprehensive root cause analysis and corrective actions are completed.
+     • A deviation DEV-2020-02989 was initiated to fully investigate the discrepancy. Preliminary analysis
+         indlcates that factors such as [REDACTED-b4]
+                                                                                   may have contributed to the
+         enumeration discrepancies . Through interviews and review of training records and training material it
+         was determined that the involved personnel are qualified and proficient in enumeration of colonies
+         and were following procedures during the enumeration and verification activity
+     • [REDACTED-b4]                        was installed to facilitate detection of colonies
+     • Awareness training for QC Associates regarding the discrepancies was conducted, highlighting the
+         detection challenges such as [REDACTED-b4] on the plates, and [REDACTED-b4]
+                                      1
+                                                                                      which may [REDACTED-b4]                                       . QC Associates are also required to escalate issues or
+         inadequacies when identified
+
+The impact of the EM plate enumeration discrepancies has been fully evaluated, Based on this assessment,
+we conclude these discrepancies have no impact on the product test results or product quality based on the
+following: [REDACTED-b4]
+                plates described in the observation were [REDACTED-b4]                   and remained below the
+Alert Level and Action Limit upon correction of the result. Therefore, there was no impact to the f inal EM
+sample results due lo the enumeration discrepancy.
+
+We are confident that our EM data continues to accurately reflect the environmental state of our facility.
+The impact assessment of this event takes into account the purpose and nature of environmental monitoring,
+the level of the discrepancy and information provided in (b) 4)
+[REDACTED-b4]                             ., which acknowledges the[REDACTED-b4]                                                                         . It states: "[REDACTED-b4]
+
+However, it is recognized that continuous improvement of our EM program including ensuring the accuracy
+of our plate enumeration and verification method is required .
+
+Juno-BMS H ighly Confldentlal                                                                              30
+
+                                                                     JUNOI~llt Bristol Myers Squibb.
+
+         •   EM data is reviewed on [REDACTED-b4]       basis to assess for trends in our controlled areas. Review of
+             our [REDACTED-b4]    EM trend reports indicates the environment is operating in a state of control
+         •   An initial assessment concluding low impact to our EM data is supported based on review of the
+             observed EM plate count enumeration discrepancy, and review of our [REDACTED-b4]         EM trend reports
+             supporting that the environment continues to operate in a state of control
+
+Section Ill summarizes corrective actions to address the observations as described in the body of the
+response.
+
+II. Overview of Enumeration Process
+SOP-000229, Colony Counting, v6.0, describes the method for colony enumeration. GED-001207, Trainer
+Job Aid- Microbfa/ ID and Plate Processing, v1 .0, provides instruction and requirements for the qualification
+of all QC Associates on this activity. The task of colony enumeration is performed on plates obtained from
+the environmental monitoring program. The procedure requires an initial count be performed by a trained QC
+Associate. This QC Associate enters the initial plate counts into LIMS. The same plates are then evaluated
+by a second QC Associate, who performs verification of each of the documented counts that are recorded in
+LIMS. Discrepant results that are identified by the verifier must be corrected as per SOP-000431 General
+Use of LJMS EM Module, v5.0.
+
+Response:
+The environmental monitoring plates in scope of this observation were all sampled from the ISO[REDACTED-b4]
+environment. The alert levels for this environment classifioation at the facility vary from [REDACTED-b4]CFU to [REDACTED-b4]CFU
+[REDACTED-b4]                               CFU to [REDACTED-b4]CFUfor surface monitoring, depending on the room . For each
+of the (b) {4) plates, the enumeration was discrepant by [REDACTED-b4]       As illustrated in Table 1, both the original
+plate count and the corrected plate counf were below the alert limit for the sample. A detailed review of each
+of the [REDACTED-b4] plates was performed in conjunction with a QC Associate interview. The morphological
+characteristics of each of the missed colony-forming units were assessed and documented . This assessment
+revealed that factors such as [REDACTED-b4]                                        , and other attributes may present a
+detection challenge. See Table 2. A holistic summary of potential detection challenge factors was compiled.
+During the associate interview and review of the plates, it was noted that each of the [REDACTED-b4] colonies
+presented some level of detection challenge, and [REDACTED-b4] of the [REDACTED-b4] missed colonies exhibited more than one
+of the detection challenge factors. (See Table 1 ).
+
+Juno-BMS Hlghly Confidential                                                                                    31
+
+                                                                JUNOI t11t Bristol Myers Squibb'
+
+Table 1: Assessment of EM plates from DEV-2020-02989
+                                                     Original                   Descrfption of Missed Colony
+              ISO                                                Corrected
+  Sample ID            Sample type    Limits*        colony
+              Class                                              colony count
+                                                                             ----------
+
+*Alert and Action Limits defined in SOP-000078, Environmental Monitoring Program, v19 .0
+
+Juno-BMS Highly Confidential                                                                              32
+
+                                                                   Juno                  · toI Myers squi'bb'
+                                                                     ,....,,... I ~tlh Bns
+
+Table 2:. Colony Detection Challenge Assessment
+ Potential Detection Challenge Assessment
+
+In accordance with SOP-000168, CTDO GxP Training Program, v.11.0, laboratory associates are required to
+demonstrate proficiency on this task prior to being permitted to perform the task independently. As per GED-
+001207 Trainer Job Aid - Microbial ID and Plate Processing, v .1.0, the demonstration of proficiency for this
+task includes [REDACTED-b4]                                                                    . The QC Associates
+who were engaged in the performance and verification of colony counting tasks on 07OCT2020 were
+qualified to perform the task independently.
+
+Upon discovery of the deviation on 07OCT2020, immediate actions were taken, including installation of
+[REDACTED-b4]                      to facilitate detection of colonies during plate enumeration and awareness
+training for QC Associates, which includes the associates performing the initial plate counts, as well as the
+verifiers. DEV-2020-02989 will drive CAPA for further enhancements as applicable. A comprehensive review
+of the current enumeration practices, result verification practices, and tra fning program is being conducted in
+conjunction with a root cause analysis under DEV-2020-02989. The Initial review of the current practices for
+plate enumeration and training of associates and verifiers indicates improvement opportunities with regard to
+[REDACTED-b4]                    and clear accuracy requir.ements. Following the conclusion of the root cause
+analysis, CAPA will be initiated to remediate the areas identified.
+
+Improvements ·[REDACTED-b4]
+difficult to detect colonies and inclusion of detection challenge factors (for example, 1[REDACTED-b4]                      , and so forth) in the test procedure, implementation of an accuracy requirement
+within the method as well as within the qualification program, improvement of verification practices to
+eliminate the potential for confirmation bias.
+
+Juno-BMS Highly Cnnfidential                                                                                    33
+
+                                                                    JUNOI~111 Bristol Myers Squibb"'
+
+Ill. Summaty of Commitments to Address the Observation
+In response to the subject observatlon, and as previously stated within the response, Juno-BMS commits to
+the following:
+      •  Closure of DEV-2020-02989 which will require initiation of a CAPA based on the final root cause
+         analysis. Initial corrective actions will include revision to the colony counting procedure and related
+         training materials. The target date for closure of DEV-2020-02989 and initiation of CAPAS to document
+         corrective actions is 20NOV2020.
+
+IV. Conclusion
+Based on evaluation of the deviation that occurred on 07OCT2020 involving inaccurate enumeration of EM
+plates, it is determined that a comprehensive investigation and root cause analysis is required to identify
+process and training improvements. Immediate corrective actions have been implemented in the interim. The
+initial impact assessment of this event takes into account the purpose and nature of environmental
+monitoring, the level of the discrepancy and information provided in (b) (4}
+[REDACTED-b4]                                              , This supports an initial assessment of low impact to our
+EM data based on review of the observed EM plate count enumeration discrepancy, and review of our
+[REDACTED-b4] EM trend reports supporting that the environment continues to operate in a state of control.
+
+We remain committed to continuous improvement of our environmental monitoring program and associated
+training as defined in the response.
+
+Juno BMS Highly Confidential                                                                                  34

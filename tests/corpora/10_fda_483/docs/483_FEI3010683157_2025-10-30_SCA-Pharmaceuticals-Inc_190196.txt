@@ -1,0 +1,157 @@
+SOURCE: FDA OII FOIA Electronic Reading Room | RECORD TYPE: 483 | FEI: 3010683157
+FIRM: SCA Pharmaceuticals Inc | LOCATION: Arkansas | RECORD DATE: 2025-10-30 | PUBLISHED: 2025-12-18
+ESTABLISHMENT TYPE: Outsourcing Facility | MEDIA ID: 190196 | URL: https://www.fda.gov/media/190196/download
+NOTE: Form 483 observations are an investigator's inspectional observations, not a final FDA determination.
+----
+
+DEPARTMENT OF HEALTH AND HUMAN SERVICES
+                                                              FOOD AND DRUG ADMINISTRATJON
+DISTRICT ADDRESS AND PHONE NUMBER                                                             DATE(S)OF INSPECTION
+
+1 20 1 Ma in St ree t , Suite 7200                                                            1 0 / 20 / 2025 - 1 0 /3 0 / 2025 *
+                                                                                              FEI NUMBER
+Dallas, TX 7 5202
+                                                                                              3 0 1 06 831 5 7
+(2 14 )25 3 - 5200 Fax: (2 14 )25 3 - 5 314
+
+NAME A NO TIR E OF INDIVIDUAL TO WHOM REPORT ISSUED
+
+Scott P . Luce, Chie f Execeutive Offi cer
+F IRM NAME                                                                  STREET ADDRESS
+
+SCA Pharmaceuti cal s, Inc.                                                 88 21 Knoedl Ct
+CITY, STATE, ZIP CODE.COUNTRY                                               T YPE ESTAII.IS>MENT INSPECTED
+
+Little Roc k , AR 72205 - 4 600                                             Out s ourcing Faciliity
+
+This document lists observations made by the FDA representative(s) during the inspection of your facility. They are inspectional
+observations, and do not represent a final Agency determination regarding your compliance. If you have an objection regarding an
+observation, or have implemented, or plan to implement, corrective action in response to an observation, you may discuss the objection or
+action with the FDA representative(s) during the inspection or submit this information to FDA at the address above. If you have any
+questions, please contact FDA at the phone number and address above.
+
+DURING AN INSPECTION OF YOUR FIRM I OBSERVED:
+OBSERVATION 1
+Procedures designed to prevent microbiological contamination of drug products purporting to be sterile
+are not established.
+
+Specifically,
+       Your firm failed to establish adequate procedures to monitor personnel who directly interface
+       with the sterile manufacturing environment, particularly during critical operations where
+       personnel actions could impact product sterility.
+
+             Video footage (AR01251010251125035913_Beginning.mp4) from the aseptic filling of Lot
+             1125035913 demonstrates sterile technicians entering the ISO ij(4J LFH environment between
+             timestamps 9:37-9:56 and performing multiple
+                                                    4
+                                                          critical tasks including:
+             Removing filled syringes from the IS K LFH.
+             Placing and removing the air sampling equipment.
+
+             Despite direct contact with the critical aseptic environment, the sterile technician performing
+             these operations was not sampled for recovery of viable microorganisms during or after these
+             activities.
+
+OBSERVATION 2
+
+                           EMPI.OYEE(S) SIGNATURE                                                                                      DATE ISSUED
+
+SEE REVERSE                 Demario L Wa ll s, Inves tiga to r                                                   DEMAR ~ ~ "           1 0 /3 0 / 2025
+                                                                                                                     Q L.   LWALLS•S
+OF THIS PAGE
+                                                                                                                       ,...,,,,o.>0
+                                                                                                                 ~ALLS i=_
+                                                                                                             X ~            ..."'
+
+FORM FDA 433 (09/ 08)                PREMOUS EDmONOBSOLErrE            INSPECTIONAL OBSERVATIONS                                        PAGE I of4 PAGES
+
+Aseptic processing areas are deficient regarding air supply that is filtered through high-efficiency
+particulate air filters under positive pressure.
+
+Your firm has not performed airflow visualization studies inside each of the LFH that are used during
+aseptic production of products intended to be sterile, and has only performed these smoke studies inside
+three LFH, under dynamic conditions, used during aseptic production.
+
+OBSERVATION 3
+There is a failure to thoroughly review any unexplained discrepancy whether or not the batch has been
+already distributed.
+
+Specifically, your firm did not adequately investigate microbial excursions recovered from your ISO □
+classified areas during aseptic production before distributing partial lots. Your firm determined that the
+probable root cause of the microbial contamination was improper sanitization of materials before
+transfer into the ISO ) classified critical areas. In each case, you concluded that only the second portion
+of the batch was impacted by this contamination and subsequently rejected that portion of the batch.
+However, your firm did not demonstrate that the contamination was limited to the materials used during
+the second portion of the batch production, and that there was no impact on the first portion of the batch,
+despite these materials undergoing the same sanitization process. These investigations include:
+
+Excursion #
+EXC-2025-0045
+              JLocati.011
+                             [REDACTED-b4]                       M:icrobial Recoverv                    Probable Root Cause
+                                                           ~aclllus altitudinis/pumilus/safensi< mproper sanitization
+                                                                                                 of materials
+EXC-2025-0080                                             j olibacillus silvestris               mproper sanitization
+                                                                                                 pf materials
+                                                           0
+EXC-2025-0111                                                enicillium citrinum                 mproper sanitization
+                                                                                                 of materials
+
+OF THIS PAGE                                                                                                      f/VALLS ,...,,,
+                                                                                                                          i=_,o.>0
+                                                                                                              X S            ..."'
+
+FORM FDA 433 (09/ 08)                PREMOUS EDmONOBSOLErrE             INSPECTIONAL OBSERVATIONS                                        PAGE2of4 PAGES
+
+NAME A NO TIR E O F INDIVIDUAL TOWHOM REPORT ISSUED
+
+Your firm approved and distributed K6)(4l syringes of Ketamine HCI 10 mg/ml in
+0. 9% Sodium Chloride 5 ml fill Syringe (50 mg/5 ml), lot 112.?035065, BUD
+07/03/2025, associated with Excursion EXC-2025-0045; I o)(4)Jsyringes of
+Phenylephrine HCI 100 mcg/ml in 0.9% Sodium Chloride 10 ml fill Syringe (1,000
+mcg/10 ml), Lot 1125035375, BUD 11/07/2025, associated with Excursion EXC-
+2025-0080; and ~6)(4 ~syringes of Ketamine HCI 10 mg/ml in 0.9% Sodium Chloride
+5 ml fill 6 ml Syringe (50 mg/5 ml), Lot 1125035526, BUD 1/10/2026 associated
+with Excursion EXC-2025-0111.
+
+OBSERVATION 4
+Laboratory controls do not include the establishment of scientifically sound and appropriate
+specifications designed to assure that drug product containers conform to appropriate standards of
+identity, strength, quality and purity.
+
+SOP-ILP-001 -LR Product Inspection and Defect Classification defines critical defects as those that may
+cause serious adverse reactions, including those that compromise the sterility of the drug product.
+However, your firm's defect classification system contains the following inadequacies:
+
+      A. Your firm classifies all particulates/materials in the drug solution as major defects without
+         distinguishing between extrinsic and intrinsic particles during the visual inspection process, some
+         of which may increase risk of serious adverse reactions.
+
+      B. Your firm has inappropriately classified foreign material trapped between stopper ribs as a minor
+         defect despite the potential for these particles to impact the drug solution and compromise
+         sterility.
+
+            During visual inspection of prefilled syringes, foreign (unusual) material, including cardboard,
+
+FORM FDA 433 (09/ 08)                PREMOUS EDmONOBSOLErrE             INSPECTIONAL OBSERVATIONS                                   PAGE3of4PAGES
+
+            was observed trapped between the stopper ribs of the synnge plunger assembly and was
+            classified as a minor defect in the following products:
+            Rocuronium Bromide lOmg/mL 5m.L, Lot 1125035241 , BUD 08/ 10/2025 6 )(4~ syringes
+            distributed.
+            Succinylcholine Chloride 20 mg/m.L 5 m.L, Lot 1125035825, BUD 12/16/2025 (l:5}(4 )syringes
+            distributed.
+
+            Your firm's three-part syringe design utilizes a rubber tip stopper with ribs intended to form a
+            tight seal against the barrel wall to maintain container closure integrity. The presence of
+            cardboard particulates between the stopper ribs demonstrates that your component control and
+            assembly processes are not adequately designed or maintained to prevent contamination of
+            product contact surfaces.
+
+*DATES OF INSPECTION
+10/20/2025(Mon), 10/21/2025(Tue), 10/22/2025(Wed), 10/23/2025(Thu), 10/24/2025(Fri),
+10/27/2025(Mon), 10/28/2025(Tue), 10/29/2025(Wed), 10/30/2025(Thu)
+
+                            EMPI.O YEE(S) SIGNATURE                                                                                DATE ISSUED
+
+FORM FDA 433 (09/ 08)                PREMOUS EDmONOBSOLErrE             INSPECTION AL OBSERVATIONS                                  PAGE4of4 PAGES

@@ -1,0 +1,367 @@
+SOURCE: FDA OII FOIA Electronic Reading Room | RECORD TYPE: 483 | FEI: 3010683157
+FIRM: SCA Pharmaceuticals, LLC | LOCATION: Arkansas, United States | RECORD DATE: 2015-07-10 | PUBLISHED: 2024-01-18
+ESTABLISHMENT TYPE: Outsourcing Facility | MEDIA ID: 88411 | URL: https://www.fda.gov/media/88411/download
+NOTE: Form 483 observations are an investigator's inspectional observations, not a final FDA determination.
+----
+
+DEPARTMENT OF HEALTH AND ll"m-l.\N SERVICES
+                                                               FOOD AND DRUG ADMINISTRATION
+DISTRICT ADDRESS AND PHONE NUMBER                                                                    DATE($) OF INSPECTION
+
+40 40 North Central Expres sway, Sui t e 300                                                         03/17/2014 - 0 4 /01/201 4*
+                                                                                                     FEI NUM BER
+Dallas, TX 75204
+(214) 253 - 5200 Fax : (214) 253- 5 314                                                              3010683157
+Industry I nformation : www . fda . gov/oc/ i n dustry
+NAM E AND TITLE OF INDI VIDUAL TO WHOM REPOR T ISSUED
+
+TO:        Roy Euge n e Gr aves , Chief Exe cutive Officer
+FIRM NAME                                                                    STREET ADDRESS
+
+SCA Pha rmaceuticals , LLC                                                   8821 Knoedl Court
+CITY, ST ATE, ZIP CODE, COUNTRY                                              TYPE ESTABLISHMEN T INSPECTED
+
+Litt l e Rock , AR                  72 205- 460 0                            Out s ourcing Facilit y
+
+This document lists observations made by the FDA representative(s) during the inspection ofyour facility. They are inspectional
+observations, and do not represent a final Agency determination regard ing your compliance. If you have an objection regarding an
+observation, or have implemented, or plan to implement, corrective action in response to an observation, you may discuss the objection or
+action with the FDA representative(s) during the inspection or submit this information to FDA at the address above. If you have any
+questions, please contact FDA at the phone number and address above.
+
+DURIN G AN INSPECTION OF YOUR FIRM I OBSERVED:
+
+OBSERVATION 1
+
+Buildings used in the manufacture, processing, packing or holding ofdrug products are not maintained in a c lean and sanitary
+condition.
+
+Specifically,
+
+On March 17th, 2014, during an inspection of the ISO 5 Laminar flo w hood in Room    (ISO 7), we                             B
+observed the following inside two of your firm's                    Laminar Flow Hoods (hoods 16E
+and 16F) where sterile injectable drug products are produced:
+
+In Hood 16E: Above the work surface and directly below the hood's HEPA filter, multiple white residue
+splatters were observed attached to the grate that protects the HEPA filter. One of these splatter marks
+was approximately 4 inches by 3 inches in surface area and another area had multiple splatterings of:SY4
+inch diameter throughout an approximate 8 inch by 8 inch area. Cefazolin 3 grams in sodium chloride
+0.9%, 100 mL intraveneous piggyback bags, Lot No. 20 140317@4 , was being compow1ded at the time
+of observation.
+
+In Hood 16F: Above the work surface and directly below the hood's HEPA filter, multiple white residue
+splatters were observed attached to the grate that protects the HEPA filter. One of these areas had
+multiple splatterings of:::;~ inch diameter throughout an approximate 4 inch by 6 inch area. A
+[REDACTED-b4]                            drug product, was being compounded at the time of this observation.
+
+EMPLOYEE($) S IGNATURE                                                                             DATE ISSUED
+
+SEE REVERSE                   Zachery L . Miller , I nvest i gator
+                                                                                                                                 04/01/20 1 4
+OF THIS PAGE
+
+PAGE 1OF 1 PAGES
+
+DEPARTl\IENT OF HEALTH AJ\'D ffi')l4..' i SERVICES
+                                                                 FOOD AND DRUG ADMINlSTRATION
+DISTRICT ADDRESS AND PHONE NUMBER                                                                    OATE(S) OF INSPECTION
+
+4040 North Central Expressway , Suite 300                                                            03/17/2014 - 0 4 /0 1 /2014 *
+                                                                                                     FEINUMBER
+Dal l as , TX 7520 4
+(214) 253 - 5 200 Fax : (214) 253 - 531 4                                                            3010683157
+Indust ry I n f ormation: www . fda .gov/oc/industry
+NAME AND TITLE OF INDIVIDUAl TO WHOM REPORT ISSUED
+
+TO:          Roy Eugene Graves , Chief Executive Officer
+
+SCA Pharmaceuticals , LLC                                                     8821 Knoedl Court
+CITY, STATE. ZIP CODE, COUNTRY                                                TYPE ESTABLISHMENT INSPECTED
+
+Little Rock, AR                   72205-4600                                  Outsourcing Facility
+
+OBSERVATION 2
+
+Aseptic processing areas are deficient regarding systems for maintaining any equipment used to control the aseptic
+conditions.
+
+On March 17th, 2014, during an inspection of the ISO 5 sterile compounding area, we observed the
+following:
+
+1.           The HEPA filters in your ISO 7 (surrounding the ISO 5 hoods) and ISO 8 clean rooms were
+                   not leak tested during your last two ISO certification inspections on 5/ 1/2013 and
+                   11/25/2013;
+
+11.                                                 [REDACTED-b4]             used to conduct                               [REDACTED-b4]
+                                                                                                                                      of your
+
+111.        None of your firm's magnehelic differential pressure gauges used to quantitatively evaluate
+                  your ISO 7 (surrounding the ISO 5 hoods) and ISO 8 clean rooms have ever been calibrated,
+                  and Room          B
+                                  (ISO 7), where caps are added to stoppered vials, has no pressure gauge at all.
+                  Further, there is no evidence of your firm's investigations into daily logs ofO.Ol inches of
+                  water pressure excursions (Pressure specificationruJIWnches of water) in the ISO 7 room
+                  (surrounding the ISO 5 hoods) when they occurred every day from 12/13/2013 through
+                  3/20/2014. Furthermore, -             recording of pressure differentials j[REDACTED-b4]
+                  during static conditions) is an inadequate representation of the pressures in each ISO certified
+                  cleanroom throughout the production day.
+
+EMPLOYEE($) SIGNAlURE                                                                                       DATE ISSUED
+
+SEE REVERSE                  Zachery                              Investigator
+FORM FDA 433 (09/08)                 PREVIOUS EDITION OBSOLETE          INSPECTIONAL OBSERVATI ONS                                         PAGE 2 OF 7 PAGES
+
+DEPARTMENT OF HEALTH AND HUU~N SERVICES
+                                                                 FOOD AND DRUG ADMIN1STRATION
+DISTRICT ADDRESS AND PHONE NUMBER                                                                    DATE(S) OF INSPECTION
+
+4040 North Central Expressway , Suite 300                                                            03/17/2014 -            04/01/2014~
+                                                                                                     FEI NUMBER
+(214) 253 - 5200 Fax : (214} 253 - 5314                                                              3010683157
+Industry Information : www.fda.gov/oc/industry
+NAME AND TITtE OF INDIVIDUAL TO W HOM REPORT ISSUED
+
+TO:         Roy Eugene Graves, Chief Executive Officer
+
+SCA Pharmaceuticals , LLC                                                     8821 Knoedl Court
+CITY, STATE, ZIP OODE, COUNTRY                                                TYPE ESTABLISHMENT INSPECTED
+
+Little Rock, AR                     72205-4600                                Outsourcing Facility
+
+OBSERVATION 3
+
+Procedures designed to prevent microbiological contamination of drug products purporting to be sterile do not include
+adequate validation of the sterilization process.
+
+During periods of production in the ISO 5 hoods, your firm does not conduct active viable air
+monitoring and work area surface sampling on a daily basis. Further, your firm has no documentation of
+smoke studies conducted under dynamic conditions to indicate adequate unidirectional air control during
+sterile compounding.
+
+OBSERVATION 4
+
+There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to
+meet any of its specifications whether or not the batch has been a!Jeady distributed.
+
+i.          The Logged Formula Worksheets identified "particles" and "something" found in three
+                         vials (two vials from Lot No. 20140310@7, with visual inspection on 3111114 and quality
+                         release on 3/13/ 14; and, one vial from Lot No. 20 140212@ 11, with visual inspection and
+                         quality release on 2117/14) of Papaverine HCl 30 mg/mL in 10 mL Preserved Water for
+                         Injection. There was never an investigation initiated to determine the root cause and the
+                         impact of the contaminants; the remainder of the product was released. Procedure QMS­
+                         003 , Reporting, Reviewing, Closing Deviations, Effective 9118/2013, requires reporting
+                         deviations from observations suggesting potential quality related problems. The
+                         "particles" and "something" found in the vials mentioned above were documented in the
+                         Formula Worksheet and destroyed (on their visual inspection dates listed above) by the
+                         technician wh o conducted the visual exam.
+
+u.          During your firm's root cause analys is (RCA No. 14-017) of fentanyl (20140130@2) and
+                         atropine (20140130@3) sterility failures, a Gap Analysis identified a particulate inside of
+                         a vial and considered it a critical defect. These two drug products were rejected and
+                         destroyed; however, there was never an inv estigation initiated to determine the root cause
+                         and the impact of particulates in future lots.
+                             EMPLOYEE(S) SIGNATURE                                                                                  DATE ISSUED
+
+SEE REVERSE                      Zachery L . Mil ler,             Investigate~
+
+FORM FDA 483 (09/08)                 PREVIOUS EDITION OBSOLETE          INSPECTIONAL OBSERVATI ONS                                    PAGE 3 OF 7 PAGES
+
+DEPARTMENT OF HEALTH AND HUMAN SERVICES
+                                                            FOOD AND DRUG A.DtvfTNTSTRATION
+DISTRICT ADDRESS AND PHONE NU MSER                                                             DATE(S) OF INSPECTION
+
+4040 North Central Expressway, Suite 300                                                       03/17/2014 - 04/01/2014*
+                                                                                               FEI NUMBER
+(2 14 ) 253- 5200 Fax: (214) 253- 5314                                                         3010683157
+Industry I nformation : www . fda . gov/oc/ industry
+NAME AND TITlE OF INDIVIDUAl TO WHOM REPORT ISSUED
+
+TO:         Roy Eugene Graves , Chief Executive Officer
+
+SCA Pharmaceutica ls, LLC                                               8821 Knoedl Court
+CITY, STATE. ZIP CODE, COUNTRY                                          TYPE ESTABLISHMENT INSPECTED
+
+Little Rock, AR                    72205 - 4600                         Outsourcing Facility
+
+m.           Out-of-specification (008) sterility results were not investigated fully in order to
+                         determine facility-wide root causes of sterility failures that would lead to adequate
+                         corrective/preventative actions, follow-up (verification) and conclusions throughout the
+                         entire facility (e.g. ISO 5, ISO 7, and ISO 8 production areas). This is evidenced by the
+                         repeatability of your firm's OOS sterility results over a one month timefrarne (24 total
+                         OOS sterility failures in January 2014), after accepting laboratory error and laboratory
+                         environment conditions as root causes, and only correcting laboratory conditions.
+
+Given the inadequate facility and equipment controls in place in the production suites,
+                         there is a failure to fully review potential discrepancies in production. In January 2014,
+                         your firm was unable to identify a root cause for eleven of the total24 OOS sterility
+                         failures. Without identifying root causes, your firm decided to reject/destroy these
+                         products. An example of seven products rejected/destroyed in January 2014 include the
+                         following: fentanyl 2000mcg/mL + bupivacaine HCI 30mg/mL (Lot No. 201401 09@20);
+                         fentanyl25mcg/mL inNS (Lot No. 20140110@1); oxytocin 10units/mL (Lot No.
+                         20140110@5); sodium phosphate injection (Lot No. 201401 13@ 10); fentanyl
+                         290mcg/mL with baclofen 80mcg/mL (Lot No. 20140120@25); fentanyl10mcg/mL (Lot
+                         No. 20140130@2); and, atropine 0.4mg/mL (Lot No. 20140130@3).
+
+OBSERVATION 5
+
+Testing and release of drug product for distribution do not include appropriate laboratory determination of satisfactory
+conformance to the final specifications prior to release.
+
+There is no evidence of content testing to verify preservative systems/antimicrobial agents deployed in
+your sterile multi-use vials of drug products (e.g. papaverine HCl 30 mg/ml in 10 mL preserved water
+for injection, contains preservativ                       are effective and protect the multi-use vial
+products over its shelf-life under expected conditions.
+
+EMPlOYEE($) SIGNATURE                                                                     DATE ISSUED
+
+SEE REVERSE                  Zachery L . Miller ,                Investigate~
+FOR:\1 FDA 483 (09/08)               PREVIOUS EDITION OBSOI£TE     INSPECTI ONAL OBSERVATIONS                            PAGE 4 OF 7 PAGES
+
+DEPARTMENT OF HEALTH Al'ol> HUMAN SERVICES
+                                                             FOOD AND DRUG ADMINISTRATION
+DISTRICT ADDRESS AND PHONE NUMBER                                                                 DATE(S) OF INSPECTION
+
+4040 North Centra l Expressway , Suite 300                                                        03/17/201 4 - 04/0 1 /2014*
+                                                                                                  FEl NUMBiOR
+(214) 253 - 5200 Fax: (214) 253 - 5314                                                            3010683157
+Industry I n formation : www . fda . gov/oc/industry
+NAME AND TITlE OF INDIVIDUALT O WHOM REPORT ISSUED
+
+TO:        Roy Eugene Graves , Chief Executive Officer
+FIRM NAME                                                                 STREET AOORESS
+
+SCA Pharmaceuticals , LLC                                                 8821 Knoedl Court
+CITY, STATE. ZIP CODE. COUNTRY                                            TYPE ESTABLISHMEN T INSPECTED
+
+Little Rock , AR                   72205-4600                             Outsourcing Facility
+
+OBSERVATION 6
+
+Aseptic processing areas are deficient regarding the system for cleaning and disinfecting the equipment to produce aseptic
+conditions.
+
+There is no sporicidal disinfectant used to clean and disinfect in the ISO 5 laminar flow hoods used for
+                                                                                                       [REDACTED-b4]
+sterile             ·
+                      are the only disinfectants used to clean and disinfect in the ISO 5 laminar flow
+hoods.
+
+OBSERVATION 7
+
+Clothing of personnel engaged in the manufacturing and processing ofdrug products is not appropriate for the duties they
+perform.
+
+Sterile gowning components are reused by employees on a daily basis. Employees remove their sterile
+gowning components (hanging them in ISO 7 classified, Room .       after the morning work pe1iod,
+leave and return from lunch, and then re-gown for the afternoon work period, using the same gowning
+components from the morning work period.
+
+OBSERVATION 8
+
+The labels of your firm's drug products do not always contain information required in section
+503B(a)(10) of the Act.
+
+i.          The following drug product labels do not contain the statement "This is a compounded drug":
+                   Hydroxyprogesterone Caproate Injection 250 mg/mL Single Dose Vials; Zinc 0.5 mg/mL,
+                             EMP ~OYEE(S) SIGNATURE                                                                       DATE ISSUED
+
+SEE REVERSE                  Zachery L . Miller ,                  I nvestigate~
+                                                                                                                          04/0 1 /20 1 4
+
+FORM F DA 483 (0?/08)                PREVIOUS EDITION OBSOLE'Tll     INSPECfiONAL OBSERVATIONS                              PAGE 5 OF 7 PAGES
+
+DEPARTME~! OF HEALTH AND HUMAN               SERVICES
+                                                                  FOOD AND DRUG ADMINISTRATION
+DISTR ICT ADDRESS AND PHONE NUMBER                                                                    OATE(S) OF INSPECTION
+
+4040 North Central Expressway, Suite 300                                                              03/17/2014 - 04/01/2014*
+                                                                                                      FEI NUMBER
+Dal las , TX 75204
+(2 1 4} 253 - 5200 Fax : (214} 253-5314                                                               3010683157
+Industry Information : www . fda . gov/oc/industry
+NAME AND TITLE OF INDIVIDUAL TO WHOM REPORT ISSUED
+
+TO :         Roy Eugene Graves , Chief Executive Officer
+
+SCA Pharmaceuticals, LLC                                                       8821 Knoedl Court
+CITY. STATE. ZiP CODE. COUNTRY                                                 TYPE ESTABLISHMENT INSPECTED
+
+Li t tle Rock, AR                  72205 - 4600                                Outsourcing Faci l i ty
+
+Copper 0.1 mg/mL, Manganese 30 mcg/mL, Chromium 1 mcg/mL 10 mL Multi-Dose Vial
+                   for Injection; H ydromorphone HCl 10 mg per mL + Bupivicaine 5 mg/mL + Clonidine 100
+                   mcg/mL, 40 mL Fill Volume in 60 mL Single-Dose Syringe; Fentanyl335 meg I mL +
+                   Bupivicaine HC113 mg/mL PF in 0.9% Sodium Chloride 40 mL; Nalbuphine 10 mg/mL
+                   Injection Solution; Papaverine HCL 30 mg/mL in 10 mL Preserved Water for Injection;
+                   Morphine Sulfate 50 mg/mL + Bupivacaine 25 mglmL 41 mL Fill volume in 60 mL Single­
+                   Dose Syringe; Glycopyrrolate 0.2 mg per mL, Total Volume-5 mL in 5 mL Single Dose
+                   Injectable Syringe; Sodium Phosphates Injection USP; Droperidol Injection USP 5 mg I 2
+                   mL Single D ose Vial (2.5 mglmL); Potassium Acetate for Inj ection 100 mEq I 50 mL (2
+                   mEq/mL).
+
+ii.          The following drug product label does not contain the statement "Not for resale":
+                   Glycopyrrolate 0.2 mg per mL, Total Volume-S mL in 5 mL Single Dose Injectable Syringe.
+
+iii.         The following drug product labels do not contain the address of your outsourcing facility:
+                   Hydroxyprogesterone Caproate Injection 250 mg/mL Single Dose Vials; Zinc 0.5 mg/mL,
+                   Copper 0.1 mg/mL, Manganese 30 mcg/mL, Chromium 1 mcg/mL 10 mL Multi-Dose Vial
+                   for Injection; Hydromorphone HCl 10 mg per mL + Bupivicaine 5 mg/mL + Clonidine 100
+                   mcg/mL, 40 mL Fill Volume in 60 mL Single-Dose Syringe; Fentanyl335 meg I mL +
+                   Bupivicaine HC113 mg/mL PF in 0.9% Sodium Chloride 40 mL; Nalbuphine 10 mg/mL
+                   Injection Solution; Papaverine HCL 30 mg/mL in 10 mL Preserved Water for Injection;
+                   Morphine Sulfate 50 mg/mL + Bupivacaine 25 mglmL 41 mL Fill volume in 60 mL Single­
+                   Dose Syringe; Glycopyrrolate 0.2 mg per mL, Total Volume-S mL in 5 mL Single Dose
+                   Injectable Syringe; Sodium Phosphates Injection USP; Droperidol Inj ection USP 5 mg / 2
+                   mL Single Dose Vial (2.5 mglmL); Potassium Acetate for Injection 100 mEq I 50 mL (2
+                   mEqlmL).
+
+tv.         The following drug product labels do not contain the quantity or proportion of each
+                   ingredient: Nalbuphine 10 mg/mL Injection Solution; Droperidol Injection USP 5 mg I 2 mL
+                   Single Dose Vial (2.5 mg!mL).
+
+v.          The following drug product container labels do not contain information to facilitate adverse
+                   event reporting www.fda.gov/medwatch and 1-800-FDA-1 088
+                   <http:llwww.fda.govlmedwatch%20and%201 -800-FDA-1088> : Hydroxyprogesterone
+                   Caproate Injection 250 mg/mL Single Dose Vials; Zinc 0.5 mg/mL, Copper 0.1 mglmL,
+                   Manganese 30 mcg/mL, Chromium 1 mcglmL 10 mL Multi-Dose Vial for Injection;
+                             EMPLOYEE($) SIGNATURE                                                                            DATE ISSUED
+
+SEEREVERSE                   Zach ery L . Miller ,                 Investigator~
+fORt"! fDA 483 (09108)               PREVIOt.JS EDmON OBSOl-ETE          INSPECTIONAL OBSERVATIONS                              PACE 6 OF 7 PAGES
+
+DEPARTME~T OF HEALTH AND HUMAN SERVICES
+                                                                  FOOD AND DRUG ADMINJSTRAT!ON
+DIS TRICT ADDRESS AND PHONE NU MSER                                                                  DATE {S) OF INSPECTION
+
+4040 North Central Expr essway , Suite 300                                                           03/ 17/2014 - 04/0 1 /20 1 4*
+                                                                                                     FEINUMSER
+Da l las , TX 7520 4
+(2 14) 253-5200 Fax : (214) 2 5 3 - 5314                                                             3010683157
+Indust r y Inf ormation : www . fda . gov/oc/ i ndustry
+NAME AND TITLE OF INDIVIDU AL TO INHOM REPOR T ISSUED
+
+TO :        Roy Euge ne Gr aves, Chief Execut ive Officer
+
+SCA Pharmaceuticals , LLC                                                      8821 Knoedl Cour t
+CITY, STATE . ZlP CODE. COUNTRY                                                TYPE ESTABUSHMENT INSPECTED
+
+Little Rock, AR                     72205 - 4600                               Outsourcing Facility
+
+Hydromorphone HCl 10 mg per mL + Bupivicaine 5 mglmL + Clonidine 100 mcg/mL, 40
+                   mL Fill Volume in 60 mL Single-Dose Syringe; Fentanyl335 meg I mL + Bupivicaine HCl
+                   13 mglmL PF in 0.9% Sodium Chloride 40 rnL; Nalbuphine 10 mglmL Injection Solution;
+                   Papaverine HCL 30 mg/mL in 10 mL Preserved Water for Injection; Morphine Sulfate 50
+                   mg/mL + Bupivacaine 25 mg/mL 41 mL Fill volume in 60 mL Single-Dose Syringe;
+                   Glycopyrrolate 0.2 mg per mL, Total Volume-S mL in 5 mL Single Dose Injectable Syringe;
+                   Sodium Phosphates Injection USP; Droperidol Injection USP 5 mg I 2 mL Single Dose Vial
+                   (2.5 mglmL); Potassium Acetate for Injection 100 mEq I 50 mL (2 mEqlrnL).
+
+*DATES OF INSPECTION:
+03/17/2014(Mon), 03/18/20 14(Tue), 03/19/20 14(Wed), 03/20/20 14(Thu), 03/2 1120 14(Fri), 04/0 l /20 l4(Tue)
+
+EMPLOYEE($) SIGNATURE                                                                           DATE ISSUED
+
+SEEREVERSE                    Zachery L . Mi ller ,                I nvest igato~~~~~~~=~--------------­
+                                                                                                                              04/01/2 0H
+
+FORM FDA 483 (09/08)                  PREVIOUS EDITION OBSOLETE          INSPECIIONAL OBSERVATIONS                              PAGE 1 OF 1 PA<F....£

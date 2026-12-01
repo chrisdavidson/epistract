@@ -190,7 +190,10 @@ def cmd_enhance(args) -> int:
     if args.resolve or run_all:
         # Lexical/embedding cascade; an LLM entity-verifier can be plugged in
         # here via verify_fn once configured (kept lexical for offline default).
-        res = erv2.resolve_entities(graph.get("nodes", []))
+        domain_name = (graph.get("metadata") or {}).get("domain") or project.get("domain")
+        res = erv2.resolve_entities(
+            graph.get("nodes", []), skip_types=erv2.domain_skip_types(domain_name)
+        )
         graph = erv2.apply_merge_map(graph, res["merge_map"])
         report["resolve"] = {
             "auto_merged": res["auto_merged"],

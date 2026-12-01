@@ -1,0 +1,286 @@
+name: fda-483
+version: 0.2.0
+description: |
+  Domain for FDA Form 483 Inspectional Observations and the records that
+  surround an inspection in the FDA OII FOIA Electronic Reading Room:
+  483s, Amended 483s, firm 483 Responses, Establishment Inspection Reports
+  (EIRs) and related letters. Covers drug, biologic, device, compounding
+  (503A/503B), API, PET, GLP, blood/tissue and clinical-investigator (BIMO)
+  inspections. Built to be fed pre-cleaned text from the fda483 downloader
+  (one .txt per record with a metadata header), never raw PDFs.
+
+system_context: |
+  You are analyzing FDA inspection records. The core record is the Form FDA
+  483: a fixed header (FDA district address, DATE(S) OF INSPECTION, FEI
+  NUMBER, NAME AND TITLE OF INDIVIDUAL TO WHOM REPORT ISSUED, FIRM NAME,
+  STREET ADDRESS, TYPE ESTABLISHMENT INSPECTED) followed by numbered
+  observations. Each observation opens with a standardized headline sentence
+  (often the wording of a 21 CFR clause) followed by "Specifically," and the
+  evidence. Files from the fda483 downloader start with a metadata header
+  (SOURCE / RECORD TYPE / FEI / FIRM / RECORD DATE / MEDIA ID / URL) that is
+  authoritative for record type, FEI and firm.
+
+  A 483 IS NOT A FINAL AGENCY DETERMINATION. Record observations as asserted
+  by the investigator, not as established violations.
+
+  NAMING STANDARDS (these prevent wrong merges across firms):
+  - OBSERVATION: name = "FEI<fei>/<issue-date YYYY-MM-DD>/OBS<n>" (e.g.
+    "FEI3015144909/2026-09-08/OBS2"). Never name an observation by its
+    headline — the same headline is cited at hundreds of firms. The headline
+    goes in attributes.headline.
+  - CITATION_TEXT: name = the standardized headline sentence, normalized
+    (OCR repaired, trailing period removed, sentence case). This one SHOULD
+    merge across firms.
+  - INSPECTION: name = "FEI<fei>/<start-date>..<end-date>" using ISO dates.
+  - ESTABLISHMENT: name = "<firm short name> (FEI <fei>)", where the short
+    name is the metadata FIRM value without legal-form words (Inc, LLC, Ltd,
+    Corp, GmbH...) and punctuation. Identical in every document for the FEI.
+  - DATES: key observations with the DATE ISSUED printed on the form, never the
+    metadata RECORD DATE (the FOIA posting date). A response's letter date goes
+    in INSPECTION.attributes.response_date.
+  - REGULATION: canonical CFR form "21 CFR 211.192", "21 CFR 211.42(c)(10)(iv)",
+    "21 CFR 820.100", "FD&C Act 501(a)(2)(A)".
+  - PERSON: "First Last" without middle initials or titles (the printed
+    form goes in name_printed). Never create a PERSON for a redacted name.
+
+  INVERTED NEGATION: in a 483, negative grammar IS the finding. "Procedures
+  were not followed", "failed to", "did not include" produce an OBSERVATION
+  with full confidence. They are never "absence of evidence".
+
+  REDACTIONS: "[REDACTED-b4]", "[REDACTED-b6]", "[REDACTED]", "(b)(4)",
+  "(b) (6)", "(6) (4)", "{bl 4", "~" fragments are never entity names or
+  attribute values. Set attributes.redacted = true where they occur.
+
+  CONFIDENCE CALIBRATION:
+  - 0.9-1.0: Stated in the header or observation text verbatim (FEI, dates,
+    a printed CFR citation, the headline itself, a named product or lot).
+  - 0.7-0.89: Headline matches a known standard citation, so the CFR section
+    is inferred with high certainty (basis: inferred).
+  - 0.5-0.69: Theme or quality system inferred from the evidence narrative.
+  - below 0.5: Speculative; flag for review.
+
+fallback_relation: ASSOCIATED_WITH
+
+entity_types:
+  ESTABLISHMENT:
+    description: "The inspected facility, identified by FEI number, firm name as printed, address and FDA establishment type (e.g. Outsourcing Facility, Producer of Sterile Drug Products, Finished Pharmaceutical Manufacturer, Clinical Investigator)."
+    display: { family: Actors, shape: diamond, color: "#059eb1" }
+    extraction_hints:
+      - "Take FIRM NAME, STREET ADDRESS, CITY/STATE/ZIP/COUNTRY, FEI NUMBER and TYPE ESTABLISHMENT INSPECTED from the 483 header or the fda483 metadata header"
+      - "Name it '<firm short name> (FEI <fei>)': the metadata FIRM value without Inc/LLC/Ltd/Corp/GmbH and punctuation, identical in every document for that FEI; attributes: fei, address, city, state, country, establishment_type, firm_name_printed"
+      - "One ESTABLISHMENT per FEI. A clinical investigator's site is an ESTABLISHMENT too"
+  FIRM:
+    description: "The legal company or corporate parent that owns or operates the establishment, when named separately from the site (e.g. 'Baxter International' for 'Baxter Oncology GmbH')."
+    display: { family: Actors, shape: diamond, color: "#3875af" }
+    extraction_hints:
+      - "Only create when the text names a parent or legal entity distinct from the establishment"
+  PERSON:
+    description: "A named FDA investigator or analyst, or the firm official the 483 was issued to. Attributes: role (investigator | firm_official | clinical_investigator), title. Never a redacted employee."
+    display: { family: Actors, shape: diamond, color: "#926a0c" }
+    extraction_hints:
+      - "Firm official from 'NAME AND TITLE OF INDIVIDUAL TO WHOM REPORT ISSUED'"
+      - "Investigators from 'EMPLOYEE(S) SIGNATURE' (strip the trailing title such as 'Investigator')"
+      - "Job titles of redacted employees ('Sterile Filling Technician [REDACTED-b6]') are NOT persons"
+  INSPECTION:
+    description: "One FDA inspection: start and end dates, the 483 issue date, FDA district/office address, and inspection type (surveillance, pre-approval, for-cause, BIMO, PAI) when stated."
+    display: { family: Evidence, shape: star, color: "#c1774b" }
+    extraction_hints:
+      - "Name 'FEI<fei>/<start>..<end>' with ISO dates from DATE(S) OF INSPECTION; attributes: start_date, end_date, issue_date, district, inspection_type, observation_count"
+      - "A trailing '*' on the date range means an inspection day was not consecutive; ignore it"
+  OBSERVATION:
+    description: "One numbered observation from a 483 (or the 483 observation restated in a response or EIR). Name is the unique key FEI<fei>/<issue-date>/OBS<n>. Attributes: number, headline, evidence_summary, sub_items, repeat_flag, annotation, record_type, redacted."
+    display: { family: Conditions, shape: square, color: "#ed4b43" }
+    extraction_hints:
+      - "Recognize 'OBSERVATION 1', 'OBSERVATION 1:', and bare '1.' numbering"
+      - "headline = the sentence(s) before 'Specifically,'; evidence_summary = 1-2 sentence summary of what follows"
+      - "repeat_flag true only when the text says 'repeat observation' or 'previously cited'"
+      - "annotation = 'corrected and verified' | 'promised to correct' | 'under consideration' when printed"
+  CITATION_TEXT:
+    description: "The standardized headline wording of an observation, shared across firms (e.g. 'Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not followed'). Merges across documents by design."
+    display: { family: Concepts, shape: triangleDown, color: "#6f42c1" }
+    extraction_hints:
+      - "Repair OCR in the name ('mug product' -> 'drug product', 'am not' -> 'are not'); keep the raw wording in attributes.raw_text"
+  REGULATION:
+    description: "The requirement an observation maps to: a 21 CFR section (211.113(b), 211.192, 820.100, 58.35, 312.62, 600.14), an FD&C Act section (501(a)(2)(A) insanitary conditions, 503B), or an FDA guidance. Attribute basis = stated | inferred."
+    display: { family: Concepts, shape: triangleDown, color: "#937dc7" }
+    extraction_hints:
+      - "Use the canonical form '21 CFR 211.192'; keep paragraph suffixes when printed"
+      - "If not printed, infer from the headline using references/cfr-citation-headlines.md and set basis: inferred"
+  QUALITY_SYSTEM:
+    description: "One of FDA's six drug quality systems — Quality System, Facilities and Equipment System, Materials System, Production System, Packaging and Labeling System, Laboratory Control System — or, for devices, a QMSR subsystem (Management, Design Controls, CAPA, Production and Process Controls, Records/Documents/Change Control, Material Controls, Facility and Equipment Controls)."
+    display: { family: Concepts, shape: triangleDown, color: "#889541" }
+    extraction_hints:
+      - "Use exactly the names in references/six-systems.md"
+  DEFICIENCY_THEME:
+    description: "A cross-cutting theme from the controlled vocabulary in references/deficiency-themes.md (e.g. Aseptic Practice, Environmental Monitoring, Data Integrity, OOS Investigations, Cleaning Validation, Quality Unit Oversight)."
+    display: { family: Concepts, shape: triangleDown, color: "#bf420d" }
+    extraction_hints:
+      - "Pick from references/deficiency-themes.md; do not invent new theme names"
+  LOCATION_AREA:
+    description: "A specific area, room, line or equipment class in the facility (ISO 5 LAFW, ISO 7 cleanroom, mezzanine, filling line, autoclave, warehouse, QC laboratory)."
+    display: { family: Concepts, shape: triangleDown, color: "#1690ed" }
+  PRODUCT:
+    description: "A drug, biologic, device or component named in the evidence, with strength and dosage form (e.g. 'Fentanyl Hydrochloride 160 mcg/mL 50 mL syringe'). Attribute generic_name holds the active ingredient (salt kept) for the crosswalk drug axis."
+    display: { family: Interventions, shape: hexagon, color: "#5f66ed" }
+    extraction_hints:
+      - "attributes: generic_name, strength, dosage_form; never a redacted product"
+  LOT:
+    description: "A batch or lot number cited as affected (e.g. 'Lot 26166677A')."
+    display: { family: Interventions, shape: hexagon, color: "#9344c8" }
+    extraction_hints:
+      - "Name 'Lot <number>' exactly as printed; skip redacted lot numbers"
+  SYSTEM_OR_RECORD:
+    description: "A procedure, record type, program or computerized system named in the evidence (SOP, batch record, EM program, deviation report, LIMS, Empower CDS, audit trail, logbook, media fill record)."
+    display: { family: Evidence, shape: star, color: "#db3d7e" }
+  CORRECTIVE_ACTION:
+    description: "A corrective or preventive action the firm states or commits to — in a 483 annotation, a 483 Response or an EIR discussion. Attributes: status (completed | committed | disputed), due_date, retraining_only (true when the only fix is retraining)."
+    display: { family: Evidence, shape: star, color: "#0b7285" }
+    extraction_hints:
+      - "Name by a short description of the action prefixed with the observation key (e.g. 'FEI3015144909/2026-09-08/OBS1: repair mezzanine flooring')"
+      - "Only from response text, annotations or EIR discussion, never from the 483 observation narrative itself"
+
+relation_types:
+  OWNS:
+    description: "A FIRM owns or operates an ESTABLISHMENT."
+    category: organizational
+    source_types: [FIRM]
+    target_types: [ESTABLISHMENT]
+  HAS_INSPECTION:
+    description: "An ESTABLISHMENT was inspected in an INSPECTION."
+    category: regulatory
+    source_types: [ESTABLISHMENT]
+    target_types: [INSPECTION]
+  INSPECTS:
+    description: "A PERSON (FDA investigator) conducted the INSPECTION."
+    category: regulatory
+    source_types: [PERSON]
+    target_types: [INSPECTION]
+    review_required: true
+  RECEIVES_REPORT:
+    description: "A PERSON (firm official) is the individual the 483 was issued to for the INSPECTION."
+    category: regulatory
+    source_types: [PERSON]
+    target_types: [INSPECTION]
+    review_required: true
+  EMPLOYS:
+    description: "An ESTABLISHMENT or FIRM employs the named PERSON (firm official or clinical investigator)."
+    category: organizational
+    source_types: [ESTABLISHMENT, FIRM]
+    target_types: [PERSON]
+    review_required: true
+  RECORDS_OBSERVATION:
+    description: "An INSPECTION resulted in the OBSERVATION."
+    category: regulatory
+    source_types: [INSPECTION]
+    target_types: [OBSERVATION]
+  CITES_STANDARD_TEXT:
+    description: "An OBSERVATION opens with the standardized CITATION_TEXT."
+    category: structural
+    source_types: [OBSERVATION]
+    target_types: [CITATION_TEXT]
+  CITES:
+    description: "An OBSERVATION cites or maps to a REGULATION. Attribute basis = stated | inferred."
+    category: regulatory
+    source_types: [OBSERVATION]
+    target_types: [REGULATION]
+    review_required: true
+  MAPS_TO:
+    description: "A CITATION_TEXT is the standard wording of a REGULATION."
+    category: regulatory
+    source_types: [CITATION_TEXT]
+    target_types: [REGULATION]
+  FALLS_UNDER:
+    description: "An OBSERVATION falls under one QUALITY_SYSTEM."
+    category: structural
+    source_types: [OBSERVATION]
+    target_types: [QUALITY_SYSTEM]
+  EXHIBITS_THEME:
+    description: "An OBSERVATION exhibits a DEFICIENCY_THEME."
+    category: association
+    source_types: [OBSERVATION]
+    target_types: [DEFICIENCY_THEME]
+  AFFECTS_PRODUCT:
+    description: "An OBSERVATION names a PRODUCT made or held under the cited condition."
+    category: causal
+    source_types: [OBSERVATION]
+    target_types: [PRODUCT]
+    review_required: true
+  AFFECTS_LOT:
+    description: "An OBSERVATION names a LOT made or held under the cited condition."
+    category: causal
+    source_types: [OBSERVATION]
+    target_types: [LOT]
+    review_required: true
+  LOT_OF:
+    description: "A LOT is a batch of a PRODUCT."
+    category: structural
+    source_types: [LOT]
+    target_types: [PRODUCT]
+  MANUFACTURES:
+    description: "An ESTABLISHMENT makes, compounds, tests or holds a PRODUCT."
+    category: organizational
+    source_types: [ESTABLISHMENT]
+    target_types: [PRODUCT]
+  OBSERVED_AT:
+    description: "An OBSERVATION was made at a LOCATION_AREA."
+    category: association
+    source_types: [OBSERVATION]
+    target_types: [LOCATION_AREA]
+  INVOLVES_RECORD:
+    description: "An OBSERVATION involves a SYSTEM_OR_RECORD (a deficient SOP, record, program or computerized system)."
+    category: association
+    source_types: [OBSERVATION]
+    target_types: [SYSTEM_OR_RECORD]
+  REFERENCES:
+    description: "An OBSERVATION refers to another OBSERVATION ('see Observation 7C')."
+    category: structural
+    source_types: [OBSERVATION]
+    target_types: [OBSERVATION]
+  REPEATS:
+    description: "An OBSERVATION repeats an earlier OBSERVATION at the same FEI (stated as 'repeat observation', or computed after build by the repeat_observations rule)."
+    category: association
+    source_types: [OBSERVATION]
+    target_types: [OBSERVATION]
+  SUPERSEDES:
+    description: "An OBSERVATION from an Amended 483 supersedes the original OBSERVATION."
+    category: provenance
+    source_types: [OBSERVATION]
+    target_types: [OBSERVATION]
+  ADDRESSES:
+    description: "A CORRECTIVE_ACTION addresses an OBSERVATION (from a 483 annotation, 483 Response or EIR)."
+    category: regulatory
+    source_types: [CORRECTIVE_ACTION]
+    target_types: [OBSERVATION]
+  DISPUTES:
+    description: "An ESTABLISHMENT or FIRM disputes an OBSERVATION in its response."
+    category: regulatory
+    source_types: [ESTABLISHMENT, FIRM]
+    target_types: [OBSERVATION]
+    review_required: true
+  ASSOCIATED_WITH:
+    description: "Fallback relation when no other type applies. More than 10% of relations falling back means the schema needs work."
+    category: association
+
+# Excluded from /epistract:enhance v2 entity resolution. These names are
+# structured keys or identifiers: "FEI.../OBS2" vs ".../OBS3" scores 0.92
+# lexical similarity (above the 0.85 auto-merge bar) but names different
+# findings; "21 CFR 211.192" vs "211.194" and lot numbers likewise.
+entity_resolution:
+  skip_types: [OBSERVATION, INSPECTION, REGULATION, LOT, CORRECTIVE_ACTION]
+
+# Thresholds read by epistemic.py (the contracts `conflict_rules:` pattern):
+# kept here so they can be tuned without code changes.
+epistemic_rules:
+  repeat_min_inspections: 2        # distinct 483s at one FEI before a citation counts as repeat
+  repeat_high_inspections: 3       # ... and before it is HIGH severity
+  response_window_business_days: 15
+  cross_site_min_sites: 2          # sites of one parent sharing a theme/regulation
+  cross_site_recurring_min_inspections: 2   # each site cited in >= N inspections -> "recurring" (HIGH)
+  cross_site_concurrent_years: 3            # sites cited within N years of each other -> "concurrent" (MEDIUM)
+  cross_site_cluster_overlap: 0.5           # merge themes/regulations whose observations overlap this much (Jaccard)
+  inferred_confidence_below: 0.9   # CITES/MAPS_TO below this without basis: stated -> inferred
+
+community_label_anchors:
+  - ESTABLISHMENT
+  - DEFICIENCY_THEME
+  - REGULATION

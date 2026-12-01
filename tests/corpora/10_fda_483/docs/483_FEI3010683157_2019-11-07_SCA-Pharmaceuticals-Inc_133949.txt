@@ -1,0 +1,137 @@
+SOURCE: FDA OII FOIA Electronic Reading Room | RECORD TYPE: 483 | FEI: 3010683157
+FIRM: SCA Pharmaceuticals, Inc. | LOCATION: Arkansas, United States | RECORD DATE: 2019-11-07 | PUBLISHED: 2020-01-07
+ESTABLISHMENT TYPE: Outsourcing Facility | MEDIA ID: 133949 | URL: https://www.fda.gov/media/133949/download
+NOTE: Form 483 observations are an investigator's inspectional observations, not a final FDA determination.
+----
+
+DEPARTMENT O F HEALTH AND HUMAN SERVICES                                     Use this check box to generate        D
+                                                              FOOD AND DRUG ADMINISTRATION                                  the required 483 statement on page
+                                                                                                                             1 for medical device observations.
+DISTRICT OFFICE ADDRESS AND PHONE NUMBER                                                                        DATE(S) OF INSPECTION
+4040 North Central Expressway, Suite 300
+                                                                                                                 10/28/2019-11/7/2019*
+Dallas, TX 75204
+(214)253-5200 Fax:(214)253-5314                                                                                 FEI NUMBER
+ORAPharm 2 respo nse s@fda .hhs.gov
+                                                                                                                 3010683157
+NAME AND T ITLE OF INDIVIDUAL TO WHOM REPORT IS ISSUED
+
+TO: James M. Boyer, Chief Executive Officer
+FIRM NAME                                                                             STREET ADDRESS
+
+SCA Phannaceuticals, Inc.                                                              8821 Knoedl Ct.
+CITY, STATEANDZJPCODE                                                                 TYPE OF ESTABLISHMENT INSPECTED
+
+Little Rock, AR 72205-4600                                                             Outsourcing Facility
+THIS DOCUMENT LISTS OBSERVATIONS MADE BY THE FDA REPRESENTATIVE(S) DURING THE INSPECTION OF YOUR FACILITY. THEY ARE INSPECTIONAL
+OBSERVATIONS; AND DO NOT REPRESENT A FINAL AGENCY DETERMINATION REGARDING YOUR COMPLIANCE. IF YOU HAVE AN OBJECTION REGARDING AN
+OBSERVATION, OR HAVE IMPLEMENTED, OR PLAN TO MPLEMENT CORRECTIVE ACTION IN RESPONSE TO AN OBSERVATION, YOU MAY DISCUSS THE
+OBJECTION OR ACTION W ITH THE FDA REPRESENTATIVE(S) DURING THE INSPECTION OR SUBMIT TH IS INFORMATION TO FDA AT THE ADDRESS ABOVE. IF
+YOU HAVE ANY QUESTIONS, PLEASE CONTACT FDA AT THE PHONE NUMBER AND ADDRESS ABOVE.
+
+DURING AN INSPECTION OF YOUR FIRM I OBSERVED:
+
+OBSERVATION 1
+Each batch of chug product required to be free of objectionable microorganisms is not tested through
+appropriate laborato1y testing.
+
+Specifically, your method allows for[(o) (4)
+testing which is not equivalent to USP <71>.  -""'="~----- ith thJ (o> (4)                                                      tor sterility
+
+OBSERVATION 2
+There is a failure to thoroughly review any unexplained discrepan cy an d the fa ilure of a batch or any of its
+components to meet any of its specifications whether or not the batch has been ah-eady distributed.
+
+Specifically, on April 5, 2019, you were notified of a confumed potency failure for Vasopressin 0.4 units/ml in
+0.9% NaCl ~        bag at the 50-day timepoint for beyond use dating (BUD) by your contract testing laborato1y.
+You assigned a 90-day BUD until May 7, 2019 when you changed the BUD to 50 days. You did not notify your
+customers of the change in date for (o} (4) lots of product you distributed prior to changing the BUD due to sub­
+potency results.
+
+In addition, your complaint procedure does not specifically include directions when a reserve/retain sample will
+be tested or visually inspected as part of the complaint investigation as evidenced by CUS 19-020-LR, CUS 19-
+058-LR, CUS 10-059-LR, CUS 19-060-LR, CUS 19-069-LR, CUS 19-079-LR, and CUS 19-094-LR.
+
+OBSERVATION 3
+Appropriate controls are not exercised over computers or related systems to assure that changes in master
+production an d control records or other records are instituted only by authorized personnel.
+
+                EMPLOYEE(S) SIGNATURE                                              EMPLOYEE(S) NAME AND TITLE (Print or Type)              DATE ISSUED
+     SEE                                 Digitally signed by Claire M. Minden -S
+   REVERSE                               ON: e=US, 0=U.S. Govemmen~ 00:HHS,          Claire M. Minden, Investigator                        11/07/2019
+    OF THIS                              OU=fDA, OU: People,
+     PAGE                                0.9.234219200300.100.1.1= 1300178 102
+                                         •cn=Cl.aire M. Minden -S
+                                         Dat e: 2019.11.07 11:05:05-06'00'
+
+FORM FDA 483 (9/08)   PREVIOUS EDITION OBSOLETE                                    INSPECTIONAL OBSERVATIONS                                       Page 1 of3
+
+ (2 14)253-5200 Fax:(214)253-5314                                                           FEI NUMBER
+
+CllY, STATE AND ZIP CODE                                          TYPE O F ESTABLISHMENT INSPECTED
+
+Specifically, you have never conducted an audit trail review of the SCAN RDI system since you began using it in
+2013 for sterility analysis nor do you have a procedure for conducting an audit trail review. Additionally, an
+employee who perfonns most of the scanning for the sterility analysis signs in with her Administrator access to
+perfo1m the scans.
+
+OBSERVATION 4
+The results of the examination of the packaged and labeled products were not documented in the batch production
+or control records.
+
+Specifically, I observed during the visual inspection by employees rejects from the 100% and the AQL were
+placed in the same bin, thus not allowing for accurate data to be entered in the batch records to determine if both
+passed your specification for visual inspection as defined in SOP COM-013-LR. For the AQL, critical defect limit
+is (b} <4J so if both rejects were counted as pa1t of the 100% inspection, the lot would pass instead of failing.
+
+OBSERVATION 5
+You compound diugs that are essentially a copy of one or more approved diugs within the meaning of sections
+503B(a)(5) and 503B(d)(2).
+
+Specifically, you compound diug products that:
+a) are identical or nearly identical to an approved diug that is not on the diug shoitage list in effect under section
+506E at the time of compounding, distribution, and dispensing; or
+b) are not identical or nearly identical to an approved di11g but contain a bulk drng substance that is also a
+component of an approved diug, and for which there is no change that produces for an individual patient a clinical
+difference, as dete1mined by the prescribing practitioner, between the compounded diug and the comparable
+approved diug.
+
+      SEE
+    REVERSE                                                       Claire M. Minden , Investigator                   11/07/2019
+    OF THIS
+
+FORM FDA 483 (9/08)   PREVIOUS EDITION O BSOLETE             INSPECTIONAL OBSERVATIONS                                   Page2of3
+
+                                                                                                                               Use this check box to generate
+                                                                                                                               the required 483 statement on page
+                                                                                                                                                                     
+DISTRICT OFFICE ADDRESS AND PHONE NUMBER                                                                           DATE(S} OF INSPECTION
+
+CITY. STATE AND ZIP CODE                                                                TYPE OF ESTABLISH MENT INSPECTED
+
+Examples of compounded chug products that are essentially a copy of one or more approved chugs include;
+• Succinylcholine 20 mg/ml injection
+• Glycopynolate 0.2 mg/ml injection
+• Fentanyl 50 mcg/ml injection and
+• Phenylephrine 0.2 mg/ml, and 0.8 mg/ml injection.
+
+OBSERVATION 6
+Employees engaged in the processing of a chug product lack the training required to perfo1m their assigned
+functions.
+
+Specifically, employees responsible for the sterility analysis by Scan RDI are two months late in their[(l5) (4 ~
+rece1i ification and continue to process sterility analysis using Scan RDI.
+
+*DATES OF INSPECTION
+10/28/2019(Mon), 10/29/2019(Tue), 10/30/2019(Wed), 10/3 l /2019(Thu), l l /0l/2019(Fri), l l /04/2019(Mon),
+l l/06/2019(Wed), 11/07/2019(Thu)
+
+                 EMPLOYEE(S) SIGNATURE                                               EMPLOYEE(S) NAME AND T ITLE (Print or Type)              DATE ISSUED
+                                         Oig italty signed by Cla ire M. Minden -S
+      SEE                                ON: c=US, o=U.S. Government, ou=-HHS,          Claire M. Minden, Investigator                        11/07/2019
+    REVERSE                              ou=-FDA, ou=People,
+    OF THIS                              0.9.2342.19200300.100.1.1= 13001 78102,
+                                         cn=Claire M. Minden -S
+                                         Date: 2019.1 1.07 11:05:36-06'00'
+
+FORM FDA 483 (9/08)    PREVIOUS EDITION O BSOLETE                                    INSPECTIONAL OBSERVATIONS                                        Page3of3

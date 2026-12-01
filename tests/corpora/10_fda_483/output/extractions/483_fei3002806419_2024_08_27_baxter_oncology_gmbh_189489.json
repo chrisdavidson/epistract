@@ -1,0 +1,790 @@
+{
+  "document_id": "483_fei3002806419_2024_08_27_baxter_oncology_gmbh_189489",
+  "document_path": "",
+  "chunks_processed": 1,
+  "entities": [
+    {
+      "name": "Baxter Oncology (FEI 3002806419)",
+      "entity_type": "ESTABLISHMENT",
+      "attributes": {
+        "fei": "3002806419",
+        "address": "Kanstrasse 2",
+        "city": "Halle Westfalen",
+        "state": "North-Rhine-Westphalia",
+        "postal_code": "33790",
+        "country": "Germany",
+        "establishment_type": "Drug Product Manufacturer",
+        "firm_name_printed": "Baxter Oncology GmbH"
+      },
+      "confidence": 0.97,
+      "context": "Baxter Oncology GmbH                                               Kanstrasse 2"
+    },
+    {
+      "name": "FEI3002806419/2024-08-19..2024-08-27",
+      "entity_type": "INSPECTION",
+      "attributes": {
+        "start_date": "2024-08-19",
+        "end_date": "2024-08-27",
+        "issue_date": "2024-08-27",
+        "district": "Silver Spring, MD (Division of Pharmaceutical Manufacturing Assessment)",
+        "observation_count": 6,
+        "record_type": "483"
+      },
+      "confidence": 0.97,
+      "context": "Division ofPhannaceutical Manufacturing Assessment                                          08/19/2024 - 08/27/2024"
+    },
+    {
+      "name": "Remi Helmig",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_official",
+        "title": "Senior Plant Director, Plant Management"
+      },
+      "confidence": 0.95,
+      "context": "TO: Mr. Remi Helmig. Seni<r Plant Director, Plant Management"
+    },
+    {
+      "name": "Wayne Seifert",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "investigator",
+        "title": "Senior Consumer Safety Officer"
+      },
+      "confidence": 0.95,
+      "context": "Wayne Seifert, Senior Consumer Safety Officer"
+    },
+    {
+      "name": "Sudipan Karmaker",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "investigator",
+        "title": "Sr. Pharm Quality Assessor"
+      },
+      "confidence": 0.95,
+      "context": "Sudipan Karmaker, Sr. Pharm Quality Assessor"
+    },
+    {
+      "name": "Bingchen Du",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "investigator",
+        "title": "Pharmaceutical Scientist"
+      },
+      "confidence": 0.95,
+      "context": "Bingchen Du, Phannaceutical Scientist                 08/27/2024"
+    },
+    {
+      "name": "FEI3002806419/2024-08-27/OBS1",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "1",
+        "headline": "Failure to establish process, procedural controls and testing designed to assure that the drug products you manufacture have the identity, strength, quality and purity that it purports or is represented to possess",
+        "evidence_summary": "Aseptic process simulation on the filling line does not represent the commercial process (product vials, sterile hold excluded per risk assessment); drug product dripping/droplets during filling show the process is not optimized; no evidence that sanitizer residues from filling line sanitization do not degrade product.",
+        "record_type": "483",
+        "redacted": true,
+        "sub_items": "a, b, c, d"
+      },
+      "confidence": 0.95,
+      "context": "Observation 1: J:~ilure to establish process, procedural controls and testing ~signed to assure that the drug"
+    },
+    {
+      "name": "Failure to establish process, procedural controls and testing designed to assure that the drug products you manufacture have the identity, strength, quality and purity that it purports or is represented to possess",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Observation 1: J:~ilure to establish process, procedural controls and testing ~signed to assure that the drug"
+    },
+    {
+      "name": "Production System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.65,
+      "context": "a. You failed to conduct aseptic process simuJatio~li\\challenge represe\u00b0:fe-H-\u00a5> \u2022 our manufacturing"
+    },
+    {
+      "name": "Media Fills and Process Simulation",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "a. You failed to conduct aseptic process simuJatio~li\\challenge represe\u00b0:fe-H-\u00a5> \u2022 our manufacturing"
+    },
+    {
+      "name": "Process Validation",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.65,
+      "context": "filling process has not een optimized, a sterility assurance concern."
+    },
+    {
+      "name": "Stability Program",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.55,
+      "context": "line sanitization does not have a product degradation effect, supportive of long-term drug product stability."
+    },
+    {
+      "name": "21 CFR 211.100(a)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.75,
+      "context": "Observation 1: J:~ilure to establish process, procedural controls and testing ~signed to assure that the drug"
+    },
+    {
+      "name": "Media fill",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "title": "Validation Instruction Validation of Aseptic Process Media Fills",
+        "redacted": true
+      },
+      "confidence": 0.9,
+      "context": "\"Validation Instruction Validation of Ase tic Process edia Fills\""
+    },
+    {
+      "name": "Risk assessment",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "title": "Risk Assessment Validation Concept Process (Media Fills)",
+        "redacted": true
+      },
+      "confidence": 0.9,
+      "context": "\"Risk Assessment Validation Concept Process (Media Fills)\""
+    },
+    {
+      "name": "Filling line",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "on the_ _ _ _ _ tiling line"
+    },
+    {
+      "name": "FEI3002806419/2024-08-27/OBS2",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "2",
+        "headline": "Calibrations to a specification in support of drug product manufacture are not available",
+        "evidence_summary": "Two drug product equipment assets (identities redacted), including one track speed, are not calibrated at any frequency.",
+        "record_type": "483",
+        "redacted": true,
+        "sub_items": "a, b"
+      },
+      "confidence": 0.95,
+      "context": "Observation 2: Calibrations to a specification in support ol6>(..f)                 rug product manufacture are not available."
+    },
+    {
+      "name": "Calibrations to a specification in support of drug product manufacture are not available",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Observation 2: Calibrations to a specification in support ol6>(..f)                 rug product manufacture are not available."
+    },
+    {
+      "name": "Facilities and Equipment System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.65,
+      "context": "a. You fail to calibrate the drug productlfi)l..f)                         (asset fifC.if)            track speed at any frequency."
+    },
+    {
+      "name": "Equipment Qualification",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "a. You fail to calibrate the drug productlfi)l..f)                         (asset fifC.if)            track speed at any frequency."
+    },
+    {
+      "name": "FEI3002806419/2024-08-27/OBS3",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "3",
+        "headline": "The drug substance (DS) storage requirement is unclear",
+        "evidence_summary": "A drug substance was labeled with two different storage conditions (2-8 C and a redacted condition) and on 19 August 2024 was stored in a 2-8 C walk-in unit not under the restrictive labeled conditions.",
+        "record_type": "483",
+        "redacted": true
+      },
+      "confidence": 0.95,
+      "context": "Observation 3: Thelfi)l ..f)       rug substance (DS) storage requirement is unclear."
+    },
+    {
+      "name": "The drug substance (DS) storage requirement is unclear",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Observation 3: Thelfi)l ..f)       rug substance (DS) storage requirement is unclear."
+    },
+    {
+      "name": "Materials System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.65,
+      "context": "S was observed labeled with two storage conditions, 2 - s\u00b7c and fif('I C."
+    },
+    {
+      "name": "Labeling Control",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.6,
+      "context": "S was observed labeled with two storage conditions, 2 - s\u00b7c and fif('I C."
+    },
+    {
+      "name": "Walk-in cold storage",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {},
+      "confidence": 0.6,
+      "context": "On 19 August 2024, the DS was observed stored within the 2 - 8\u00b0C walk-in"
+    },
+    {
+      "name": "FEI3002806419/2024-08-27/OBS4",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "4",
+        "headline": "A validation in support of drug product manufacture is deficient",
+        "evidence_summary": "The (redacted) used in sterilization of filling line equipment and components has no validation or routine revalidation of air vent filter sterilization, physical and biological assessment.",
+        "record_type": "483",
+        "redacted": true
+      },
+      "confidence": 0.95,
+      "context": "Observation 4: A validation in support ofl6>l 4 >           rug product manufacture is deficient."
+    },
+    {
+      "name": "A validation in support of drug product manufacture is deficient",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Observation 4: A validation in support ofl6>l 4 >           rug product manufacture is deficient."
+    },
+    {
+      "name": "Sterilization Validation",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "components fails to have a validation and routine revalidation for the"
+    },
+    {
+      "name": "FEI3002806419/2024-08-27/OBS5",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "5",
+        "headline": "Standard operating procedures (SOP) supporting manufacture of drug product are deficient or are not followed",
+        "evidence_summary": "Operator arms were below waist level in Grade B during RABS stoppering-system assembly and the aseptic manufacturing SOP does not describe this behavior; a qualified tester's audit trail is never reviewed despite the Audit Trail Review SOP; the Tisoware PLUS access-control system does not track revocation of access rights by qualification status.",
+        "record_type": "483",
+        "redacted": true,
+        "sub_items": "a, b, c"
+      },
+      "confidence": 0.95,
+      "context": "Observation 5: Standard operating procedures (SOP) supporting manufacture o        rug product are deficient"
+    },
+    {
+      "name": "Standard operating procedures (SOP) supporting manufacture of drug product are deficient or are not followed",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Observation 5: Standard operating procedures (SOP) supporting manufacture o        rug product are deficient"
+    },
+    {
+      "name": "Aseptic Practice",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "arms were observed below their waist level in Grade B space."
+    },
+    {
+      "name": "Data Integrity",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "review the b) < >                     ester audit trail at any frequency."
+    },
+    {
+      "name": "Computerized Systems",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "into the employee ID via Tisoware PLUS, with the system failing to track when a revocation of access rights is"
+    },
+    {
+      "name": "Restricted access barrier system (RABS)",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "filling line (RABS) on"
+    },
+    {
+      "name": "Grade B cleanroom",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "arms were observed below their waist level in Grade B space."
+    },
+    {
+      "name": "SOP",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "titles": "Verfahrensanweisung Aseptische Herstellung in der Pharmaproduction (effective 2024-08-18); Audit Trail Review Baxter Oncology (effective 2024-08-16); Access Control to Halle Site",
+        "redacted": true
+      },
+      "confidence": 0.9,
+      "context": "\"Verfahrensanweisung Aseptische Herstellung in der Pharmaproduction\", Effective 18 August 2024, fails to"
+    },
+    {
+      "name": "Audit trail",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "\"Audit Trail Review Baxter Oncology\", Effective date 16 August 2024, Section 6, Audit Trail"
+    },
+    {
+      "name": "Tisoware PLUS",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "system_type": "access control"
+      },
+      "confidence": 0.9,
+      "context": "into the employee ID via Tisoware PLUS, with the system failing to track when a revocation of access rights is"
+    },
+    {
+      "name": "FEI3002806419/2024-08-27/OBS6",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "6",
+        "headline": "Facilities and equipment in support of drug product manufacture are not adequately maintained",
+        "evidence_summary": "Deteriorated ceiling/wall sealant and light fixture lens in the equipment cleaning and sterilization area, deteriorated spray devices in tanks, no rouge management procedure, and unkept trolleys in the GMP warehouse.",
+        "record_type": "483",
+        "redacted": true,
+        "sub_items": "a, b"
+      },
+      "confidence": 0.95,
+      "context": "an d equipment \u2022m support of tfif<:.J>               g product manufacture are not adequately"
+    },
+    {
+      "name": "Facilities and equipment in support of drug product manufacture are not adequately maintained",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "an d equipment \u2022m support of tfif<:.J>               g product manufacture are not adequately"
+    },
+    {
+      "name": "Facility Maintenance",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "bserved with a light fixture lens in a deteriorated state."
+    },
+    {
+      "name": "Equipment cleaning and sterilization area",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {},
+      "confidence": 0.6,
+      "context": "eqmpment c eanmg an sten 1zat1on are"
+    },
+    {
+      "name": "Tank",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "tanks fi) <4 >     (b) <4> liters) and"
+    },
+    {
+      "name": "Warehouse",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "qualifier": "GMP warehouse"
+      },
+      "confidence": 0.9,
+      "context": "b. Trolleys located in the GMP warehouse and used in the intermediate storage of labels"
+    },
+    {
+      "name": "Rouge management procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "status": "absent"
+      },
+      "confidence": 0.85,
+      "context": "You fail to have a rouge management procedure."
+    }
+  ],
+  "relations": [
+    {
+      "relation_type": "HAS_INSPECTION",
+      "source_entity": "Baxter Oncology (FEI 3002806419)",
+      "target_entity": "FEI3002806419/2024-08-19..2024-08-27",
+      "confidence": 0.97,
+      "evidence": "FEI: 3002806419\nFIRM: Baxter Oncology GmbH | LOCATION: Germany | RECORD DATE: 2024-08-27"
+    },
+    {
+      "relation_type": "RECEIVES_REPORT",
+      "source_entity": "Remi Helmig",
+      "target_entity": "FEI3002806419/2024-08-19..2024-08-27",
+      "confidence": 0.95,
+      "evidence": "TO: Mr. Remi Helmig. Seni<r Plant Director, Plant Management"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "Baxter Oncology (FEI 3002806419)",
+      "target_entity": "Remi Helmig",
+      "confidence": 0.9,
+      "evidence": "TO: Mr. Remi Helmig. Seni<r Plant Director, Plant Management\nRRM NAME                                                                      STREET AOORESS\"\"\"\n Baxter Oncology GmbH"
+    },
+    {
+      "relation_type": "INSPECTS",
+      "source_entity": "Wayne Seifert",
+      "target_entity": "FEI3002806419/2024-08-19..2024-08-27",
+      "confidence": 0.95,
+      "evidence": "Wayne Seifert, Senior Consumer Safety Officer"
+    },
+    {
+      "relation_type": "INSPECTS",
+      "source_entity": "Sudipan Karmaker",
+      "target_entity": "FEI3002806419/2024-08-19..2024-08-27",
+      "confidence": 0.95,
+      "evidence": "Sudipan Karmaker, Sr. Pharm Quality Assessor"
+    },
+    {
+      "relation_type": "INSPECTS",
+      "source_entity": "Bingchen Du",
+      "target_entity": "FEI3002806419/2024-08-19..2024-08-27",
+      "confidence": 0.95,
+      "evidence": "Bingchen Du, Phannaceutical Scientist                 08/27/2024"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3002806419/2024-08-19..2024-08-27",
+      "target_entity": "FEI3002806419/2024-08-27/OBS1",
+      "confidence": 0.97,
+      "evidence": "Observation 1: J:~ilure to establish process, procedural controls and testing ~signed to assure that the drug"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3002806419/2024-08-27/OBS1",
+      "target_entity": "Failure to establish process, procedural controls and testing designed to assure that the drug products you manufacture have the identity, strength, quality and purity that it purports or is represented to possess",
+      "confidence": 0.9,
+      "evidence": "Observation 1: J:~ilure to establish process, procedural controls and testing ~signed to assure that the drug"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3002806419/2024-08-27/OBS1",
+      "target_entity": "Production System",
+      "confidence": 0.65,
+      "evidence": "a. You failed to conduct aseptic process simuJatio~li\\challenge represe\u00b0:fe-H-\u00a5> \u2022 our manufacturing"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3002806419/2024-08-27/OBS1",
+      "target_entity": "Media Fills and Process Simulation",
+      "confidence": 0.9,
+      "evidence": "a. You failed to conduct aseptic process simuJatio~li\\challenge represe\u00b0:fe-H-\u00a5> \u2022 our manufacturing"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3002806419/2024-08-27/OBS1",
+      "target_entity": "Process Validation",
+      "confidence": 0.65,
+      "evidence": "filling process has not een optimized, a sterility assurance concern."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3002806419/2024-08-27/OBS1",
+      "target_entity": "Stability Program",
+      "confidence": 0.55,
+      "evidence": "line sanitization does not have a product degradation effect, supportive of long-term drug product stability."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3002806419/2024-08-27/OBS1",
+      "target_entity": "21 CFR 211.100(a)",
+      "confidence": 0.75,
+      "evidence": "Observation 1: J:~ilure to establish process, procedural controls and testing ~signed to assure that the drug",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Failure to establish process, procedural controls and testing designed to assure that the drug products you manufacture have the identity, strength, quality and purity that it purports or is represented to possess",
+      "target_entity": "21 CFR 211.100(a)",
+      "confidence": 0.75,
+      "evidence": "Observation 1: J:~ilure to establish process, procedural controls and testing ~signed to assure that the drug"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3002806419/2024-08-27/OBS1",
+      "target_entity": "Media fill",
+      "confidence": 0.9,
+      "evidence": "\"Validation Instruction Validation of Ase tic Process edia Fills\""
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3002806419/2024-08-27/OBS1",
+      "target_entity": "Risk assessment",
+      "confidence": 0.9,
+      "evidence": "\"Risk Assessment Validation Concept Process (Media Fills)\""
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3002806419/2024-08-27/OBS1",
+      "target_entity": "Filling line",
+      "confidence": 0.85,
+      "evidence": "on the_ _ _ _ _ tiling line"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3002806419/2024-08-19..2024-08-27",
+      "target_entity": "FEI3002806419/2024-08-27/OBS2",
+      "confidence": 0.97,
+      "evidence": "Observation 2: Calibrations to a specification in support ol6>(..f)                 rug product manufacture are not available."
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3002806419/2024-08-27/OBS2",
+      "target_entity": "Calibrations to a specification in support of drug product manufacture are not available",
+      "confidence": 0.9,
+      "evidence": "Observation 2: Calibrations to a specification in support ol6>(..f)                 rug product manufacture are not available."
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3002806419/2024-08-27/OBS2",
+      "target_entity": "Facilities and Equipment System",
+      "confidence": 0.65,
+      "evidence": "a. You fail to calibrate the drug productlfi)l..f)                         (asset fifC.if)            track speed at any frequency."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3002806419/2024-08-27/OBS2",
+      "target_entity": "Equipment Qualification",
+      "confidence": 0.85,
+      "evidence": "a. You fail to calibrate the drug productlfi)l..f)                         (asset fifC.if)            track speed at any frequency."
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3002806419/2024-08-19..2024-08-27",
+      "target_entity": "FEI3002806419/2024-08-27/OBS3",
+      "confidence": 0.97,
+      "evidence": "Observation 3: Thelfi)l ..f)       rug substance (DS) storage requirement is unclear."
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3002806419/2024-08-27/OBS3",
+      "target_entity": "The drug substance (DS) storage requirement is unclear",
+      "confidence": 0.9,
+      "evidence": "Observation 3: Thelfi)l ..f)       rug substance (DS) storage requirement is unclear."
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3002806419/2024-08-27/OBS3",
+      "target_entity": "Materials System",
+      "confidence": 0.65,
+      "evidence": "S was observed labeled with two storage conditions, 2 - s\u00b7c and fif('I C."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3002806419/2024-08-27/OBS3",
+      "target_entity": "Labeling Control",
+      "confidence": 0.6,
+      "evidence": "S was observed labeled with two storage conditions, 2 - s\u00b7c and fif('I C."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3002806419/2024-08-27/OBS3",
+      "target_entity": "Stability Program",
+      "confidence": 0.5,
+      "evidence": "On 19 August 2024, the DS was observed stored within the 2 - 8\u00b0C walk-in"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3002806419/2024-08-27/OBS3",
+      "target_entity": "Walk-in cold storage",
+      "confidence": 0.6,
+      "evidence": "On 19 August 2024, the DS was observed stored within the 2 - 8\u00b0C walk-in"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3002806419/2024-08-19..2024-08-27",
+      "target_entity": "FEI3002806419/2024-08-27/OBS4",
+      "confidence": 0.97,
+      "evidence": "Observation 4: A validation in support ofl6>l 4 >           rug product manufacture is deficient."
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3002806419/2024-08-27/OBS4",
+      "target_entity": "A validation in support of drug product manufacture is deficient",
+      "confidence": 0.9,
+      "evidence": "Observation 4: A validation in support ofl6>l 4 >           rug product manufacture is deficient."
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3002806419/2024-08-27/OBS4",
+      "target_entity": "Production System",
+      "confidence": 0.6,
+      "evidence": "components fails to have a validation and routine revalidation for the"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3002806419/2024-08-27/OBS4",
+      "target_entity": "Sterilization Validation",
+      "confidence": 0.85,
+      "evidence": "components fails to have a validation and routine revalidation for the"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3002806419/2024-08-27/OBS4",
+      "target_entity": "Equipment Qualification",
+      "confidence": 0.6,
+      "evidence": "sed in sterilization oflfiH4>                         tiling line equipment and"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3002806419/2024-08-27/OBS4",
+      "target_entity": "Filling line",
+      "confidence": 0.8,
+      "evidence": "sed in sterilization oflfiH4>                         tiling line equipment and"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3002806419/2024-08-19..2024-08-27",
+      "target_entity": "FEI3002806419/2024-08-27/OBS5",
+      "confidence": 0.97,
+      "evidence": "Observation 5: Standard operating procedures (SOP) supporting manufacture o        rug product are deficient"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3002806419/2024-08-27/OBS5",
+      "target_entity": "Standard operating procedures (SOP) supporting manufacture of drug product are deficient or are not followed",
+      "confidence": 0.9,
+      "evidence": "Observation 5: Standard operating procedures (SOP) supporting manufacture o        rug product are deficient"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3002806419/2024-08-27/OBS5",
+      "target_entity": "Production System",
+      "confidence": 0.55,
+      "evidence": "Standard operating procedures (SOP) supporting manufacture o        rug product are deficient"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3002806419/2024-08-27/OBS5",
+      "target_entity": "Aseptic Practice",
+      "confidence": 0.8,
+      "evidence": "arms were observed below their waist level in Grade B space."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3002806419/2024-08-27/OBS5",
+      "target_entity": "Data Integrity",
+      "confidence": 0.85,
+      "evidence": "review the b) < >                     ester audit trail at any frequency."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3002806419/2024-08-27/OBS5",
+      "target_entity": "Computerized Systems",
+      "confidence": 0.8,
+      "evidence": "into the employee ID via Tisoware PLUS, with the system failing to track when a revocation of access rights is"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3002806419/2024-08-27/OBS5",
+      "target_entity": "Restricted access barrier system (RABS)",
+      "confidence": 0.9,
+      "evidence": "filling line (RABS) on"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3002806419/2024-08-27/OBS5",
+      "target_entity": "Grade B cleanroom",
+      "confidence": 0.85,
+      "evidence": "arms were observed below their waist level in Grade B space."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3002806419/2024-08-27/OBS5",
+      "target_entity": "SOP",
+      "confidence": 0.9,
+      "evidence": "\"Verfahrensanweisung Aseptische Herstellung in der Pharmaproduction\", Effective 18 August 2024, fails to"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3002806419/2024-08-27/OBS5",
+      "target_entity": "Audit trail",
+      "confidence": 0.9,
+      "evidence": "\"Audit Trail Review Baxter Oncology\", Effective date 16 August 2024, Section 6, Audit Trail"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3002806419/2024-08-27/OBS5",
+      "target_entity": "Tisoware PLUS",
+      "confidence": 0.9,
+      "evidence": "into the employee ID via Tisoware PLUS, with the system failing to track when a revocation of access rights is"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3002806419/2024-08-19..2024-08-27",
+      "target_entity": "FEI3002806419/2024-08-27/OBS6",
+      "confidence": 0.97,
+      "evidence": "an d equipment \u2022m support of tfif<:.J>               g product manufacture are not adequately"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3002806419/2024-08-27/OBS6",
+      "target_entity": "Facilities and equipment in support of drug product manufacture are not adequately maintained",
+      "confidence": 0.9,
+      "evidence": "an d equipment \u2022m support of tfif<:.J>               g product manufacture are not adequately"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3002806419/2024-08-27/OBS6",
+      "target_entity": "Facilities and Equipment System",
+      "confidence": 0.65,
+      "evidence": "bserved with a light fixture lens in a deteriorated state."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3002806419/2024-08-27/OBS6",
+      "target_entity": "Facility Maintenance",
+      "confidence": 0.85,
+      "evidence": "bserved with a light fixture lens in a deteriorated state."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3002806419/2024-08-27/OBS6",
+      "target_entity": "Equipment Qualification",
+      "confidence": 0.6,
+      "evidence": "device in a detenorated state. You fail to have a rouge management procedure."
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3002806419/2024-08-27/OBS6",
+      "target_entity": "Equipment cleaning and sterilization area",
+      "confidence": 0.6,
+      "evidence": "eqmpment c eanmg an sten 1zat1on are"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3002806419/2024-08-27/OBS6",
+      "target_entity": "Tank",
+      "confidence": 0.8,
+      "evidence": "tanks fi) <4 >     (b) <4> liters) and"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3002806419/2024-08-27/OBS6",
+      "target_entity": "Warehouse",
+      "confidence": 0.9,
+      "evidence": "b. Trolleys located in the GMP warehouse and used in the intermediate storage of labels"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3002806419/2024-08-27/OBS6",
+      "target_entity": "Rouge management procedure",
+      "confidence": 0.85,
+      "evidence": "You fail to have a rouge management procedure."
+    }
+  ],
+  "cost_usd": 0.0,
+  "model_used": "claude-opus-5-5",
+  "domain_name": "fda-483",
+  "chunk_size": 10000,
+  "extracted_at": "2026-12-01T18:09:45.198645+00:00",
+  "error": null
+}

@@ -1,0 +1,651 @@
+{
+  "document_id": "483_fei3013736415_2026_03_13_sca_pharmaceuticals_llc_192262",
+  "document_path": "",
+  "chunks_processed": 1,
+  "entities": [
+    {
+      "name": "SCA Pharmaceuticals (FEI 3013736415)",
+      "entity_type": "ESTABLISHMENT",
+      "attributes": {
+        "fei": "3013736415",
+        "firm_name_printed": "SCA Pharmaceuticals, LLC",
+        "address": "755 Rainbow Rd Ste B",
+        "city": "Windsor",
+        "state": "CT",
+        "zip": "06095-1024",
+        "country": "USA",
+        "establishment_type": "Outsourcing Facility"
+      },
+      "confidence": 0.98,
+      "context": "SCA Phar maceutical s , LLC 755 Rainbo w Rd Ste B"
+    },
+    {
+      "name": "FEI3013736415/2026-02-17..2026-03-13",
+      "entity_type": "INSPECTION",
+      "attributes": {
+        "start_date": "2026-02-17",
+        "end_date": "2026-03-13",
+        "issue_date": "2026-03-13",
+        "district": "Winchester, MA",
+        "record_type": "483",
+        "record_date": "2026-03-13",
+        "observation_count": 3
+      },
+      "confidence": 0.97,
+      "context": "2/17/2026- 3/1 3/2026 *"
+    },
+    {
+      "name": "Simone Pitts",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "investigator",
+        "title": "National Expert, Drugs",
+        "name_printed": "Simone E Pitts"
+      },
+      "confidence": 0.96,
+      "context": "Simone E Pitts , Nati o n a l Expert , Drugs"
+    },
+    {
+      "name": "Matthew White",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_official",
+        "title": "Chief Operating Officer",
+        "name_printed": "Matthew White"
+      },
+      "confidence": 0.96,
+      "context": "Matthew White , Chi e f Operat i ng Offi cer"
+    },
+    {
+      "name": "Fentanyl Citrate 2 mcg/mL and Bupivacaine Hydrochloride 0.1% in 0.9% Sodium Chloride 250 mL bag",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "fentanyl citrate; bupivacaine hydrochloride",
+        "strength": "2 mcg/mL; 0.1%",
+        "dosage_form": "250 mL bag",
+        "route": "intrathecal",
+        "product_type": "drug",
+        "name_printed": "Fentanyl Citrate 2 mcg/mL and Bupivacaine HCl 0.1% in 0.9% Sodium Chloride 250 mL Bag"
+      },
+      "confidence": 0.92,
+      "context": "0.9% Sodium Chloride 250 mL Bag, Lot: 1225059964"
+    },
+    {
+      "name": "FEI3013736415/2026-03-13/OBS1",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "1",
+        "headline": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established and followed",
+        "evidence_summary": "~46 excursions for organisms (incl. spore-formers) recovered in the ISO-5 critical zone since Dec 2024, with some affected batches released (e.g. fentanyl/bupivacaine intrathecal lot 1225059964); operators used fast movements and kicked receptacles/cords in ISO-7; air sampler placement not shown to respect first air; vented sterile goggles without rationale; cleaning wipes saturated in buckets in ISO-7 used inside and outside the hood.",
+        "sub_items": "A, B, C, D, E",
+        "repeat_flag": false,
+        "record_type": "483",
+        "redacted": true,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "OBSERVATION 1 Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established and followed."
+    },
+    {
+      "name": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established and followed",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established and followed."
+      },
+      "confidence": 0.96,
+      "context": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established and followed."
+    },
+    {
+      "name": "21 CFR 211.113(b)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.86,
+      "context": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established and followed."
+    },
+    {
+      "name": "Production System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.95,
+      "context": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established and followed."
+    },
+    {
+      "name": "Aseptic Practice",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established and followed."
+    },
+    {
+      "name": "Environmental Monitoring",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established and followed."
+    },
+    {
+      "name": "Smoke Studies and Airflow",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established and followed."
+    },
+    {
+      "name": "Lot 1225059964",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.93,
+      "context": "0.9% Sodium Chloride 250 mL Bag, Lot: 1225059964"
+    },
+    {
+      "name": "ISO 5 laminar airflow workstation",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "kind": "equipment"
+      },
+      "confidence": 0.92,
+      "context": "reports for microorganisms recovered from the ISO-5 critical zone in the Laminar Flow Hoods"
+    },
+    {
+      "name": "ISO 7 cleanroom",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {},
+      "confidence": 0.88,
+      "context": "either the ISO-5 Laminar Flow Hoods or in the ISO-7 manufacturing environments"
+    },
+    {
+      "name": "Active air sampler",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "kind": "equipment"
+      },
+      "confidence": 0.85,
+      "context": "air sampling collection device to perform air sampling in your ISO-5"
+    },
+    {
+      "name": "Sterile goggles",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "kind": "equipment"
+      },
+      "confidence": 0.9,
+      "context": "Your operators were observed utilizing sterile goggles that utilize the"
+    },
+    {
+      "name": "Excursion report",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Your firm has initiated approximately 46 Excursion (EXC)"
+    },
+    {
+      "name": "Environmental monitoring program",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "recovered from either gloved fingertip, sleeve monitoring, active air, and/or passive air samples."
+    },
+    {
+      "name": "Personnel monitoring program",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.75,
+      "context": "recovered from either gloved fingertip, sleeve monitoring, active air, and/or passive air samples."
+    },
+    {
+      "name": "Media fill",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.75,
+      "context": "Diltiazem DCL and a Media Fill batch"
+    },
+    {
+      "name": "FEI3013736415/2026-03-13/OBS2",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "2",
+        "headline": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed",
+        "evidence_summary": "~110 deviation investigations for particulate visual inspection failures since Dec 2024 (material on plunger, floating, adhered to barrel) without definitive root cause, effective CAPA, demonstrated effectiveness, or justification of the 'Major' classification.",
+        "repeat_flag": false,
+        "record_type": "483",
+        "redacted": false,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "OBSERVATION 2 There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed."
+    },
+    {
+      "name": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed."
+      },
+      "confidence": 0.97,
+      "context": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed."
+    },
+    {
+      "name": "21 CFR 211.192",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.87,
+      "context": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed."
+    },
+    {
+      "name": "Quality System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.95,
+      "context": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed."
+    },
+    {
+      "name": "Investigations and OOS",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed."
+    },
+    {
+      "name": "CAPA Effectiveness",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed."
+    },
+    {
+      "name": "Deviation report",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.88,
+      "context": "your firm has initiated approximately 110 deviation investigations due to visual inspection failures for particulates."
+    },
+    {
+      "name": "CAPA",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "Implemented corrective and preventive actions (CAPA) that address the underlying"
+    },
+    {
+      "name": "FEI3013736415/2026-03-13/OBS3",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "3",
+        "headline": "Written procedures are not established and followed for the cleaning and maintenance of equipment, including utensils, used in the manufacture, processing, packing or holding of a drug product",
+        "evidence_summary": "Disinfectant efficacy study VAL-24-076-FR (Dec 2024) evaluated only Bacillus subtilis and a mixed Bacillus culture although other spore-formers (Penicillium, Streptomyces, Cladosporium, Peribacillus, Paenibacillus) are recovered from the ISO-5 core; the established dwell time is below the manufacturer's minimum sporicidal contact time.",
+        "sub_items": "1",
+        "repeat_flag": false,
+        "record_type": "483",
+        "redacted": true,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "OBSERVATION 3 Written procedures are not established and followed for the cleaning and maintenance of equipment,"
+    },
+    {
+      "name": "Written procedures are not established and followed for the cleaning and maintenance of equipment, including utensils, used in the manufacture, processing, packing or holding of a drug product",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Written procedures are not established and followed for the cleaning and maintenance of equipment, including utensils, used in the manufacture, processing, packing or holding of a drug product."
+      },
+      "confidence": 0.97,
+      "context": "Written procedures are not established and followed for the cleaning and maintenance of equipment, including utensils, used in the manufacture, processing, packing or holding of a drug product."
+    },
+    {
+      "name": "21 CFR 211.67(b)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.87,
+      "context": "Written procedures are not established and followed for the cleaning and maintenance of equipment, including utensils, used in the manufacture, processing, packing or holding of a drug product."
+    },
+    {
+      "name": "Facilities and Equipment System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.95,
+      "context": "Written procedures are not established and followed for the cleaning and maintenance of equipment, including utensils, used in the manufacture, processing, packing or holding of a drug product."
+    },
+    {
+      "name": "Cleaning and Disinfection",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Written procedures are not established and followed for the cleaning and maintenance of equipment, including utensils, used in the manufacture, processing, packing or holding of a drug product."
+    },
+    {
+      "name": "Cleaning Validation",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Written procedures are not established and followed for the cleaning and maintenance of equipment, including utensils, used in the manufacture, processing, packing or holding of a drug product."
+    },
+    {
+      "name": "Disinfectant efficacy study",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "VAL-24-076-FR Rev.1"
+      },
+      "confidence": 0.9,
+      "context": "Your firm's VAL-24-076-FR, Disinfectant Efficacy Study for"
+    }
+  ],
+  "relations": [
+    {
+      "relation_type": "HAS_INSPECTION",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "FEI3013736415/2026-02-17..2026-03-13",
+      "confidence": 0.98,
+      "evidence": "2/17/2026- 3/1 3/2026 *"
+    },
+    {
+      "relation_type": "INSPECTS",
+      "source_entity": "Simone Pitts",
+      "target_entity": "FEI3013736415/2026-02-17..2026-03-13",
+      "confidence": 0.96,
+      "evidence": "Simone E Pitts , Nati o n a l Expert , Drugs"
+    },
+    {
+      "relation_type": "RECEIVES_REPORT",
+      "source_entity": "Matthew White",
+      "target_entity": "FEI3013736415/2026-02-17..2026-03-13",
+      "confidence": 0.96,
+      "evidence": "Matthew White , Chi e f Operat i ng Offi cer"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "Matthew White",
+      "confidence": 0.93,
+      "evidence": "Matthew White , Chi e f Operat i ng Offi cer"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "Fentanyl Citrate 2 mcg/mL and Bupivacaine Hydrochloride 0.1% in 0.9% Sodium Chloride 250 mL bag",
+      "confidence": 0.9,
+      "evidence": "0.9% Sodium Chloride 250 mL Bag, Lot: 1225059964"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3013736415/2026-02-17..2026-03-13",
+      "target_entity": "FEI3013736415/2026-03-13/OBS1",
+      "confidence": 0.98,
+      "evidence": "OBSERVATION 1 Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established and followed."
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3013736415/2026-03-13/OBS1",
+      "target_entity": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established and followed",
+      "confidence": 0.96,
+      "evidence": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established and followed."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3013736415/2026-03-13/OBS1",
+      "target_entity": "21 CFR 211.113(b)",
+      "confidence": 0.86,
+      "evidence": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established and followed.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established and followed",
+      "target_entity": "21 CFR 211.113(b)",
+      "confidence": 0.86,
+      "evidence": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established and followed."
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3013736415/2026-03-13/OBS1",
+      "target_entity": "Production System",
+      "confidence": 0.84,
+      "evidence": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established and followed."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2026-03-13/OBS1",
+      "target_entity": "Aseptic Practice",
+      "confidence": 0.9,
+      "evidence": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established and followed."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2026-03-13/OBS1",
+      "target_entity": "Environmental Monitoring",
+      "confidence": 0.78,
+      "evidence": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established and followed."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2026-03-13/OBS1",
+      "target_entity": "Smoke Studies and Airflow",
+      "confidence": 0.6,
+      "evidence": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established and followed."
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2026-03-13/OBS1",
+      "target_entity": "Fentanyl Citrate 2 mcg/mL and Bupivacaine Hydrochloride 0.1% in 0.9% Sodium Chloride 250 mL bag",
+      "confidence": 0.93,
+      "evidence": "0.9% Sodium Chloride 250 mL Bag, Lot: 1225059964"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2026-03-13/OBS1",
+      "target_entity": "Lot 1225059964",
+      "confidence": 0.93,
+      "evidence": "0.9% Sodium Chloride 250 mL Bag, Lot: 1225059964"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1225059964",
+      "target_entity": "Fentanyl Citrate 2 mcg/mL and Bupivacaine Hydrochloride 0.1% in 0.9% Sodium Chloride 250 mL bag",
+      "confidence": 0.93,
+      "evidence": "0.9% Sodium Chloride 250 mL Bag, Lot: 1225059964"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3013736415/2026-03-13/OBS1",
+      "target_entity": "ISO 5 laminar airflow workstation",
+      "confidence": 0.92,
+      "evidence": "reports for microorganisms recovered from the ISO-5 critical zone in the Laminar Flow Hoods"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3013736415/2026-03-13/OBS1",
+      "target_entity": "ISO 7 cleanroom",
+      "confidence": 0.88,
+      "evidence": "either the ISO-5 Laminar Flow Hoods or in the ISO-7 manufacturing environments"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3013736415/2026-03-13/OBS1",
+      "target_entity": "Active air sampler",
+      "confidence": 0.85,
+      "evidence": "air sampling collection device to perform air sampling in your ISO-5"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3013736415/2026-03-13/OBS1",
+      "target_entity": "Sterile goggles",
+      "confidence": 0.9,
+      "evidence": "Your operators were observed utilizing sterile goggles that utilize the"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2026-03-13/OBS1",
+      "target_entity": "Excursion report",
+      "confidence": 0.9,
+      "evidence": "Your firm has initiated approximately 46 Excursion (EXC)"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2026-03-13/OBS1",
+      "target_entity": "Environmental monitoring program",
+      "confidence": 0.8,
+      "evidence": "recovered from either gloved fingertip, sleeve monitoring, active air, and/or passive air samples."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2026-03-13/OBS1",
+      "target_entity": "Personnel monitoring program",
+      "confidence": 0.75,
+      "evidence": "recovered from either gloved fingertip, sleeve monitoring, active air, and/or passive air samples."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2026-03-13/OBS1",
+      "target_entity": "Media fill",
+      "confidence": 0.75,
+      "evidence": "Diltiazem DCL and a Media Fill batch"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3013736415/2026-02-17..2026-03-13",
+      "target_entity": "FEI3013736415/2026-03-13/OBS2",
+      "confidence": 0.98,
+      "evidence": "OBSERVATION 2 There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed."
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3013736415/2026-03-13/OBS2",
+      "target_entity": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed",
+      "confidence": 0.97,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3013736415/2026-03-13/OBS2",
+      "target_entity": "21 CFR 211.192",
+      "confidence": 0.87,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed",
+      "target_entity": "21 CFR 211.192",
+      "confidence": 0.87,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed."
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3013736415/2026-03-13/OBS2",
+      "target_entity": "Quality System",
+      "confidence": 0.85,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2026-03-13/OBS2",
+      "target_entity": "Investigations and OOS",
+      "confidence": 0.92,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2026-03-13/OBS2",
+      "target_entity": "CAPA Effectiveness",
+      "confidence": 0.85,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2026-03-13/OBS2",
+      "target_entity": "Deviation report",
+      "confidence": 0.88,
+      "evidence": "your firm has initiated approximately 110 deviation investigations due to visual inspection failures for particulates."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2026-03-13/OBS2",
+      "target_entity": "CAPA",
+      "confidence": 0.8,
+      "evidence": "Implemented corrective and preventive actions (CAPA) that address the underlying"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3013736415/2026-02-17..2026-03-13",
+      "target_entity": "FEI3013736415/2026-03-13/OBS3",
+      "confidence": 0.98,
+      "evidence": "OBSERVATION 3 Written procedures are not established and followed for the cleaning and maintenance of equipment,"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3013736415/2026-03-13/OBS3",
+      "target_entity": "Written procedures are not established and followed for the cleaning and maintenance of equipment, including utensils, used in the manufacture, processing, packing or holding of a drug product",
+      "confidence": 0.97,
+      "evidence": "Written procedures are not established and followed for the cleaning and maintenance of equipment, including utensils, used in the manufacture, processing, packing or holding of a drug product."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3013736415/2026-03-13/OBS3",
+      "target_entity": "21 CFR 211.67(b)",
+      "confidence": 0.87,
+      "evidence": "Written procedures are not established and followed for the cleaning and maintenance of equipment, including utensils, used in the manufacture, processing, packing or holding of a drug product.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Written procedures are not established and followed for the cleaning and maintenance of equipment, including utensils, used in the manufacture, processing, packing or holding of a drug product",
+      "target_entity": "21 CFR 211.67(b)",
+      "confidence": 0.87,
+      "evidence": "Written procedures are not established and followed for the cleaning and maintenance of equipment, including utensils, used in the manufacture, processing, packing or holding of a drug product."
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3013736415/2026-03-13/OBS3",
+      "target_entity": "Facilities and Equipment System",
+      "confidence": 0.85,
+      "evidence": "Written procedures are not established and followed for the cleaning and maintenance of equipment, including utensils, used in the manufacture, processing, packing or holding of a drug product."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2026-03-13/OBS3",
+      "target_entity": "Cleaning and Disinfection",
+      "confidence": 0.9,
+      "evidence": "Written procedures are not established and followed for the cleaning and maintenance of equipment, including utensils, used in the manufacture, processing, packing or holding of a drug product."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2026-03-13/OBS3",
+      "target_entity": "Cleaning Validation",
+      "confidence": 0.6,
+      "evidence": "Written procedures are not established and followed for the cleaning and maintenance of equipment, including utensils, used in the manufacture, processing, packing or holding of a drug product."
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3013736415/2026-03-13/OBS3",
+      "target_entity": "ISO 5 laminar airflow workstation",
+      "confidence": 0.75,
+      "evidence": "from the ISO-5 sterile compounding core"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2026-03-13/OBS3",
+      "target_entity": "Disinfectant efficacy study",
+      "confidence": 0.9,
+      "evidence": "Your firm's VAL-24-076-FR, Disinfectant Efficacy Study for"
+    }
+  ],
+  "cost_usd": 0,
+  "model_used": "claude-subagent",
+  "domain_name": "fda-483",
+  "chunk_size": 0,
+  "extracted_at": "2026-12-01T22:22:12.611045+00:00",
+  "error": null
+}

@@ -17,6 +17,7 @@ not a file path. Use --list-domains to see available domains.
 import json
 import sys
 import webbrowser
+from contextlib import contextmanager
 from pathlib import Path
 
 # Allow running as a plain script (python3 core/run_sift.py ...) in addition to
@@ -126,6 +127,36 @@ def _load_validation_module(validation_dir: Path):
     return mod
 
 
+@contextmanager
+def _prededup_guard(skip_types: frozenset[str]):
+    """Keep sift-kg's build-time pre-dedup away from ``skip_types``.
+
+    sift-kg's ``build_graph`` merges near-identical entity names with SemHash
+    at 0.95 before building, and offers no per-type opt-out. For entity types
+    whose names are structured keys (fda-483's ``FEI<fei>/<date>/OBS<n>``)
+    that merges distinct things: OBS2..OBS6 all collapse into OBS1. Domains
+    list such types in ``entity_resolution.skip_types`` (domain.yaml); this
+    wraps the pre-dedup function for the duration of one build and drops its
+    merges for those types. No-op (no patch) when ``skip_types`` is empty.
+    """
+    if not skip_types:
+        yield
+        return
+    import sift_kg.graph.builder as sift_builder
+
+    original = sift_builder.prededup_entities
+
+    def guarded(extractions, *args, **kwargs):
+        mapping = original(extractions, *args, **kwargs)
+        return {k: v for k, v in mapping.items() if str(k[0]).upper() not in skip_types}
+
+    sift_builder.prededup_entities = guarded
+    try:
+        yield
+    finally:
+        sift_builder.prededup_entities = original
+
+
 def cmd_build(output_dir: str, domain_name: str | None = None):
     run_build, load_domain = _import_sift(["run_build", "load_domain"])
 
@@ -134,7 +165,10 @@ def cmd_build(output_dir: str, domain_name: str | None = None):
         domain = load_domain(domain_path=Path(domain_info["yaml_path"]))
     else:
         domain = load_domain(domain_path=Path(__file__).parent.parent / "domains" / "drug-discovery" / "domain.yaml")
-    kg = run_build(Path(output_dir), domain)
+    from core.entity_resolution_v2 import domain_skip_types
+
+    with _prededup_guard(domain_skip_types(domain_name) - {"DOCUMENT"}):
+        kg = run_build(Path(output_dir), domain)
 
     # FIDL-06 (D-01, D-02): persist the build-time domain into graph_data.json
     # metadata so every downstream consumer (workbench, graph.html, chat system

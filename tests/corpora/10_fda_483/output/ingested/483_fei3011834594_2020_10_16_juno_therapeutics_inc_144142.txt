@@ -1,0 +1,415 @@
+SOURCE: FDA OII FOIA Electronic Reading Room | RECORD TYPE: 483 | FEI: 3011834594
+FIRM: Juno Therapeutics, Inc. | LOCATION: Washington, United States | RECORD DATE: 2020-10-16 | PUBLISHED: 2020-12-04
+ESTABLISHMENT TYPE: CAR-T Cell Therapy Manufacturer | MEDIA ID: 144142 | URL: https://www.fda.gov/media/144142/download
+NOTE: Form 483 observations are an investigator's inspectional observations, not a final FDA determination.
+----
+
+DEPARTMENT OF HEALTH AND HUMAN SERVICES
+                                                          FOOD AND DRUG ADMINISTRATION
+
+DISTRICT OFFICE ADDRESS AND PHONE NUMBER                                                            DATE{S) OF INSPECTION
+ FDA/CBER/OCBQ/Division of Manufacturing and Product Quality                                        J0/7-16/2020
+ 10903 New Hampshire Avenue, Silver Spring, MD 20993
+ Attention: Jay Eltennann, Building 71 Room 6038                                                    FEI NUMBER
+ Telephone: (240) 402-9168
+                                                                                                    3011834594
+ Industry Information: www.fda.gov/oc/industry
+NAME AND TITLE OF INDIVIDUAL TO WHOM REPORT IS ISSUED
+
+TO: Mr. Snehal Patel , Vice President, Site Head Bothell
+FIRM NAME                                                               STREET ADDRESS
+
+Juno Therapeutics, lnc.                                                 1522217thPI. SE
+CITY, STATE AND ZIP CODE                                                TYPE OF ESTABLISHMENT INSPECTED
+
+Bothell, WA. 98021                                                      CAR-T Cell Therapy Manufacturer
+THIS DOCUMENT LISTS OBSERVATIONS MADE BY THE FDA REPRESENTATIVE($) DURING THE INSPECTION OF YOUR FACILITY. THEY ARE INSPECTIONAL
+OBSERVATIONS; AND DO NOT REPRESENT A FINAL AGENC Y DETERMINATION REGARDING YOUR COMPLIANCE . IF YOU HAVE AN OBJECTION REGARDING AN
+OBSERVATION , OR HAVE IMPLEMENTED, OR PLAN TO IMPLEMENT CORRECTIVE ACTION IN RESPONSE TO AN OBSERVATION , YOU MAY DISCUSS THE
+OBJECTION OR ACTION WITH THE FDA REPRESENTATIVE (S) DURING THE INSPECTION OR SUBMIT THIS INFORMATION TO FDA AT THE ADDRESS ABOVE. IF
+YOU HAVE ANY QUESTIONS, PLEASE CONTACT FDA AT THE PHONE NUMBER AND ADDRESS ABOVE.
+
+DURING AN INSPECTION OF YOUR FIRM   ii   (WE) OBSERVED:
+
+] .There is a failure to thoroughly review any unexplained discrepancy, the failure of a batch or any of its
+components to meet any of its specifications, whether or not the batch has been already distributed. Specifically,
+
+DEV-2019-03442 (Critical Classification), created on I 0Dec2019, reported a [REDACTED-b4]
+
+DEV-2019-03442 Root Cause Analysis, Final Impact Analysis, and CotTective Actions
+were deficient for the following reasons.
+
+a) The reliability of CoA from the vendor supplying [REDACTED-b4]                Lots was not established and therefore
+the quality of previously supplied [REDACTED-b4]                      lots, which were released based on the vendor
+CoA [REDACTED-b4]                ) negative results, was not detem1ined.
+
+b) A clinical impact analysis was requested to understand the potential clinical risk of-[REDACTED-b4] exposure to patients
+            (b)_
+treated wit _   (4)_ _ wher~[REDACTED-b4]    was used in the [REDACTED-b4]       The clinical impact analysis stated there was
+no known transmission of-[REDACTED-b4] to humans. The clinical impact analysis did not include an assessment of
+adverse events for patients treated with -[REDACTED-b4]
+                                                   wher ____      was used in the [REDACTED-b4]
+
+c) A CAPA with Effectiveness Checks, per SOP-001151 , Global CAPA Management, dated 17Dec2018, was not
+opened specifically for DEV-2019-03442 , to address the inconsistency between the OOS results from the contract
+                        (b)_
+testing lab for Juno Lo _  (4)_ (Vendor Lot •
+                                            (b)•
+                                               (4)• • •) and the vendor CoA negativ~[REDACTED-b4] results. CAPA
+
+EMPLOYEE(S) NAME AND TITLE (Print or Type)             DATE ISSUED
+                E M P L 0 7 ~·
+      SEE
+    REVERSE
+    OF THIS
+                                                                     Prabhu P. Raju, Investigator
+                                                                                                                            10/16/2020
+                      ?~~
+     PAGE                                                            Eileen Liu, Investigator
+
+FORM FDA 483 (9/08)   PREVIOUS EDITION OBSOLETE                    INSPECTIONAL OBSERVATIONS                                      Page 1 of4
+
+DEPARTMENT OF HEAL TH AND HUMAN SERVICES
+                                                     FOOD AND DRUG ADMINISTRATION
+
+DISTRICT OFFICE ADDRESS AND PHONE NUMBER                                                      DATE(S) OF INSPECTION
+  FDA/CBER/OCBQ/Division of Manufacturing and Product Quality                                  I 0/7-16/2020
+  Attention: Jay Eltermann, Building 71 , Room 6038                                            FEI NUMBER
+                                                                                               30 11834594
+ Industry Information: www.fda. gov/oc/industry
+
+TO : Mr. Snehal Patel, Vice President, Site Head Bothell
+
+Juno Therapeutics, Inc.                                            1522 217th Pl. SE
+ CITY. STATE AND ZIP CODE                                          TYPE OF ESTABLISHMENT INSPECTED
+
+Bothell, \VA . 98021                                               CAR-T Cell Therapy Manufacturer
+
+effectiveness checks were not conducted for the implemented c01Tections involving the [REDACTED-b4]
+                 for the purpose of [REDACTED-b4]        , and the cleaning of QC/Microbiology locations where (-b) (4)
+ Juno Lot -[REDACTED-b4] was used.
+
+d) The contract test lab. that repo1ted the positiv~[REDACTED-b4] result conducted an OOS Investigation (Record ID:
+ - (4) dated 07NOV2019) and concluded that the assay controls performed as expected and the assay is valid.
+ (b)
+ The [REDACTED-b4]       assay for [REDACTED-b4]                         was positive from the contract laboratory that tested-[REDACTED-b4]
+ _ __ ot [REDACTED-b4]           and negative from the vendor that su plied -[REDACTED-b4] Lot [REDACTED-b4]           DEV-2019-03442
+ did not include an OOS investigation conducted by th       [REDACTED-b4] endor (Material Supplier), as per Attachment C
+ (GMP Material Supplier Jnvestigations) of the Global Deviation SOP, SOP-001145 , dated 07Jun2019 to
+ determine if their assay produced a valid result, and the assay controls performed as expected.
+
+2. Written records of investigations into unexplained discrepancies, the failure of a batch or any of its components
+ to meet specifications, do not always include the appropriate conclusions and follow-up. The following Notice of
+ Events (NOEs) were not classified as Deviations.
+
+a) DEV-2020-02527, dated August 29, 2020, NOE Classification, reported Suspected [REDACTED-b4]
+     during [REDACTED-b4]            of Lot [REDACTED-b4]         . The Deviation was classified NOE only since there was no
+impact to product. The [REDACTED-b4]                Material [REDACTED-b4]                    Lot [REDACTED-b4]     , had [REDACTED-b4]
+-           (b)
+           ·-   (4) typically has a [REDACTED-b4]             SOP-000236   [REDACTED-b4]                  Response, dated
+02Apr2020, requires a deviation be initiated in the event of suspected [REDACTED-b4]
+
+b) DEV-2020-02599, dated September 4, 2020, NOE Classification, reported [REDACTED-b4]                       Pipette
+-[REDACTED-b4]     Found to be Out of Process Tolerance During On Demand Calibration. This Event was classified NOE
+ only since there was no impact to product quality. However, the Description section of this deviation stated the
+ potential impact from out of tolerance pipettes would result in invalid test results and failure to meet assay and
+ sample acceptance criteria. Approximately [REDACTED-b4]                 lots had invalid test results and were identified as
+ lots that were potentially affected by the pipettes out of tolerance failure.
+
+c) DEV-2020-02726, dated September 17, 2020, NOE Classification, reported Operators inadvertently -[REDACTED-b4]
+                            during [REDACTED-b4]     for Lot [REDACTED-b4]          The cause was determined to be
+                  EMPLOYEE~ATURE                                EMPLOYEE{S) NAME AND TITLE (Print or Type)             DATE ISSUED
+      SEE
+    REVERSE
+    OF THIS
+     PAGE
+                        /"~                                     Prabhu P. Raju, lnvestigator
+                                                                Ei leen Liu, In vestigator                             10/16/2020
+                            ~ ~ r , ' ; . _·_ _
+FORM FDA 483 (9/08)     PREVIOUS EDITION OBSOLETE             INSPECTIONAL OBSERVATIONS                                     Page 2 of4
+
+DEPARTMENT OF HEAL TH AND HUMAN SERVICES
+                                                     FOOD AND DRUG ADMINISTRATION
+
+DISTRICT OFFICE ADDRESS AND PHONE NUMBER                                                         DATE(S) OF INSPECTION
+ FDA/CBER/OCBQ/Division of Manufacturing and Product Quality                                     10/7-16/2020
+ Attention: Jay Eltermann, Building 71 Room 6038                                                 FEI NUMBER
+                                                                                                 3011834594
+ Industry Information: www.fda.gov/oc/industry
+
+TO:    Mr. Snehal Patel, Vice President, Site Head Bothell
+
+Juno Therapeutics, Inc.                                            1522 217th Pl. SE
+CITY , STATE AND ZIP CODE                                          TYPE OF ESTABLISHMENT INSPECTED
+
+Bothell, WA . 98021                                                CAR-T Cell Therapy Manufacturer
+
+Personnel Inattention and DEV-2020-02726 was classified NOE-only. Management counseling of the
+manufacturing operators was completed but a CAPA, per SOP-00151 (Global CAPA Management dated
+l 7Dec2018), with Effectiveness Checks for the management counseling conective action was not implemented .
+
+3. The written procedure for Manufacturing Material Visual Inspection, SOP-000512, dated 20Jun2020, defines
+the method used to inspect raw, intermediate, and Formulated Drug Product (FDP) materials for foreign
+particulates and defects, and applies to the visual inspection of GMP materials used throughout the manufacturing
+process. SOP-000512 does not specify when in the manufacturing process [REDACTED-b4]            inte1mediate materials,
+[REDACTED-b4]             , and their immediate containers are inspected fo [REDACTED-b4]
+                                                                                  ---
+   [REDACTED-b4]
+
+4. Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not
+established or followed. Specifically,
+
+[REDACTED-b4]                               (b)
+On l 0/08/2020, we observed the aseptic filling of drug product DP Lot [REDACTED-b4]                  the IS~(4) [REDACTED-b4]
+             ) in the [REDACTED-b4]
+                                                               ..___... we observed the following deficient aseptic
+practice.
+
+a) We observed an aseptic verifier -[REDACTED-b4] his gloves with sterile [REDACTED-b4]
+personnel monitoring (PM) of his gloves. SOP-000567, entitled "ISO [REDACTED-b4]
+Personnel Monitoring", Vt 0.0, section 15.2 states [REDACTED-b4]
+
+b) We also observed an aseptic operator performing viable surface monitoring of the-[REDACTED-b4] For each sample
+                                                                EMPLOYEE(S) NAME AND TITLE (Print or Type)               DATE ISSUED
+        SEE
+      REVERSE
+      OF THIS
+                                                                Prabhu P. Raju , Investigat.or
+       PAGE                                                     Eileen Liu. Investigator
+                                                                                                                         10/ 16/2020
+
+FORM FDA 483 (9/08)    PREVIOUS EDITION OBSOLETE              INSPECTIONAL OBSERVATIONS                                        Page 3 of4
+
+DEPARTMENT OF HEALTH AND HUMAN SERVIC ES
+                                                       FOOD AND DRUG ADM INISTRATION
+
+DISTRICT OFFICE ADDRESS AND PHONE NUMBER                                                         DATE(S) OF INSPECTION
+ FDA/CBER/OCBQ/Division of Manufacturing and Product Quality                                      10/7-16/2020
+ Attention: Jay Eltermann, Building 71 , Room 6038                                                FEI NUMBER
+                                                                                                  3011834594
+ Industry Information: www.fda.gov/oc/industry
+
+TO : Mr. Snehal Patel, Vice President, Site Head Bothell
+
+Juno Therapeutics, Inc.                                               1522 217thPI. SE
+CITY , STATE AND ZIP CODE                                            TYPE OF ESTABLISHMENT INSPECTED
+
+Bothell, WA . 98021                                                  CAR-T Cell Therapy Manufacturer
+
+collected, the operato [REDACTED-b4]                                                       ompleting the surface
+                                                                                 (b)
+              ae proceeded to perform PM of his gloves. SOP-000567, entitled "IS (4) nvironmental Monitoring
+        (b)
+               ersonnel Monitoring", VI 0.0 section 13 .6 states [REDACTED-b4]
+        (4)
+                                                                            -------------------
+5. Laboratory controls do not include the establishment of scientifically sound and appropriate specifications and
+test procedures designed to assure that drug products conform to appropriate standards of identity, strength, quality
+and purity. Specifically,
+
+a) MET-000054 entitled "Bacterial Endotoxin Test Method", V8 .0 is deficient in that it fails to specify the
+minimum time required for the adequate [REDACTED-b4]
+  b On 10/13/2020, we observed.___...,                                assessments in the Analytical Chemil,als.t.\....,_,.~
+     (4) We observed the ana lyst did not (b) eference standards for -[REDACTED-b4] assessme nt, she also did no [REDACTED-b4] est
+_(b)__
+            [REDACTED-b4] assessment. MET-0010  (4) 3. entitled "Appearance by Visual Inspection", V6 .0, section l 1.6 states
+  [REDACTED-b4]                                                                  . Additionally, section I J.7. l states to-[REDACTED-b4]
+
+6. Deviations from written test procedures are not justified to assure compliance with established specifications
+and standards.
+
+On l 0/07/2020 in the Environmental Monitoring Laboratory ~ [REDACTED-b4] we randomly selected and inspected EM
+plates that had been enumerated, counts verified by a second verifier, and results recorded in LIMS earlier the
+same day . We observed -[REDACTED-b4] of the inspected EM plates showed discrepant enumeration results. The observed
+discrepancies were confirmed by the firm ' s management.
+
+EMPLOYEE(~) SIG_:J2 E   ~         -              EMPLOYEE{$) NAME AND TITLE {Print or Type)              DATE ISSUED
+      SEE
+    REVERSE                 K,~                                    Prabhu P. Raju, Investigator
+
+~~/
+    OF THIS                                                                                                               10/ 16/2020
+     PAGE                                                          Eileen Liu, Investigator
+
+FORM FDA 483 (9/08)    PREVIOUS EDITION OBSOLETE                 INSPECTIONAL OBSERVATIONS                                     Page 4 of 4
+
+1. DISTRICT OFFICE ADDRESS & PHONE NO.
+
+DEPARTMENT OF HEALTH AND HUMAN SERVICES                        Seattle District (SEA-DO),
+             FOOD AND DRUG ADMINISTRATION                              22215 26th Ave SE, Suite 210,
+                                                                       Bothell, WA 98021 Phone: (425) 302-0340
+
+3. DATE
+                                                                                                                      10/07/2020
+       4. FIRM NAME                                                                            f\ '.l'.1 vr o " cc.
+  Juno Therapeutics, Inc.
+T 01--------------------------------------1
+  6. NUMBER AND STREET
+                                            0~:r: 1----"i'--:_5_0_~--==-''-i
+       1522 217th Pl. SE                                                                                              Lri                                p.m.
+       7. CITY AND STATE & ZIP CODE                                                                                   8. PHONE NO. & AREA CODE
+       Bothell, WA. 98021                                                                                              '2.o~          8'2."\·~7\
+ Notice of Inspection is hereby given pursuant to Section 704(a)(1) of the Federal Food, Drug, and Cosmetics Act [21
+ U.S.C. 374(a)]1 and/or Part For G, Title Ill of the Public Health Service Act [42 U.S.C. 262-264]2
+
+As a small business that is subject to FDA regulation, you have the right to seek assistance from the U.S. Small Business
+     Administration (SBA). This assistance includes a mechanism to address the enforcement actions of Federal agencies. SBA has a
+     National Ombudsman's Office that receives comments from small businesses about Federal agency enforcement actions. If you
+     wish to comment on the enforcement actions of FDA, CALL (888) 734-3247. The website address is www.sba.gov/ombudsman.
+     FDA has an Office of the Ombudsman that can directly assist small business with complaints or disputes about actions of the FDA.
+     That office can be reached by calling (301) 796-8530 or by email at ombuds@oc.fda.gov.
+     For industry information, 96 to www.fda.gov/oc/industry.
+
+10. TYPE OR PRINT NAME(S) AND TITLE(S) (FDA Employee(s))
+
+Prabhu P. Raju, Investigator
+
+Eileen Liu, Investigator
+
+1
+  Applicable portions of Section 704 and other Sections of the         described in section 414, when the standard for records inspection
+ Federal Food, Drug, and Cosmetic Act [21 U.S.C. 374] are              under paragraph (1) or (2) of section 414(a) applies, subject to the
+ quoted below:                                                         limitations established in section 414(d). In the case of any factory,
+                                                                       warehouse, establishment, or consulting laboratory in which
+ Sec. 704(a)(1) For purposes of enforcement of this Act, officers      prescription drugs, nonprescription drugs intended for human
+ or employees duly designated by the Secretary, upon presenting        use, restricted devices, or tobacco products are manufactured,
+ appropriate credentials and a written notice to ihe owner,            processed, packed, or held, inspection shall extend to all things
+ operator, or agent in charge, are authorized (A) to enter, at         therein (including records, files, papers, processes, controls, and
+ reasonable times, any factory, warehouse, or establishment in         facilities) bearing on whether prescription drugs, nonprescription
+ which food, drugs. devices, tobacco products, or cosmetics are        drugs intended for human use. restricted devices. or tobacco
+ manufactured, processed, packed, or held, for introduction into       products which are adulterated or misbranded within the meaning
+ interstate commerce or after such introduction, or to enter any       of this Act, or which may not be manufactured, introduced into
+ vehicle being used to transport or hold such food, drugs, devices,    interstate commerce, or sold, or offered for sale by reason of
+ tobacco products, or cosmetics in interstate commerce; and (B)        any provision of this Act, have been or are being manufactured,
+ to inspect, at reasonable times and within reasonable limits and      processed, packed, transported, or held in any such place, or
+ in a reasonable manner, such factory, warehouse, establishment,       otherwise bearing on violation of this Act. No inspection authorized
+ or vehicle and all pertinent equipment, finished and unfinished       by the preceding sentence or by paragraph (3) shall extend to
+ materials, containers, and labeling therein. In the case of any       financial data. sales data other than shipment data, pricing data,
+ person (excluding farms and restaurants) who manufactures,            personnel data (other than data as to qualifications of technical
+ processes, packs, transports, distributes, holds, or imports foods,   and professional personnel performing functions subject to this
+ the inspection shall extend to all records and other information                                                   (Continued on Reverse)
+
+FORM FDA 482 (9/11)          PREVIOUS EDITION I                                    Page 1 of 3                          NOTICE OF INSPECTION
+                                                                                                                            PSC Publishing Services (JOI) 443-6740 EF
+
+Act), and research data (other than data relating to new drugs,         Sec. 704. (d) Whenever in the course of any such inspection of
+ antibiotic drugs, devices, and tobacco products and subject to          a factory or other establishment where food is manufactured,
+ reporting and inspection under regulations lawfully issued              processed, or packed, the officer or employee making the
+ pursuant to section 505 (i) or (k), section 519, section 520(9), or     inspection obtains a sample of any such food , and an analysis
+ chapter IX and data relating to other drugs, devices, or tobacco        is made of such sample for the purpose of ascertaining whether
+ products, which in the case of a new drug would be subject to           such food consists in whole or in part of any filthy, putrid,
+ reporting or inspection under lawful regulations issued pursuant        or decomposed substance, or is otherwise unfit for food , a copy of
+ to section 505(j)). A separate notice shall be given for each such      the results of such analysis shall be furnished promptly to the
+ inspection, but a notice shall not be required for each entry made      owner, operator, or agent in charge.
+ during the period covered by the inspection. Each such inspection
+ shall be commenced and completed with reasonable promptness.            Sec. 704(e) Every person required under section 519 or 520(9)
+                                                                         to maintain records and every person who is in charge or custody
+ Sec. 704. (a){2) The provisions of the third sentence of                of such records shall, upon request of an officer or employee
+ paragraph (1) shall not apply to (A) pharmacies which maintain          designated by the Secretary, permit such officer or employee at
+ establishments in conformance with any applicable local laws            all reasonable times to have access to and to copy and verify,
+ regulating the practice of pharmacy and medicine and which are          such records.
+ regularly engaged in dispensing prescription drugs or devices,
+ upon prescriptions of practitioners licensed to administer such         Section 704 (f)(1) An accredited person described in paragraph
+ drugs or devices to patients under the care of such practitioners       (3) shall maintain records documenting .the training qualifications
+ in the course of their professional practice, and which do not,         of the person and the employees of the person, the procedures
+ either through a subsidiary or otherwise, manufacture, prepare,         used by the person for handling confidential information, the
+ propagate, compound, or process drugs or devices for sale other         compensation arrangements made by the person, and the
+ than in the regular course of their business of dispensing or           procedures used by the person to identify and avoid conflicts of
+ selling drugs or devices at retail; (8) practitioners licensed by law   interest. Upon the request of an officer or employee designated
+ to prescribe or administer drugs, or prescribe or use devices, as       by the Secretary, the person shall permit the officer or employee,·
+ the case may be; and who manufacture, prepare, propagate,               at all reasonable times, to have access to, to copy, and to verify,
+ compound, or process drugs, or manufacture or process devices           the records.
+ solely for use in the course of their professional practice; (C)
+ persons Who manufacture, prepare, propagate, compound, or               Section 512 (1)(1) In the case of any new animal drug for which
+ process drugs, or manufacture or process devices solely for use         an approval of an application filed pursuant to subsection (b) is
+ in research, teaching, or chemical analysis and not for sale; (D)       in effect, the applicant shall establish and maintain such records,
+ such other classes of persons as the Secretary may by regulation        and make such reports to the Secretary, of data relating to
+ exempt from the application of this section upon a finding that         experience, including experience with uses authorized under
+ inspection as applied to such classes of persons in accordance          subsection (a)(4)(A), and other data or information, received or
+ with this section is not necessary for the protection of the public     otherwise obtained by such applicant with respect to such drug,
+ health.                                                                 or with respect to animal feeds bearing or containing such drug,
+                                                                         as the Secretary may by general regulation, or by order with
+                                                                         respect to such application, prescribe on the basis of a finding
+ Sec. 704. (a)(3) An officer or employee making an inspection            that such records and reports are necessary in order to enable the
+ under paragraph (1) for purposes of enforcing the requirements          Secretary to determine, or facilitate a determination, whether there
+ of section 412 applicable to infant formulas shall be permitted, at     is or may be ground for invoking subsection (e) or subsection (m)
+ all .reasonable times, to have access to and to copy and verify any     (4) of this section. Such regulation or order shall provide, where
+ records (A) bearing on whether the infant formula manufactured          the Secretary deems it to be appropriate, for the examination,
+ or held in the facility inspected meets the requirements of section     upon request, by the persons to whom such regulation or order is
+ 412, or (8) required to be maintained under section 412.                applicable, of similar information received or otherwise obtained
+                                                                         by the Secretary.
+ Sec. 704(b) Upon completion of any such inspection of a factory,
+ warehouse, consulting laboratory, or other establishment, and                (2) Every person required under this-subsection to maintain
+ prior to leaving the premises, the officer or employee making the       records, and every person in charge or custody thereof, shall, upon
+ inspection shall give to the owner, operator, or agent in charge a      request of an officer or employee designated by the Secretary,
+ report in writing setting forth any conditions or practices observed    permit such officer or employee at all reasonable times to have
+ by him which, in his judgment, indicate that any food, drug, device,    access to and copy and verify such records.
+ tobacco product, or cosmetic in such establishment (1) consists in
+ whole or in part of any filthy, putrid, or decomposed substance, or
+ (2) has been prepared, packed, or held under insanitary conditions      2
+                                                                           Applicable sections of Parts F and G of Title Ill Public Health
+ whereby it may have become contaminated with filth , or whereby         Service Act [42 U.S.C. 262-264] are quoted below:
+ it may have been rendered injurious to health. A copy of such
+ report shall be sent promptly to the Secretary.                         Part F - Licensing - Biological Products and Clinical
+                                                                         Laboratories and* • • • • •
+ Sec. 704. (c) If the officer or employee making any such inspection
+ of a factory, warehouse, or other establishment has obtained            Sec. 351 (c) "Any officer, agent, or employee of the Department of
+ any sample in the course of the inspection, upon completion of          Health and Human Services, authorized by the Secretary for the
+ the inspection and prior to leaving the premises he shall give to       purpose, may during all reasonable hours enter and inspect any
+ the owner, operator, or agent in charge a receipt describing the        establishment for the propagation or manufacture and preparation
+ samples obtained.                                                                                                  (Continued on Page 3)
+
+FORM FDA 482 (9/11)         PREVIOUS EDITIO                                     2 of 3 (Reverse of Page 1)       NOTICE OF INSPECTION
+
+of any virus, serum, toxin, antitoxin, vaccine, blood, blood           products such information as may be necessary to identify
+ component or derivative, allergenic product, or other product          and locate, for purposes of section 359, the first purchasers of
+ aforesaid for sale, barter, or exchange in the District of Columbia,   such products for purposes other than resale, and (2) require
+ or to be sent, carried, or brought from any State or possession        manufacturers to preserve such information Any regulation
+ into any other State or possession or into any foreign country, or     establishing a requirement pursuant to clause (1) of the preceding
+ from any foreign country into any State or possession."                sentence shall (A) authorize such dealers and distributors to
+                                                                        elect, in lieu of immediately furnishing such information to the
+ Part F - ••••**Control of Radiation.                                   manufacturer to hold and preserve such information until advised
+                                                                        by the manufacturer or Secretary that such information is needed
+ Sec. 360 A {a) "If the Secretary finds for good cause that the         by the manufacturer for purposes of section 359, and (8) provide
+ methods, tests, or programs related to electronic product radiation    that the dealer or distributor shall, upon making such election,
+ safety in a particular factory, warehouse, or establishment in         give prompt notice of such election (together with information
+ which electronic products are manufactured or held, may not be         identifying the notifier and the product) to the manufacturer and
+ adequate or reliable, officers or employees duly designated by the     shall, when advised by the manufacturer or Secretary, of the need
+ Secretary, upon presenting appropriate credentials and a written       therefore for the purposes of Section 359, immediately furnish the
+ notice to the owner, opE!rator, or agent in charge, are thereafter     manufacturer with the required information. If a dealer or distributor
+ authorized (1) to enter, at reasonable times any area in such          discontinues the dealing in or distribution of electronic products,
+ factory, warehouse, or establishment in which the manufacturer's       he shall turn the information over to the manufacturer. Any
+ tests (or testing programs) required by section 35B{h) are carried     manufacturer receiving information pursuant to this subsection
+ out, and (2) to inspect, at reasonable times and within reasonable     concerning first purchasers of products for purposes other than
+ limits and in a reasonable manner, the facilities and procedures       resale shall treat it as confidential and may use it only if necessary
+ within such area which are related to electronic product radiation     for the purpose of notifying persons pursuant to section 359(a)."
+ safety. Each such inspection shall be commenced and completed
+ with reasonable promptness. In addition to other grounds upon                                       ******
+ which good cause may be found for purposes of this subsection,
+ good cause will be considered to exist in any case where the           Sec. 360 B.(a) It shall be unlawful­
+ manufacturer has introduced into commerce any electronic product            (1) • * •
+ which does not comply with an applicable standard prescribed                (2) •••
+ under this subpart and with respect to which no exemption from               (3) "for · any person to fail or to refuse to establish or
+ the notification requirements has been granted by the Secretary        maintain records required by this subpart or to permit access by
+ under section 359(a)(2) or 359(e)."                                    the Secretary or any of his duly authorized representatives to, or
+                                                                        the copying of, such records, or to permit entry or inspection, as
+        (b) "Every manufacturer of electronic products shall            required or pursuant to section 360A."
+ establish and maintain such records (including testing records),
+ make such reports, and provide such information, as the Secretary                                 * *** **
+ may reasonably require to enable him to determine whether such
+ manufacturer has acted or is acting in compliance with this subpart . Part G - Quarantine and Inspection
+ and standards prescribed pursuant to this subpart and shall,
+ upon request of an officer or employee duly designated by the Sec. 361 (a) "The Surgeon General, with the approval of the
+ Secretary, permit such officer or employee to inspect appropriate Secretary, is authorized to make and enforce such regulations
+ books, papers, records, and documents relevant to determining as in his judgment are necessary to prevent the introduction,
+ whether such manufacturer has acted or is acting in compliance transmission, or spread of communicable diseases from foreign
+ with standards prescribed pursuant to section 359(a)."                countries into the States or possessions, or from one State or
+                                                                       possession into any other State or possession. For purposes
+                               ** * * * *                              of carrying out and enforcing such regulations, the Surgeon
+                                                                       General may provide for such inspection, fumigation, disinfection,
+        (f) "The Secretary may by regulation (1) require dealers and sanitation , pest extermination, destruction of animals or articles
+ distributors of electronic products, to which there are applicable found to be so infected or contaminated as to be sources of
+ standards prescribed under this subpart and the retail prices dangerous infection to human beings, and other measures, as in
+ of which is not less than $50, to furnish manufacturers of such his judgment may be necessary."
+
+FORM FDA 482 (9/11)         PREVIOUS EDITION IS OBS                                       3 of 3                 NOTICE OF INSPECTION

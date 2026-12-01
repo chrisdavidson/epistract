@@ -1,0 +1,998 @@
+{
+  "document_id": "483_fei3013736415_2019_11_19_sca_pharmaceuticals_134901",
+  "document_path": "",
+  "chunks_processed": 1,
+  "entities": [
+    {
+      "name": "SCA Pharmaceuticals (FEI 3013736415)",
+      "entity_type": "ESTABLISHMENT",
+      "attributes": {
+        "fei": "3013736415",
+        "firm_name_printed": "SCA Pharmaceuticals",
+        "address": "755 Rainbow Rd Ste B",
+        "city": "Windsor",
+        "state": "CT",
+        "zip": "06095-1024",
+        "country": "USA",
+        "establishment_type": "Outsourcing Facility"
+      },
+      "confidence": 0.97,
+      "context": "SCA Pharmaceuticals                                                       755 Rainbow Rd Ste B"
+    },
+    {
+      "name": "FEI3013736415/2019-10-08..2019-11-19",
+      "entity_type": "INSPECTION",
+      "attributes": {
+        "start_date": "2019-10-08",
+        "end_date": "2019-11-19",
+        "issue_date": "2019-11-19",
+        "district": "Stoneham, MA",
+        "observation_count": 2,
+        "record_type": "483",
+        "record_date": "2019-11-19",
+        "inspection_dates_nonconsecutive": true
+      },
+      "confidence": 0.95,
+      "context": "1 0/ 8 /20 1 9 -11 / 1 9/20 1 9 *"
+    },
+    {
+      "name": "James Boyer",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_official",
+        "title": "CEO",
+        "name_printed": "James Milton Boyer"
+      },
+      "confidence": 0.95,
+      "context": "James Milton Boyer, CEO"
+    },
+    {
+      "name": "Robert Martin",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "investigator",
+        "title": "Investigator",
+        "name_printed": "Robert J Martin"
+      },
+      "confidence": 0.95,
+      "context": "Robert J Martin, Investigato r"
+    },
+    {
+      "name": "FEI3013736415/2019-11-19/OBS1",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "1",
+        "headline": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed",
+        "evidence_summary": "(A) Seven confirmed in-house sterility test failures since October 2018 (batches rejected) were investigated without identifying the contaminating microorganisms, root cause attributed to human error; ~105 Personnel Exit Monitoring action-limit excursions Jan-Oct 2019 were not trended until a report approved during the inspection. (B) A confirmed sub-potent T90 stability result for Heparin Sodium 10 units/mL lot 1219008741 had no health hazard evaluation or customer notification; (C) a leaking assembly deviation (DV-19-716-W) was closed without vendor evaluation of the defective lot; (D) oxytocin complaints (hemorrhages, lack of effect) were closed by batch record review without evaluating retain or returned samples or the related sixteen sub-potent oxytocin OOS investigations.",
+        "sub_items": "A, B, C, D",
+        "record_type": "483",
+        "redacted": true,
+        "hedged": false
+      },
+      "confidence": 0.95,
+      "context": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of"
+    },
+    {
+      "name": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already disb'ibuted."
+      },
+      "confidence": 0.92,
+      "context": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of"
+    },
+    {
+      "name": "21 CFR 211.192",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.87,
+      "context": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of"
+    },
+    {
+      "name": "Quality System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of"
+    },
+    {
+      "name": "Investigations and OOS",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of"
+    },
+    {
+      "name": "Complaint Handling",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "D. The Quality Unit failed to adequately investigate consumer complaints by not evaluating"
+    },
+    {
+      "name": "Environmental Monitoring",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.65,
+      "context": "approximately 105 occasions in which Personnel Exit Monitoring had exceeded the action"
+    },
+    {
+      "name": "Buffered Lidocaine 1% in Sodium Bicarbonate 8.4% syringe",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "lidocaine; sodium bicarbonate",
+        "strength": "1%; 8.4%",
+        "product_type": "drug",
+        "dosage_form": "syringe",
+        "redacted": true
+      },
+      "confidence": 0.92,
+      "context": "Bicarbonate 8.4%[(15) -(~)          yringe lot number 1218003930."
+    },
+    {
+      "name": "Hydromorphone Hydrochloride 0.2 mg/mL in 0.9% Sodium Chloride",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "hydromorphone hydrochloride; sodium chloride",
+        "strength": "0.2 mg/mL",
+        "product_type": "drug",
+        "name_printed": "Hydromorphone HCl 0.2mg/mL in 0.9% Sodium Chloride",
+        "redacted": true
+      },
+      "confidence": 0.9,
+      "context": "on 04/18/2019 for the sterility test failure of Hydromorphone HCl 0.2mg/mL in 0.9%"
+    },
+    {
+      "name": "Vancomycin Hydrochloride 1.25 g added to 0.9% Sodium Chloride",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "vancomycin hydrochloride; sodium chloride",
+        "strength": "1.25 g",
+        "product_type": "drug",
+        "name_printed": "Van comycin HCl 1.25g added to 0.9% Sodium Chloride",
+        "redacted": true
+      },
+      "confidence": 0.85,
+      "context": "Sodium Chloride [[REDACTED-b4]                            ]lot number 1219008696."
+    },
+    {
+      "name": "Glycopyrrolate 0.2 mg/mL syringe",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "glycopyrrolate",
+        "strength": "0.2 mg/mL",
+        "product_type": "drug",
+        "dosage_form": "syringe",
+        "redacted": true
+      },
+      "confidence": 0.9,
+      "context": "on 05/28/2019 for the sterility test failure of Glycopyrrolate 0.2mg/mL t5) -(4)       I"
+    },
+    {
+      "name": "Phenylephrine Hydrochloride 40 mcg/mL in 0.9% Sodium Chloride syringe",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "phenylephrine hydrochloride; sodium chloride",
+        "strength": "40 mcg/mL",
+        "product_type": "drug",
+        "dosage_form": "syringe",
+        "name_printed": "Phenylephrine HCl 40mcg/mL in 0.9% Sodium Chloride Syringe",
+        "redacted": true
+      },
+      "confidence": 0.9,
+      "context": "on 05/31/2019 for the sterility test failure of Phenylephrine HCl 40mcg/mL in 0.9%"
+    },
+    {
+      "name": "Phenylephrine Hydrochloride 100 mcg/mL in 0.9% Sodium Chloride syringe",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "phenylephrine hydrochloride; sodium chloride",
+        "strength": "100 mcg/mL",
+        "product_type": "drug",
+        "dosage_form": "syringe",
+        "name_printed": "Phenylephrine HCl 100mcg/mL in 0.9% Sodium Chloride syringe",
+        "redacted": true
+      },
+      "confidence": 0.9,
+      "context": "on 09/25/2019 for the sterility test failure of Phenylephrine HCl l00mcg/mL in 0.9%"
+    },
+    {
+      "name": "Heparin Sodium 10 units/mL in 0.9% Sodium Chloride",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "heparin sodium; sodium chloride",
+        "strength": "10 units/mL",
+        "product_type": "drug",
+        "redacted": true
+      },
+      "confidence": 0.88,
+      "context": "l0units/mL in 0.9% Sodium ChlorideK0 ) (4)                                    hot number"
+    },
+    {
+      "name": "Oxytocin 20 units added to 0.9% Sodium Chloride 1000 mL bag",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "oxytocin; sodium chloride",
+        "strength": "20 units/1000 mL",
+        "product_type": "drug",
+        "dosage_form": "1000 mL bag"
+      },
+      "confidence": 0.92,
+      "context": "customer stated that Oxytocin 20units added to 0.9% Sodium Chloride l000mL Bag"
+    },
+    {
+      "name": "Oxytocin 20 units added to 0.9% Sodium Chloride 500 mL bag",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "oxytocin; sodium chloride",
+        "strength": "20 units/500 mL",
+        "product_type": "drug",
+        "dosage_form": "500 mL bag"
+      },
+      "confidence": 0.92,
+      "context": "Sodium Chloride 500mL Bag lot number 1219006051 to [REDACTED-b4]different pregnant"
+    },
+    {
+      "name": "Lot 1218003930",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.92,
+      "context": "Bicarbonate 8.4%[(15) -(~)          yringe lot number 1218003930."
+    },
+    {
+      "name": "Lot 1219007440",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.92,
+      "context": "Bicarbonate 8.4% !(D) (~)         Syringe lot number 1219007440."
+    },
+    {
+      "name": "Lot 1219008117",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "1219008117. The potential root cause identified in Deviation Investigation (DV-19-"
+    },
+    {
+      "name": "Lot 1219008696",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Sodium Chloride [[REDACTED-b4]                            ]lot number 1219008696."
+    },
+    {
+      "name": "Lot 1219009160",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Syringe:(6) -C,4)     lot number 1219009160."
+    },
+    {
+      "name": "Lot 1219009289",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Sodium Chloride[(t5) (4)            !Syringe 6f(4)              lot number 1219009289."
+    },
+    {
+      "name": "Lot 1219012541",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Sodium Chloride[( o) (4)             p yringe (15) (4)         ' ot number 1219012541."
+    },
+    {
+      "name": "Lot 1219008741",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "1219008741, result 82%, specificationl(l5) (4 ~%."
+    },
+    {
+      "name": "Lot 1218004043",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.92,
+      "context": "Chloride 1000ml Bag lot number 1218004043."
+    },
+    {
+      "name": "Lot 1219006051",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.92,
+      "context": "Sodium Chloride 500mL Bag lot number 1219006051 to [REDACTED-b4]different pregnant"
+    },
+    {
+      "name": "Lot 1219007516",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "lot number 1219007516 was not working on patients."
+    },
+    {
+      "name": "OOS investigation report",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "OOS 18-087-W, OOS 19-049-W, OOS 19-055-W, OOS 19-066-W, OOS 19-071-W, OOS 19-074-W, OOS 19-123-W, OOS-19-111-W"
+      },
+      "confidence": 0.9,
+      "context": "Out-of-Specification Laboratory Investigation Repo1t OOS 18-087-W was initiated"
+    },
+    {
+      "name": "Deviation report",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "DV-19-312-W, DV-19-385-W, DV-19-472-W, DV-19-553-W, DV-19-554-W, DV-19-810-W, DV-19-711-W, DV-19-716-W"
+      },
+      "confidence": 0.9,
+      "context": "C. On 08/16/2019, the fom initiated a Deviation Investigation Repo1t DV-19-716-W to"
+    },
+    {
+      "name": "Customer complaint form",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "CUS-18-189-W, CUS-19-028-W, CUS-19-051-W"
+      },
+      "confidence": 0.9,
+      "context": "Customer Complaint Fo1m CUS-18-189-W, dated 11/13/2018, indicated that a"
+    },
+    {
+      "name": "Change control",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "TCC#19-073-W"
+      },
+      "confidence": 0.85,
+      "context": "summary. As a result of these investigations the fum initiated Change Control TCC#19-"
+    },
+    {
+      "name": "Environmental and personnel monitoring trend report",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "redacted": true
+      },
+      "confidence": 0.85,
+      "context": "identified a potential cause for this trend until the Environmental an d Personnel Monitoring"
+    },
+    {
+      "name": "Environmental monitoring program",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.75,
+      "context": "approximately 105 occasions in which Personnel Exit Monitoring had exceeded the action"
+    },
+    {
+      "name": "Health hazard evaluation",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "missing": true
+      },
+      "confidence": 0.8,
+      "context": ". The firm Iia:a not conductectahealth hazard"
+    },
+    {
+      "name": "Stability study",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "111-W for a potency failure for the T90 (90 davs) stability sample of Heoarin Sodium"
+    },
+    {
+      "name": "Retain samples",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.7,
+      "context": "conduct an evaluation of retain samples. The investigation was approved by Quality"
+    },
+    {
+      "name": "Batch production record",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.75,
+      "context": "confomed to be within specification via batch record review. The fom did not"
+    },
+    {
+      "name": "FEI3013736415/2019-11-19/OBS2",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "2",
+        "headline": "Each batch of drug product required to be free of objectionable microorganisms is not tested through appropriate laboratory testing",
+        "evidence_summary": "(A) The sterility test method was not adequately qualified during method transfer (Performance Qualification CT0051 approved 11/28/2017 and CT0052 approved 01/08/2018) because suitability was not verified per product type, yet the method is used routinely to release sterile drug product; (B) the sterility testing procedure SOP LAB-020-W allows a redacted practice with the active ingredient.",
+        "sub_items": "A, B",
+        "record_type": "483",
+        "redacted": true,
+        "hedged": false
+      },
+      "confidence": 0.95,
+      "context": "Each batch of drng product required to be free of objectionable microorganisms is not tested through"
+    },
+    {
+      "name": "Each batch of drug product required to be free of objectionable microorganisms is not tested through appropriate laboratory testing",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Each batch of drng product required to be free of objectionable microorganisms is not tested through appropriate laborato1y testing."
+      },
+      "confidence": 0.92,
+      "context": "Each batch of drng product required to be free of objectionable microorganisms is not tested through"
+    },
+    {
+      "name": "21 CFR 211.165(b)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.87,
+      "context": "Each batch of drng product required to be free of objectionable microorganisms is not tested through"
+    },
+    {
+      "name": "Laboratory Control System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "Each batch of drng product required to be free of objectionable microorganisms is not tested through"
+    },
+    {
+      "name": "Sterility and Endotoxin Testing",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.88,
+      "context": "Each batch of drng product required to be free of objectionable microorganisms is not tested through"
+    },
+    {
+      "name": "Method Validation",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "A. The fom failed to adequately _qualify their method for Sterility Testing via[(6) (4 ) in that"
+    },
+    {
+      "name": "Release Testing",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.65,
+      "context": "analysts. The fom has used this method routinely to test and release sterile dmg product since"
+    },
+    {
+      "name": "Sterility testing procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "SOP LAB-020-W",
+        "redacted": true
+      },
+      "confidence": 0.9,
+      "context": "(SOP LAB-020-W), allows for [{6f (4)"
+    },
+    {
+      "name": "Method qualification report",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "CT0051, CT0052",
+        "title": "Performance Qualification"
+      },
+      "confidence": 0.85,
+      "context": "Windsor, CT (approved 11/28/2017, CT0051 & 01/08/2018, CT0052) the fom did not verify"
+    }
+  ],
+  "relations": [
+    {
+      "relation_type": "HAS_INSPECTION",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "FEI3013736415/2019-10-08..2019-11-19",
+      "confidence": 0.97,
+      "evidence": "1 0/ 8 /20 1 9 -11 / 1 9/20 1 9 *"
+    },
+    {
+      "relation_type": "RECEIVES_REPORT",
+      "source_entity": "James Boyer",
+      "target_entity": "FEI3013736415/2019-10-08..2019-11-19",
+      "confidence": 0.95,
+      "evidence": "James Milton Boyer, CEO"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "James Boyer",
+      "confidence": 0.95,
+      "evidence": "James Milton Boyer, CEO"
+    },
+    {
+      "relation_type": "INSPECTS",
+      "source_entity": "Robert Martin",
+      "target_entity": "FEI3013736415/2019-10-08..2019-11-19",
+      "confidence": 0.95,
+      "evidence": "Robert J Martin, Investigato r"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3013736415/2019-10-08..2019-11-19",
+      "target_entity": "FEI3013736415/2019-11-19/OBS1",
+      "confidence": 0.95,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed",
+      "confidence": 0.92,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of"
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "21 CFR 211.192",
+      "confidence": 0.87,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed",
+      "target_entity": "21 CFR 211.192",
+      "confidence": 0.87,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "Quality System",
+      "confidence": 0.85,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "Investigations and OOS",
+      "confidence": 0.9,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "Complaint Handling",
+      "confidence": 0.85,
+      "evidence": "D. The Quality Unit failed to adequately investigate consumer complaints by not evaluating"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "Environmental Monitoring",
+      "confidence": 0.65,
+      "evidence": "approximately 105 occasions in which Personnel Exit Monitoring had exceeded the action"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "Buffered Lidocaine 1% in Sodium Bicarbonate 8.4% syringe",
+      "confidence": 0.92,
+      "evidence": "Bicarbonate 8.4%[(15) -(~)          yringe lot number 1218003930."
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "Buffered Lidocaine 1% in Sodium Bicarbonate 8.4% syringe",
+      "confidence": 0.92,
+      "evidence": "Bicarbonate 8.4%[(15) -(~)          yringe lot number 1218003930."
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "Hydromorphone Hydrochloride 0.2 mg/mL in 0.9% Sodium Chloride",
+      "confidence": 0.9,
+      "evidence": "on 04/18/2019 for the sterility test failure of Hydromorphone HCl 0.2mg/mL in 0.9%"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "Hydromorphone Hydrochloride 0.2 mg/mL in 0.9% Sodium Chloride",
+      "confidence": 0.9,
+      "evidence": "on 04/18/2019 for the sterility test failure of Hydromorphone HCl 0.2mg/mL in 0.9%"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "Vancomycin Hydrochloride 1.25 g added to 0.9% Sodium Chloride",
+      "confidence": 0.85,
+      "evidence": "Sodium Chloride [[REDACTED-b4]                            ]lot number 1219008696."
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "Vancomycin Hydrochloride 1.25 g added to 0.9% Sodium Chloride",
+      "confidence": 0.85,
+      "evidence": "Sodium Chloride [[REDACTED-b4]                            ]lot number 1219008696."
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "Glycopyrrolate 0.2 mg/mL syringe",
+      "confidence": 0.9,
+      "evidence": "on 05/28/2019 for the sterility test failure of Glycopyrrolate 0.2mg/mL t5) -(4)       I"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "Glycopyrrolate 0.2 mg/mL syringe",
+      "confidence": 0.9,
+      "evidence": "on 05/28/2019 for the sterility test failure of Glycopyrrolate 0.2mg/mL t5) -(4)       I"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "Phenylephrine Hydrochloride 40 mcg/mL in 0.9% Sodium Chloride syringe",
+      "confidence": 0.9,
+      "evidence": "on 05/31/2019 for the sterility test failure of Phenylephrine HCl 40mcg/mL in 0.9%"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "Phenylephrine Hydrochloride 40 mcg/mL in 0.9% Sodium Chloride syringe",
+      "confidence": 0.9,
+      "evidence": "on 05/31/2019 for the sterility test failure of Phenylephrine HCl 40mcg/mL in 0.9%"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "Phenylephrine Hydrochloride 100 mcg/mL in 0.9% Sodium Chloride syringe",
+      "confidence": 0.9,
+      "evidence": "on 09/25/2019 for the sterility test failure of Phenylephrine HCl l00mcg/mL in 0.9%"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "Phenylephrine Hydrochloride 100 mcg/mL in 0.9% Sodium Chloride syringe",
+      "confidence": 0.9,
+      "evidence": "on 09/25/2019 for the sterility test failure of Phenylephrine HCl l00mcg/mL in 0.9%"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "Heparin Sodium 10 units/mL in 0.9% Sodium Chloride",
+      "confidence": 0.88,
+      "evidence": "l0units/mL in 0.9% Sodium ChlorideK0 ) (4)                                    hot number"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "Heparin Sodium 10 units/mL in 0.9% Sodium Chloride",
+      "confidence": 0.88,
+      "evidence": "l0units/mL in 0.9% Sodium ChlorideK0 ) (4)                                    hot number"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "Oxytocin 20 units added to 0.9% Sodium Chloride 1000 mL bag",
+      "confidence": 0.92,
+      "evidence": "customer stated that Oxytocin 20units added to 0.9% Sodium Chloride l000mL Bag"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "Oxytocin 20 units added to 0.9% Sodium Chloride 1000 mL bag",
+      "confidence": 0.92,
+      "evidence": "customer stated that Oxytocin 20units added to 0.9% Sodium Chloride l000mL Bag"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "Oxytocin 20 units added to 0.9% Sodium Chloride 500 mL bag",
+      "confidence": 0.92,
+      "evidence": "Sodium Chloride 500mL Bag lot number 1219006051 to [REDACTED-b4]different pregnant"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "Oxytocin 20 units added to 0.9% Sodium Chloride 500 mL bag",
+      "confidence": 0.92,
+      "evidence": "Sodium Chloride 500mL Bag lot number 1219006051 to [REDACTED-b4]different pregnant"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "Lot 1218003930",
+      "confidence": 0.92,
+      "evidence": "Bicarbonate 8.4%[(15) -(~)          yringe lot number 1218003930."
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1218003930",
+      "target_entity": "Buffered Lidocaine 1% in Sodium Bicarbonate 8.4% syringe",
+      "confidence": 0.92,
+      "evidence": "Bicarbonate 8.4%[(15) -(~)          yringe lot number 1218003930."
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "Lot 1219007440",
+      "confidence": 0.92,
+      "evidence": "Bicarbonate 8.4% !(D) (~)         Syringe lot number 1219007440."
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1219007440",
+      "target_entity": "Buffered Lidocaine 1% in Sodium Bicarbonate 8.4% syringe",
+      "confidence": 0.92,
+      "evidence": "Bicarbonate 8.4% !(D) (~)         Syringe lot number 1219007440."
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "Lot 1219008117",
+      "confidence": 0.9,
+      "evidence": "1219008117. The potential root cause identified in Deviation Investigation (DV-19-"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1219008117",
+      "target_entity": "Hydromorphone Hydrochloride 0.2 mg/mL in 0.9% Sodium Chloride",
+      "confidence": 0.9,
+      "evidence": "1219008117. The potential root cause identified in Deviation Investigation (DV-19-"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "Lot 1219008696",
+      "confidence": 0.9,
+      "evidence": "Sodium Chloride [[REDACTED-b4]                            ]lot number 1219008696."
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1219008696",
+      "target_entity": "Vancomycin Hydrochloride 1.25 g added to 0.9% Sodium Chloride",
+      "confidence": 0.9,
+      "evidence": "Sodium Chloride [[REDACTED-b4]                            ]lot number 1219008696."
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "Lot 1219009160",
+      "confidence": 0.9,
+      "evidence": "Syringe:(6) -C,4)     lot number 1219009160."
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1219009160",
+      "target_entity": "Glycopyrrolate 0.2 mg/mL syringe",
+      "confidence": 0.9,
+      "evidence": "Syringe:(6) -C,4)     lot number 1219009160."
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "Lot 1219009289",
+      "confidence": 0.9,
+      "evidence": "Sodium Chloride[(t5) (4)            !Syringe 6f(4)              lot number 1219009289."
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1219009289",
+      "target_entity": "Phenylephrine Hydrochloride 40 mcg/mL in 0.9% Sodium Chloride syringe",
+      "confidence": 0.9,
+      "evidence": "Sodium Chloride[(t5) (4)            !Syringe 6f(4)              lot number 1219009289."
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "Lot 1219012541",
+      "confidence": 0.9,
+      "evidence": "Sodium Chloride[( o) (4)             p yringe (15) (4)         ' ot number 1219012541."
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1219012541",
+      "target_entity": "Phenylephrine Hydrochloride 100 mcg/mL in 0.9% Sodium Chloride syringe",
+      "confidence": 0.9,
+      "evidence": "Sodium Chloride[( o) (4)             p yringe (15) (4)         ' ot number 1219012541."
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "Lot 1219008741",
+      "confidence": 0.9,
+      "evidence": "1219008741, result 82%, specificationl(l5) (4 ~%."
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1219008741",
+      "target_entity": "Heparin Sodium 10 units/mL in 0.9% Sodium Chloride",
+      "confidence": 0.9,
+      "evidence": "1219008741, result 82%, specificationl(l5) (4 ~%."
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "Lot 1218004043",
+      "confidence": 0.92,
+      "evidence": "Chloride 1000ml Bag lot number 1218004043."
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1218004043",
+      "target_entity": "Oxytocin 20 units added to 0.9% Sodium Chloride 1000 mL bag",
+      "confidence": 0.92,
+      "evidence": "Chloride 1000ml Bag lot number 1218004043."
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "Lot 1219006051",
+      "confidence": 0.92,
+      "evidence": "Sodium Chloride 500mL Bag lot number 1219006051 to [REDACTED-b4]different pregnant"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1219006051",
+      "target_entity": "Oxytocin 20 units added to 0.9% Sodium Chloride 500 mL bag",
+      "confidence": 0.92,
+      "evidence": "Sodium Chloride 500mL Bag lot number 1219006051 to [REDACTED-b4]different pregnant"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "Lot 1219007516",
+      "confidence": 0.9,
+      "evidence": "lot number 1219007516 was not working on patients."
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1219007516",
+      "target_entity": "Oxytocin 20 units added to 0.9% Sodium Chloride 1000 mL bag",
+      "confidence": 0.9,
+      "evidence": "lot number 1219007516 was not working on patients."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "OOS investigation report",
+      "confidence": 0.9,
+      "evidence": "Out-of-Specification Laboratory Investigation Repo1t OOS 18-087-W was initiated"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "Deviation report",
+      "confidence": 0.9,
+      "evidence": "C. On 08/16/2019, the fom initiated a Deviation Investigation Repo1t DV-19-716-W to"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "Customer complaint form",
+      "confidence": 0.9,
+      "evidence": "Customer Complaint Fo1m CUS-18-189-W, dated 11/13/2018, indicated that a"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "Change control",
+      "confidence": 0.85,
+      "evidence": "summary. As a result of these investigations the fum initiated Change Control TCC#19-"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "Environmental and personnel monitoring trend report",
+      "confidence": 0.85,
+      "evidence": "identified a potential cause for this trend until the Environmental an d Personnel Monitoring"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "Environmental monitoring program",
+      "confidence": 0.75,
+      "evidence": "approximately 105 occasions in which Personnel Exit Monitoring had exceeded the action"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "Health hazard evaluation",
+      "confidence": 0.8,
+      "evidence": ". The firm Iia:a not conductectahealth hazard"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "Stability study",
+      "confidence": 0.8,
+      "evidence": "111-W for a potency failure for the T90 (90 davs) stability sample of Heoarin Sodium"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "Retain samples",
+      "confidence": 0.7,
+      "evidence": "conduct an evaluation of retain samples. The investigation was approved by Quality"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2019-11-19/OBS1",
+      "target_entity": "Batch production record",
+      "confidence": 0.75,
+      "evidence": "confomed to be within specification via batch record review. The fom did not"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3013736415/2019-10-08..2019-11-19",
+      "target_entity": "FEI3013736415/2019-11-19/OBS2",
+      "confidence": 0.95,
+      "evidence": "Each batch of drng product required to be free of objectionable microorganisms is not tested through"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3013736415/2019-11-19/OBS2",
+      "target_entity": "Each batch of drug product required to be free of objectionable microorganisms is not tested through appropriate laboratory testing",
+      "confidence": 0.92,
+      "evidence": "Each batch of drng product required to be free of objectionable microorganisms is not tested through"
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3013736415/2019-11-19/OBS2",
+      "target_entity": "21 CFR 211.165(b)",
+      "confidence": 0.87,
+      "evidence": "Each batch of drng product required to be free of objectionable microorganisms is not tested through",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Each batch of drug product required to be free of objectionable microorganisms is not tested through appropriate laboratory testing",
+      "target_entity": "21 CFR 211.165(b)",
+      "confidence": 0.87,
+      "evidence": "Each batch of drng product required to be free of objectionable microorganisms is not tested through"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3013736415/2019-11-19/OBS2",
+      "target_entity": "Laboratory Control System",
+      "confidence": 0.85,
+      "evidence": "Each batch of drng product required to be free of objectionable microorganisms is not tested through"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2019-11-19/OBS2",
+      "target_entity": "Sterility and Endotoxin Testing",
+      "confidence": 0.88,
+      "evidence": "Each batch of drng product required to be free of objectionable microorganisms is not tested through"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2019-11-19/OBS2",
+      "target_entity": "Method Validation",
+      "confidence": 0.85,
+      "evidence": "A. The fom failed to adequately _qualify their method for Sterility Testing via[(6) (4 ) in that"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2019-11-19/OBS2",
+      "target_entity": "Release Testing",
+      "confidence": 0.65,
+      "evidence": "analysts. The fom has used this method routinely to test and release sterile dmg product since"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2019-11-19/OBS2",
+      "target_entity": "Sterility testing procedure",
+      "confidence": 0.9,
+      "evidence": "(SOP LAB-020-W), allows for [{6f (4)"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2019-11-19/OBS2",
+      "target_entity": "Method qualification report",
+      "confidence": 0.85,
+      "evidence": "Windsor, CT (approved 11/28/2017, CT0051 & 01/08/2018, CT0052) the fom did not verify"
+    }
+  ],
+  "cost_usd": 0,
+  "model_used": "claude-subagent",
+  "domain_name": "fda-483",
+  "chunk_size": 0,
+  "extracted_at": "2026-12-01T22:21:00.746330+00:00",
+  "error": null
+}

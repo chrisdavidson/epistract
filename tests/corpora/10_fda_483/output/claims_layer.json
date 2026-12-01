@@ -1,0 +1,3660 @@
+{
+  "metadata": {
+    "domain": "fda-483",
+    "description": "483 epistemic analysis: observation status, repeats, response coverage, escalation",
+    "generated_from": "tests/corpora/10_fda_483/output/graph_data.json",
+    "total_relations": 2851,
+    "rules": {
+      "repeat_min_inspections": 2,
+      "repeat_high_inspections": 3,
+      "response_window_business_days": 15,
+      "cross_site_min_sites": 2,
+      "cross_site_recurring_min_inspections": 2,
+      "cross_site_concurrent_years": 3,
+      "cross_site_cluster_overlap": 0.5,
+      "inferred_confidence_below": 0.9
+    }
+  },
+  "epistemic_status_counts": {
+    "observed": 959,
+    "observed-hedged": 0,
+    "inferred": 323,
+    "annotated": 0,
+    "committed": 148,
+    "disputed": 10,
+    "confirmed": 0,
+    "superseded": 0
+  },
+  "summary": {
+    "observations": 82,
+    "repeat_findings": 57,
+    "unaddressed_observations": 0,
+    "disputed_observations": 10,
+    "late_responses": 0,
+    "cross_site_patterns": 20,
+    "cross_site_isolated": 3,
+    "hedged_observations": 0,
+    "document_types": {
+      "483": 15,
+      "response": 3,
+      "eir": 1,
+      "amended_483": 1
+    },
+    "epistemic_status_counts": {
+      "observed": 959,
+      "observed-hedged": 0,
+      "inferred": 323,
+      "annotated": 0,
+      "committed": 148,
+      "disputed": 10,
+      "confirmed": 0,
+      "superseded": 0
+    }
+  },
+  "base_domain": {
+    "description": "Investigator-observed conditions and their stated links",
+    "relation_count": 959
+  },
+  "super_domain": {
+    "domain": "fda-483",
+    "description": "Inspection-history layer: repeats, responses, escalation, cross-site patterns",
+    "risks": [
+      {
+        "id": "risk_1",
+        "description": "FEI 3010683157: 21 CFR 211.113(b) cited on 3 separate 483s (2014-04-01, 2017-09-29, 2025-10-30)",
+        "severity": "HIGH",
+        "category": "repeat_regulation",
+        "suggested_action": "Treat as a systemic failure: a repeat citation is a common precursor to a warning letter."
+      },
+      {
+        "id": "risk_2",
+        "description": "FEI 3010683157: 21 CFR 211.192 cited on 5 separate 483s (2014-04-01, 2017-09-29, 2019-11-07, 2023-05-17, 2025-10-30)",
+        "severity": "HIGH",
+        "category": "repeat_regulation",
+        "suggested_action": "Treat as a systemic failure: a repeat citation is a common precursor to a warning letter."
+      },
+      {
+        "id": "risk_3",
+        "description": "FEI 3010683157: 21 CFR 211.28(a) cited on 2 separate 483s (2014-04-01, 2017-09-29)",
+        "severity": "MEDIUM",
+        "category": "repeat_regulation",
+        "suggested_action": "Treat as a systemic failure: a repeat citation is a common precursor to a warning letter."
+      },
+      {
+        "id": "risk_4",
+        "description": "FEI 3010683157: 21 CFR 211.42(c)(10)(iii) cited on 2 separate 483s (2023-05-17, 2025-10-30)",
+        "severity": "MEDIUM",
+        "category": "repeat_regulation",
+        "suggested_action": "Treat as a systemic failure: a repeat citation is a common precursor to a warning letter."
+      },
+      {
+        "id": "risk_5",
+        "description": "FEI 3010683157: 21 CFR 211.42(c)(10)(iv) cited on 2 separate 483s (2017-09-29, 2023-05-17)",
+        "severity": "MEDIUM",
+        "category": "repeat_regulation",
+        "suggested_action": "Treat as a systemic failure: a repeat citation is a common precursor to a warning letter."
+      },
+      {
+        "id": "risk_6",
+        "description": "FEI 3010683157: 21 CFR 211.42(c)(10)(vi) cited on 2 separate 483s (2014-04-01, 2017-09-29)",
+        "severity": "MEDIUM",
+        "category": "repeat_regulation",
+        "suggested_action": "Treat as a systemic failure: a repeat citation is a common precursor to a warning letter."
+      },
+      {
+        "id": "risk_7",
+        "description": "FEI 3010683157: FD&C Act 503B(a)(10) cited on 2 separate 483s (2014-04-01, 2017-09-29)",
+        "severity": "MEDIUM",
+        "category": "repeat_regulation",
+        "suggested_action": "Treat as a systemic failure: a repeat citation is a common precursor to a warning letter."
+      },
+      {
+        "id": "risk_8",
+        "description": "FEI 3010683157: Aseptic processing areas are deficient regarding air supply filtered through high-efficiency particulate air filters under positive pressure cited on 2 separate 483s (2023-05-17, 2025-10-30)",
+        "severity": "MEDIUM",
+        "category": "repeat_citation_text",
+        "suggested_action": "Check whether the earlier response's corrective actions were implemented and effective."
+      },
+      {
+        "id": "risk_9",
+        "description": "FEI 3010683157: Aseptic processing areas are deficient regarding systems for maintaining any equipment used to control the aseptic conditions cited on 2 separate 483s (2014-04-01, 2017-09-29)",
+        "severity": "MEDIUM",
+        "category": "repeat_citation_text",
+        "suggested_action": "Check whether the earlier response's corrective actions were implemented and effective."
+      },
+      {
+        "id": "risk_10",
+        "description": "FEI 3010683157: Aseptic processing areas are deficient regarding the system for monitoring environmental conditions cited on 2 separate 483s (2017-09-29, 2023-05-17)",
+        "severity": "MEDIUM",
+        "category": "repeat_citation_text",
+        "suggested_action": "Check whether the earlier response's corrective actions were implemented and effective."
+      },
+      {
+        "id": "risk_11",
+        "description": "FEI 3010683157: Clothing of personnel engaged in the manufacture, processing, packing and holding of drug products is not appropriate for the duties they perform cited on 2 separate 483s (2014-04-01, 2017-09-29)",
+        "severity": "MEDIUM",
+        "category": "repeat_citation_text",
+        "suggested_action": "Check whether the earlier response's corrective actions were implemented and effective."
+      },
+      {
+        "id": "risk_12",
+        "description": "FEI 3010683157: Procedures designed to prevent microbiological contamination of drug products purporting to be sterile did not include adequate validation of the aseptic and sterilization process cited on 2 separate 483s (2014-04-01, 2017-09-29)",
+        "severity": "MEDIUM",
+        "category": "repeat_citation_text",
+        "suggested_action": "Check whether the earlier response's corrective actions were implemented and effective."
+      },
+      {
+        "id": "risk_13",
+        "description": "FEI 3010683157: The labels of your outsourcing facility's drug products are deficient cited on 2 separate 483s (2014-04-01, 2017-09-29)",
+        "severity": "MEDIUM",
+        "category": "repeat_citation_text",
+        "suggested_action": "Check whether the earlier response's corrective actions were implemented and effective."
+      },
+      {
+        "id": "risk_14",
+        "description": "FEI 3010683157: There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed cited on 4 separate 483s (2014-04-01, 2019-11-07, 2023-05-17, 2025-10-30)",
+        "severity": "HIGH",
+        "category": "repeat_citation_text",
+        "suggested_action": "Check whether the earlier response's corrective actions were implemented and effective."
+      },
+      {
+        "id": "risk_15",
+        "description": "FEI 3010683157: There is a failure to thoroughly review any unexplained discrepancy whether or not the batch has been already distributed cited on 2 separate 483s (2017-09-29, 2025-10-30)",
+        "severity": "MEDIUM",
+        "category": "repeat_citation_text",
+        "suggested_action": "Check whether the earlier response's corrective actions were implemented and effective."
+      },
+      {
+        "id": "risk_16",
+        "description": "FEI 3010683157: Aseptic Practice cited on 3 separate 483s (2014-04-01, 2017-09-29, 2025-10-30)",
+        "severity": "HIGH",
+        "category": "repeat_theme",
+        "suggested_action": "Review the quality system behind this theme across inspections, not the single instance."
+      },
+      {
+        "id": "risk_17",
+        "description": "FEI 3010683157: Cleaning and Disinfection cited on 3 separate 483s (2014-04-01, 2017-09-29, 2023-05-17)",
+        "severity": "HIGH",
+        "category": "repeat_theme",
+        "suggested_action": "Review the quality system behind this theme across inspections, not the single instance."
+      },
+      {
+        "id": "risk_18",
+        "description": "FEI 3010683157: Environmental Monitoring cited on 4 separate 483s (2014-04-01, 2017-09-29, 2023-05-17, 2025-10-30)",
+        "severity": "HIGH",
+        "category": "repeat_theme",
+        "suggested_action": "Review the quality system behind this theme across inspections, not the single instance."
+      },
+      {
+        "id": "risk_19",
+        "description": "FEI 3010683157: Equipment Qualification cited on 2 separate 483s (2014-04-01, 2023-05-17)",
+        "severity": "MEDIUM",
+        "category": "repeat_theme",
+        "suggested_action": "Review the quality system behind this theme across inspections, not the single instance."
+      },
+      {
+        "id": "risk_20",
+        "description": "FEI 3010683157: HVAC and Pressure Differentials cited on 4 separate 483s (2014-04-01, 2017-09-29, 2023-05-17, 2025-10-30)",
+        "severity": "HIGH",
+        "category": "repeat_theme",
+        "suggested_action": "Review the quality system behind this theme across inspections, not the single instance."
+      },
+      {
+        "id": "risk_21",
+        "description": "FEI 3010683157: Investigations and OOS cited on 5 separate 483s (2014-04-01, 2017-09-29, 2019-11-07, 2023-05-17, 2025-10-30)",
+        "severity": "HIGH",
+        "category": "repeat_theme",
+        "suggested_action": "Review the quality system behind this theme across inspections, not the single instance."
+      },
+      {
+        "id": "risk_22",
+        "description": "FEI 3010683157: Labeling Control cited on 2 separate 483s (2014-04-01, 2017-09-29)",
+        "severity": "MEDIUM",
+        "category": "repeat_theme",
+        "suggested_action": "Review the quality system behind this theme across inspections, not the single instance."
+      },
+      {
+        "id": "risk_23",
+        "description": "FEI 3010683157: Media Fills and Process Simulation cited on 2 separate 483s (2014-04-01, 2017-09-29)",
+        "severity": "MEDIUM",
+        "category": "repeat_theme",
+        "suggested_action": "Review the quality system behind this theme across inspections, not the single instance."
+      },
+      {
+        "id": "risk_24",
+        "description": "FEI 3010683157: Release Testing cited on 3 separate 483s (2014-04-01, 2019-11-07, 2025-10-30)",
+        "severity": "HIGH",
+        "category": "repeat_theme",
+        "suggested_action": "Review the quality system behind this theme across inspections, not the single instance."
+      },
+      {
+        "id": "risk_25",
+        "description": "FEI 3010683157: Smoke Studies and Airflow cited on 3 separate 483s (2014-04-01, 2023-05-17, 2025-10-30)",
+        "severity": "HIGH",
+        "category": "repeat_theme",
+        "suggested_action": "Review the quality system behind this theme across inspections, not the single instance."
+      },
+      {
+        "id": "risk_26",
+        "description": "FEI 3010683157: Stability Program cited on 2 separate 483s (2014-04-01, 2019-11-07)",
+        "severity": "MEDIUM",
+        "category": "repeat_theme",
+        "suggested_action": "Review the quality system behind this theme across inspections, not the single instance."
+      },
+      {
+        "id": "risk_27",
+        "description": "FEI 3010683157: Sterility and Endotoxin Testing cited on 2 separate 483s (2014-04-01, 2019-11-07)",
+        "severity": "MEDIUM",
+        "category": "repeat_theme",
+        "suggested_action": "Review the quality system behind this theme across inspections, not the single instance."
+      },
+      {
+        "id": "risk_28",
+        "description": "FEI 3013736415: 21 CFR 211.113(b) cited on 4 separate 483s (2018-03-05, 2023-10-20, 2024-12-20, 2026-03-13)",
+        "severity": "HIGH",
+        "category": "repeat_regulation",
+        "suggested_action": "Treat as a systemic failure: a repeat citation is a common precursor to a warning letter."
+      },
+      {
+        "id": "risk_29",
+        "description": "FEI 3013736415: 21 CFR 211.192 cited on 5 separate 483s (2018-03-05, 2019-11-19, 2023-10-20, 2024-12-20, 2026-03-13)",
+        "severity": "HIGH",
+        "category": "repeat_regulation",
+        "suggested_action": "Treat as a systemic failure: a repeat citation is a common precursor to a warning letter."
+      },
+      {
+        "id": "risk_30",
+        "description": "FEI 3013736415: 21 CFR 211.42(c)(10)(iv) cited on 3 separate 483s (2018-03-05, 2023-10-20, 2024-12-20)",
+        "severity": "HIGH",
+        "category": "repeat_regulation",
+        "suggested_action": "Treat as a systemic failure: a repeat citation is a common precursor to a warning letter."
+      },
+      {
+        "id": "risk_31",
+        "description": "FEI 3013736415: 21 CFR 211.63 cited on 2 separate 483s (2023-10-20, 2024-12-20)",
+        "severity": "MEDIUM",
+        "category": "repeat_regulation",
+        "suggested_action": "Treat as a systemic failure: a repeat citation is a common precursor to a warning letter."
+      },
+      {
+        "id": "risk_32",
+        "description": "FEI 3013736415: 21 CFR 211.67(b) cited on 3 separate 483s (2023-10-20, 2024-12-20, 2026-03-13)",
+        "severity": "HIGH",
+        "category": "repeat_regulation",
+        "suggested_action": "Treat as a systemic failure: a repeat citation is a common precursor to a warning letter."
+      },
+      {
+        "id": "risk_33",
+        "description": "FEI 3013736415: Aseptic processing areas are deficient regarding the system for monitoring environmental conditions cited on 3 separate 483s (2018-03-05, 2023-10-20, 2024-12-20)",
+        "severity": "HIGH",
+        "category": "repeat_citation_text",
+        "suggested_action": "Check whether the earlier response's corrective actions were implemented and effective."
+      },
+      {
+        "id": "risk_34",
+        "description": "FEI 3013736415: Equipment used in the manufacture, processing, packing or holding of drug products is not of appropriate design to facilitate operations for its intended use and cleaning and maintenance cited on 2 separate 483s (2023-10-20, 2024-12-20)",
+        "severity": "MEDIUM",
+        "category": "repeat_citation_text",
+        "suggested_action": "Check whether the earlier response's corrective actions were implemented and effective."
+      },
+      {
+        "id": "risk_35",
+        "description": "FEI 3013736415: Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established cited on 3 separate 483s (2023-10-20, 2024-12-20, 2026-03-13)",
+        "severity": "HIGH",
+        "category": "repeat_citation_text",
+        "suggested_action": "Check whether the earlier response's corrective actions were implemented and effective."
+      },
+      {
+        "id": "risk_36",
+        "description": "FEI 3013736415: There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed cited on 3 separate 483s (2019-11-19, 2023-10-20, 2026-03-13)",
+        "severity": "HIGH",
+        "category": "repeat_citation_text",
+        "suggested_action": "Check whether the earlier response's corrective actions were implemented and effective."
+      },
+      {
+        "id": "risk_37",
+        "description": "FEI 3013736415: There is a failure to thoroughly review any unexplained discrepancy whether or not the batch has been already distributed cited on 2 separate 483s (2018-03-05, 2024-12-20)",
+        "severity": "MEDIUM",
+        "category": "repeat_citation_text",
+        "suggested_action": "Check whether the earlier response's corrective actions were implemented and effective."
+      },
+      {
+        "id": "risk_38",
+        "description": "FEI 3013736415: Written procedures are not established and followed for the cleaning and maintenance of equipment, including utensils, used in the manufacture, processing, packing or holding of a drug product cited on 3 separate 483s (2023-10-20, 2024-12-20, 2026-03-13)",
+        "severity": "HIGH",
+        "category": "repeat_citation_text",
+        "suggested_action": "Check whether the earlier response's corrective actions were implemented and effective."
+      },
+      {
+        "id": "risk_39",
+        "description": "FEI 3013736415: Aseptic Practice cited on 4 separate 483s (2018-03-05, 2023-10-20, 2024-12-20, 2026-03-13)",
+        "severity": "HIGH",
+        "category": "repeat_theme",
+        "suggested_action": "Review the quality system behind this theme across inspections, not the single instance."
+      },
+      {
+        "id": "risk_40",
+        "description": "FEI 3013736415: Batch Records cited on 3 separate 483s (2018-03-05, 2023-10-20, 2024-12-20)",
+        "severity": "HIGH",
+        "category": "repeat_theme",
+        "suggested_action": "Review the quality system behind this theme across inspections, not the single instance."
+      },
+      {
+        "id": "risk_41",
+        "description": "FEI 3013736415: CAPA Effectiveness cited on 3 separate 483s (2023-10-20, 2024-12-20, 2026-03-13)",
+        "severity": "HIGH",
+        "category": "repeat_theme",
+        "suggested_action": "Review the quality system behind this theme across inspections, not the single instance."
+      },
+      {
+        "id": "risk_42",
+        "description": "FEI 3013736415: Cleaning and Disinfection cited on 4 separate 483s (2018-03-05, 2023-10-20, 2024-12-20, 2026-03-13)",
+        "severity": "HIGH",
+        "category": "repeat_theme",
+        "suggested_action": "Review the quality system behind this theme across inspections, not the single instance."
+      },
+      {
+        "id": "risk_43",
+        "description": "FEI 3013736415: Complaint Handling cited on 2 separate 483s (2019-11-19, 2023-10-20)",
+        "severity": "MEDIUM",
+        "category": "repeat_theme",
+        "suggested_action": "Review the quality system behind this theme across inspections, not the single instance."
+      },
+      {
+        "id": "risk_44",
+        "description": "FEI 3013736415: Contamination Control cited on 3 separate 483s (2018-03-05, 2023-10-20, 2024-12-20)",
+        "severity": "HIGH",
+        "category": "repeat_theme",
+        "suggested_action": "Review the quality system behind this theme across inspections, not the single instance."
+      },
+      {
+        "id": "risk_45",
+        "description": "FEI 3013736415: Environmental Monitoring cited on 5 separate 483s (2018-03-05, 2019-11-19, 2023-10-20, 2024-12-20, 2026-03-13)",
+        "severity": "HIGH",
+        "category": "repeat_theme",
+        "suggested_action": "Review the quality system behind this theme across inspections, not the single instance."
+      },
+      {
+        "id": "risk_46",
+        "description": "FEI 3013736415: Equipment Qualification cited on 3 separate 483s (2018-03-05, 2023-10-20, 2024-12-20)",
+        "severity": "HIGH",
+        "category": "repeat_theme",
+        "suggested_action": "Review the quality system behind this theme across inspections, not the single instance."
+      },
+      {
+        "id": "risk_47",
+        "description": "FEI 3013736415: HVAC and Pressure Differentials cited on 2 separate 483s (2018-03-05, 2023-10-20)",
+        "severity": "MEDIUM",
+        "category": "repeat_theme",
+        "suggested_action": "Review the quality system behind this theme across inspections, not the single instance."
+      },
+      {
+        "id": "risk_48",
+        "description": "FEI 3013736415: Investigations and OOS cited on 5 separate 483s (2018-03-05, 2019-11-19, 2023-10-20, 2024-12-20, 2026-03-13)",
+        "severity": "HIGH",
+        "category": "repeat_theme",
+        "suggested_action": "Review the quality system behind this theme across inspections, not the single instance."
+      },
+      {
+        "id": "risk_49",
+        "description": "FEI 3013736415: Labeling Control cited on 2 separate 483s (2018-03-05, 2023-10-20)",
+        "severity": "MEDIUM",
+        "category": "repeat_theme",
+        "suggested_action": "Review the quality system behind this theme across inspections, not the single instance."
+      },
+      {
+        "id": "risk_50",
+        "description": "FEI 3013736415: Method Validation cited on 2 separate 483s (2018-03-05, 2019-11-19)",
+        "severity": "MEDIUM",
+        "category": "repeat_theme",
+        "suggested_action": "Review the quality system behind this theme across inspections, not the single instance."
+      },
+      {
+        "id": "risk_51",
+        "description": "FEI 3013736415: Quality Unit Oversight cited on 2 separate 483s (2018-03-05, 2023-10-20)",
+        "severity": "MEDIUM",
+        "category": "repeat_theme",
+        "suggested_action": "Review the quality system behind this theme across inspections, not the single instance."
+      },
+      {
+        "id": "risk_52",
+        "description": "FEI 3013736415: Release Testing cited on 2 separate 483s (2018-03-05, 2019-11-19)",
+        "severity": "MEDIUM",
+        "category": "repeat_theme",
+        "suggested_action": "Review the quality system behind this theme across inspections, not the single instance."
+      },
+      {
+        "id": "risk_53",
+        "description": "FEI 3013736415: Smoke Studies and Airflow cited on 3 separate 483s (2018-03-05, 2023-10-20, 2026-03-13)",
+        "severity": "HIGH",
+        "category": "repeat_theme",
+        "suggested_action": "Review the quality system behind this theme across inspections, not the single instance."
+      },
+      {
+        "id": "risk_54",
+        "description": "FEI 3013736415: Sterility and Endotoxin Testing cited on 3 separate 483s (2018-03-05, 2019-11-19, 2023-10-20)",
+        "severity": "HIGH",
+        "category": "repeat_theme",
+        "suggested_action": "Review the quality system behind this theme across inspections, not the single instance."
+      },
+      {
+        "id": "risk_55",
+        "description": "FEI 3013736415: Supplier Control cited on 2 separate 483s (2023-10-20, 2024-12-20)",
+        "severity": "MEDIUM",
+        "category": "repeat_theme",
+        "suggested_action": "Review the quality system behind this theme across inspections, not the single instance."
+      },
+      {
+        "id": "risk_56",
+        "description": "FEI 3013736415: Written Procedures cited on 3 separate 483s (2018-03-05, 2023-10-20, 2024-12-20)",
+        "severity": "HIGH",
+        "category": "repeat_theme",
+        "suggested_action": "Review the quality system behind this theme across inspections, not the single instance."
+      },
+      {
+        "id": "risk_57",
+        "description": "FEI3013736415/2024-12-20/OBS1 is marked as a repeat observation on the 483",
+        "severity": "HIGH",
+        "category": "stated_repeat",
+        "suggested_action": "The investigator flagged this as a repeat; verify the prior CAPA's effectiveness."
+      },
+      {
+        "id": "risk_58",
+        "description": "Equipment Qualification at 2 baxter sites \u2014 FEI 10000115571: 1 inspection (2024); FEI 3002806419: 1 inspection (2024)",
+        "severity": "MEDIUM",
+        "category": "cross_site_concurrent",
+        "suggested_action": "Cited at these sites in the same period: check for a shared corporate procedure or oversight gap."
+      },
+      {
+        "id": "risk_59",
+        "description": "Data Integrity / Computerized Systems at 2 baxter sites \u2014 FEI 1416980: 1 inspection (2025); FEI 3002806419: 1 inspection (2024)",
+        "severity": "MEDIUM",
+        "category": "cross_site_concurrent",
+        "suggested_action": "Cited at these sites in the same period: check for a shared corporate procedure or oversight gap."
+      },
+      {
+        "id": "risk_60",
+        "description": "Written Procedures at 2 baxter sites \u2014 FEI 10000115571: 1 inspection (2024); FEI 1416980: 1 inspection (2025)",
+        "severity": "MEDIUM",
+        "category": "cross_site_concurrent",
+        "suggested_action": "Cited at these sites in the same period: check for a shared corporate procedure or oversight gap."
+      },
+      {
+        "id": "risk_61",
+        "description": "Procedure ILP-001 (ILP-001, ILP-001-LR, ILP-001-W) cited at 2 sca sites \u2014 FEI 3010683157: 1 inspection (2025); FEI 3013736415: 2 inspections (2023\u20132024)",
+        "severity": "HIGH",
+        "category": "cross_site_procedure",
+        "suggested_action": "The same corporate procedure is cited at several sites: fix it at corporate level, not site by site."
+      },
+      {
+        "id": "risk_62",
+        "description": "Procedure LAB-007 (LAB-007-5-LR, LAB-007-LR, LAB-007-W) cited at 2 sca sites \u2014 FEI 3010683157: 2 inspections (2023\u20132025); FEI 3013736415: 1 inspection (2024)",
+        "severity": "HIGH",
+        "category": "cross_site_procedure",
+        "suggested_action": "The same corporate procedure is cited at several sites: fix it at corporate level, not site by site."
+      },
+      {
+        "id": "risk_63",
+        "description": "Investigations and OOS / 21 CFR 211.192 / CAPA Effectiveness / Complaint Handling at 2 sca sites \u2014 FEI 3010683157: 5 inspections (2014\u20132025); FEI 3013736415: 5 inspections (2018\u20132026)",
+        "severity": "HIGH",
+        "category": "cross_site_recurring",
+        "suggested_action": "Recurs at every site across inspections: look for a corporate quality-system cause."
+      },
+      {
+        "id": "risk_64",
+        "description": "Environmental Monitoring / 21 CFR 211.42(c)(10)(iv) at 2 sca sites \u2014 FEI 3010683157: 4 inspections (2014\u20132025); FEI 3013736415: 5 inspections (2018\u20132026)",
+        "severity": "HIGH",
+        "category": "cross_site_recurring",
+        "suggested_action": "Recurs at every site across inspections: look for a corporate quality-system cause."
+      },
+      {
+        "id": "risk_65",
+        "description": "Aseptic Practice at 2 sca sites \u2014 FEI 3010683157: 3 inspections (2014\u20132025); FEI 3013736415: 4 inspections (2018\u20132026)",
+        "severity": "HIGH",
+        "category": "cross_site_recurring",
+        "suggested_action": "Recurs at every site across inspections: look for a corporate quality-system cause."
+      },
+      {
+        "id": "risk_66",
+        "description": "Cleaning and Disinfection / 21 CFR 211.42(c)(10)(v) at 2 sca sites \u2014 FEI 3010683157: 3 inspections (2014\u20132023); FEI 3013736415: 4 inspections (2018\u20132026)",
+        "severity": "HIGH",
+        "category": "cross_site_recurring",
+        "suggested_action": "Recurs at every site across inspections: look for a corporate quality-system cause."
+      },
+      {
+        "id": "risk_67",
+        "description": "21 CFR 211.113(b) at 2 sca sites \u2014 FEI 3010683157: 3 inspections (2014\u20132025); FEI 3013736415: 4 inspections (2018\u20132026)",
+        "severity": "HIGH",
+        "category": "cross_site_recurring",
+        "suggested_action": "Recurs at every site across inspections: look for a corporate quality-system cause."
+      },
+      {
+        "id": "risk_68",
+        "description": "HVAC and Pressure Differentials at 2 sca sites \u2014 FEI 3010683157: 4 inspections (2014\u20132025); FEI 3013736415: 2 inspections (2018\u20132023)",
+        "severity": "HIGH",
+        "category": "cross_site_recurring",
+        "suggested_action": "Recurs at every site across inspections: look for a corporate quality-system cause."
+      },
+      {
+        "id": "risk_69",
+        "description": "Smoke Studies and Airflow at 2 sca sites \u2014 FEI 3010683157: 3 inspections (2014\u20132025); FEI 3013736415: 3 inspections (2018\u20132026)",
+        "severity": "HIGH",
+        "category": "cross_site_recurring",
+        "suggested_action": "Recurs at every site across inspections: look for a corporate quality-system cause."
+      },
+      {
+        "id": "risk_70",
+        "description": "Release Testing / 21 CFR 211.165(a) at 2 sca sites \u2014 FEI 3010683157: 3 inspections (2014\u20132025); FEI 3013736415: 2 inspections (2018\u20132019)",
+        "severity": "HIGH",
+        "category": "cross_site_recurring",
+        "suggested_action": "Recurs at every site across inspections: look for a corporate quality-system cause."
+      },
+      {
+        "id": "risk_71",
+        "description": "Equipment Qualification / 21 CFR 211.63 at 2 sca sites \u2014 FEI 3010683157: 2 inspections (2014\u20132023); FEI 3013736415: 3 inspections (2018\u20132024)",
+        "severity": "HIGH",
+        "category": "cross_site_recurring",
+        "suggested_action": "Recurs at every site across inspections: look for a corporate quality-system cause."
+      },
+      {
+        "id": "risk_72",
+        "description": "Sterility and Endotoxin Testing at 2 sca sites \u2014 FEI 3010683157: 2 inspections (2014\u20132019); FEI 3013736415: 3 inspections (2018\u20132023)",
+        "severity": "HIGH",
+        "category": "cross_site_recurring",
+        "suggested_action": "Recurs at every site across inspections: look for a corporate quality-system cause."
+      },
+      {
+        "id": "risk_73",
+        "description": "Labeling Control / FD&C Act 503B(a)(10)(A) at 2 sca sites \u2014 FEI 3010683157: 2 inspections (2014\u20132017); FEI 3013736415: 2 inspections (2018\u20132023)",
+        "severity": "HIGH",
+        "category": "cross_site_recurring",
+        "suggested_action": "Recurs at every site across inspections: look for a corporate quality-system cause."
+      },
+      {
+        "id": "risk_74",
+        "description": "Written Procedures at 2 sca sites \u2014 FEI 3010683157: 1 inspection (2025); FEI 3013736415: 3 inspections (2018\u20132024)",
+        "severity": "MEDIUM",
+        "category": "cross_site_concurrent",
+        "suggested_action": "Cited at these sites in the same period: check for a shared corporate procedure or oversight gap."
+      },
+      {
+        "id": "risk_75",
+        "description": "Batch Records at 2 sca sites \u2014 FEI 3010683157: 1 inspection (2019); FEI 3013736415: 3 inspections (2018\u20132024)",
+        "severity": "MEDIUM",
+        "category": "cross_site_concurrent",
+        "suggested_action": "Cited at these sites in the same period: check for a shared corporate procedure or oversight gap."
+      },
+      {
+        "id": "risk_76",
+        "description": "Contamination Control at 2 sca sites \u2014 FEI 3010683157: 1 inspection (2025); FEI 3013736415: 3 inspections (2018\u20132024)",
+        "severity": "MEDIUM",
+        "category": "cross_site_concurrent",
+        "suggested_action": "Cited at these sites in the same period: check for a shared corporate procedure or oversight gap."
+      },
+      {
+        "id": "risk_77",
+        "description": "Method Validation / 21 CFR 211.165(b) at 2 sca sites \u2014 FEI 3010683157: 1 inspection (2019); FEI 3013736415: 2 inspections (2018\u20132019)",
+        "severity": "MEDIUM",
+        "category": "cross_site_concurrent",
+        "suggested_action": "Cited at these sites in the same period: check for a shared corporate procedure or oversight gap."
+      },
+      {
+        "id": "risk_78",
+        "description": "Commitments for FEI3011834594/2020-10-16/OBS3 carry no completion date",
+        "severity": "LOW",
+        "category": "undated_commitment",
+        "suggested_action": "Add completion dates and owners to each commitment."
+      },
+      {
+        "id": "risk_79",
+        "description": "Commitments for FEI3013736415/2023-10-20/OBS2 carry no completion date",
+        "severity": "LOW",
+        "category": "undated_commitment",
+        "suggested_action": "Add completion dates and owners to each commitment."
+      }
+    ],
+    "coverage_gaps": [],
+    "conflicts": [
+      {
+        "id": "conflict_1",
+        "type": "disputed_observation",
+        "description": "The firm disputes FEI3010683157/2025-10-30/OBS1",
+        "entities_involved": [
+          "observation:fei3010683157_2025_10_30_obs1"
+        ],
+        "suggested_action": "Compare the firm's rebuttal with the 483 evidence and the EIR, if available."
+      },
+      {
+        "id": "conflict_2",
+        "type": "disputed_observation",
+        "description": "The firm disputes FEI3010683157/2025-10-30/OBS2",
+        "entities_involved": [
+          "observation:fei3010683157_2025_10_30_obs2"
+        ],
+        "suggested_action": "Compare the firm's rebuttal with the 483 evidence and the EIR, if available."
+      },
+      {
+        "id": "conflict_3",
+        "type": "disputed_observation",
+        "description": "The firm disputes FEI3010683157/2025-10-30/OBS3",
+        "entities_involved": [
+          "observation:fei3010683157_2025_10_30_obs3"
+        ],
+        "suggested_action": "Compare the firm's rebuttal with the 483 evidence and the EIR, if available."
+      },
+      {
+        "id": "conflict_4",
+        "type": "disputed_observation",
+        "description": "The firm disputes FEI3010683157/2025-10-30/OBS4",
+        "entities_involved": [
+          "observation:fei3010683157_2025_10_30_obs4"
+        ],
+        "suggested_action": "Compare the firm's rebuttal with the 483 evidence and the EIR, if available."
+      },
+      {
+        "id": "conflict_5",
+        "type": "disputed_observation",
+        "description": "The firm disputes FEI3011834594/2020-10-16/OBS1",
+        "entities_involved": [
+          "observation:fei3011834594_2020_10_16_obs1"
+        ],
+        "suggested_action": "Compare the firm's rebuttal with the 483 evidence and the EIR, if available."
+      },
+      {
+        "id": "conflict_6",
+        "type": "disputed_observation",
+        "description": "The firm disputes FEI3011834594/2020-10-16/OBS2",
+        "entities_involved": [
+          "observation:fei3011834594_2020_10_16_obs2"
+        ],
+        "suggested_action": "Compare the firm's rebuttal with the 483 evidence and the EIR, if available."
+      },
+      {
+        "id": "conflict_7",
+        "type": "disputed_observation",
+        "description": "The firm disputes FEI3013736415/2023-10-20/OBS1",
+        "entities_involved": [
+          "observation:fei3013736415_2023_10_20_obs1"
+        ],
+        "suggested_action": "Compare the firm's rebuttal with the 483 evidence and the EIR, if available."
+      },
+      {
+        "id": "conflict_8",
+        "type": "disputed_observation",
+        "description": "The firm disputes FEI3013736415/2023-10-20/OBS3",
+        "entities_involved": [
+          "observation:fei3013736415_2023_10_20_obs3"
+        ],
+        "suggested_action": "Compare the firm's rebuttal with the 483 evidence and the EIR, if available."
+      },
+      {
+        "id": "conflict_9",
+        "type": "disputed_observation",
+        "description": "The firm disputes FEI3013736415/2023-10-20/OBS4",
+        "entities_involved": [
+          "observation:fei3013736415_2023_10_20_obs4"
+        ],
+        "suggested_action": "Compare the firm's rebuttal with the 483 evidence and the EIR, if available."
+      },
+      {
+        "id": "conflict_10",
+        "type": "disputed_observation",
+        "description": "The firm disputes FEI3013736415/2023-10-20/OBS6",
+        "entities_involved": [
+          "observation:fei3013736415_2023_10_20_obs6"
+        ],
+        "suggested_action": "Compare the firm's rebuttal with the 483 evidence and the EIR, if available."
+      }
+    ],
+    "six_system_profile": {
+      "10000115571": {
+        "Production System": 1
+      },
+      "ALL": {
+        "Production System": 19,
+        "Laboratory Control System": 11,
+        "Quality System": 19,
+        "Facilities and Equipment System": 27,
+        "Materials System": 2,
+        "Packaging and Labeling System": 4
+      },
+      "1416980": {
+        "Laboratory Control System": 2,
+        "Quality System": 2,
+        "Facilities and Equipment System": 1
+      },
+      "3002806419": {
+        "Production System": 3,
+        "Facilities and Equipment System": 2,
+        "Materials System": 1
+      },
+      "3010683157": {
+        "Facilities and Equipment System": 10,
+        "Production System": 5,
+        "Quality System": 7,
+        "Laboratory Control System": 3,
+        "Packaging and Labeling System": 3
+      },
+      "3011834594": {
+        "Quality System": 2,
+        "Production System": 2,
+        "Laboratory Control System": 2
+      },
+      "3013736415": {
+        "Laboratory Control System": 4,
+        "Production System": 7,
+        "Quality System": 8,
+        "Facilities and Equipment System": 12,
+        "Materials System": 1,
+        "Packaging and Labeling System": 1
+      },
+      "3015144909": {
+        "Facilities and Equipment System": 2,
+        "Production System": 1
+      }
+    },
+    "inspection_timelines": [
+      {
+        "rule_name": "escalation_chain",
+        "type": "timeline",
+        "severity": "INFO",
+        "fei": "10000115571",
+        "form_483_count": 1,
+        "timeline": [
+          {
+            "date": "2024-07-26",
+            "doc_type": "483",
+            "document": "483_fei10000115571_2024_07_26_baxter_pharmaceutical_solutions_llc_195577",
+            "date_basis": "observation_key"
+          }
+        ],
+        "description": "FEI 10000115571: 1 483(s) on record; no firm response in this corpus"
+      },
+      {
+        "rule_name": "escalation_chain",
+        "type": "timeline",
+        "severity": "INFO",
+        "fei": "1416980",
+        "form_483_count": 1,
+        "timeline": [
+          {
+            "date": "2025-11-25",
+            "doc_type": "483",
+            "document": "483_fei1416980_2025_11_25_baxter_healthcare_corporation_195554",
+            "date_basis": "observation_key"
+          }
+        ],
+        "description": "FEI 1416980: 1 483(s) on record; no firm response in this corpus"
+      },
+      {
+        "rule_name": "escalation_chain",
+        "type": "timeline",
+        "severity": "INFO",
+        "fei": "3002806419",
+        "form_483_count": 1,
+        "timeline": [
+          {
+            "date": "2024-08-27",
+            "doc_type": "483",
+            "document": "483_fei3002806419_2024_08_27_baxter_oncology_gmbh_189489",
+            "date_basis": "observation_key"
+          }
+        ],
+        "description": "FEI 3002806419: 1 483(s) on record; no firm response in this corpus"
+      },
+      {
+        "rule_name": "escalation_chain",
+        "type": "timeline",
+        "severity": "MEDIUM",
+        "fei": "3010683157",
+        "form_483_count": 5,
+        "timeline": [
+          {
+            "date": "2014-04-01",
+            "doc_type": "483",
+            "document": "483_fei3010683157_2015_07_10_sca_pharmaceuticals_llc_88411",
+            "date_basis": "observation_key",
+            "record_date": "2015-07-10"
+          },
+          {
+            "date": "2017-09-29",
+            "doc_type": "483",
+            "document": "483_fei3010683157_2018_01_08_sca_pharmaceuticals_llc_109984",
+            "date_basis": "observation_key",
+            "record_date": "2018-01-08"
+          },
+          {
+            "date": "2019-11-07",
+            "doc_type": "483",
+            "document": "483_fei3010683157_2019_11_07_sca_pharmaceuticals_inc_133949",
+            "date_basis": "observation_key"
+          },
+          {
+            "date": "2023-05-17",
+            "doc_type": "483",
+            "document": "483_fei3010683157_2023_05_17_sca_pharmaceuticals_170293",
+            "date_basis": "observation_key"
+          },
+          {
+            "date": "2025-10-30",
+            "doc_type": "483",
+            "document": "483_fei3010683157_2025_10_30_sca_pharmaceuticals_inc_190196",
+            "date_basis": "observation_key"
+          },
+          {
+            "date": "2025-11-21",
+            "doc_type": "response",
+            "document": "483r_fei3010683157_2025_11_21_sca_pharmaceuticals_llc_193693",
+            "date_basis": "letter_date"
+          }
+        ],
+        "description": "FEI 3010683157: 5 483s on record"
+      },
+      {
+        "rule_name": "escalation_chain",
+        "type": "timeline",
+        "severity": "INFO",
+        "fei": "3011834594",
+        "form_483_count": 1,
+        "timeline": [
+          {
+            "date": "2020-10-16",
+            "doc_type": "483",
+            "document": "483_fei3011834594_2020_10_16_juno_therapeutics_inc_144142",
+            "date_basis": "observation_key"
+          },
+          {
+            "date": "2020-10-16",
+            "doc_type": "eir",
+            "document": "eir_fei3011834594_2020_10_16_juno_therapeutics_inc_147869",
+            "date_basis": "observation_key"
+          },
+          {
+            "date": "2020-11-05",
+            "doc_type": "response",
+            "document": "483r_fei3011834594_2021_01_06_juno_therapeutics_inc_145363",
+            "date_basis": "letter_date",
+            "record_date": "2021-01-06"
+          }
+        ],
+        "description": "FEI 3011834594: 1 483(s) on record"
+      },
+      {
+        "rule_name": "escalation_chain",
+        "type": "timeline",
+        "severity": "MEDIUM",
+        "fei": "3013736415",
+        "form_483_count": 5,
+        "timeline": [
+          {
+            "date": "2018-03-05",
+            "doc_type": "483",
+            "document": "483_fei3013736415_2018_04_09_sca_pharmaceuticals_llc_112499",
+            "date_basis": "observation_key",
+            "record_date": "2018-04-09"
+          },
+          {
+            "date": "2018-03-05",
+            "doc_type": "amended_483",
+            "document": "483_fei3013736415_2018_10_24_sca_pharmaceuticals_llc_112089",
+            "date_basis": "observation_key",
+            "record_date": "2018-10-24",
+            "amends": "483_fei3013736415_2018_04_09_sca_pharmaceuticals_llc_112499"
+          },
+          {
+            "date": "2019-11-19",
+            "doc_type": "483",
+            "document": "483_fei3013736415_2019_11_19_sca_pharmaceuticals_134901",
+            "date_basis": "observation_key"
+          },
+          {
+            "date": "2023-10-20",
+            "doc_type": "483",
+            "document": "483_fei3013736415_2023_10_20_sca_pharmaceuticals_llc_174927",
+            "date_basis": "observation_key"
+          },
+          {
+            "date": "2023-11-10",
+            "doc_type": "response",
+            "document": "483r_fei3013736415_2023_11_10_sca_pharmaceuticals_llc_174928",
+            "date_basis": "letter_date"
+          },
+          {
+            "date": "2024-12-20",
+            "doc_type": "483",
+            "document": "483_fei3013736415_2024_12_20_sca_pharmaceuticals_llc_185240",
+            "date_basis": "observation_key"
+          },
+          {
+            "date": "2026-03-13",
+            "doc_type": "483",
+            "document": "483_fei3013736415_2026_03_13_sca_pharmaceuticals_llc_192262",
+            "date_basis": "observation_key"
+          }
+        ],
+        "description": "FEI 3013736415: 5 483s on record"
+      },
+      {
+        "rule_name": "escalation_chain",
+        "type": "timeline",
+        "severity": "INFO",
+        "fei": "3015144909",
+        "form_483_count": 1,
+        "timeline": [
+          {
+            "date": "2026-09-08",
+            "doc_type": "483",
+            "document": "483_fei3015144909_2026_09_08_staq_pharma_inc_196834",
+            "date_basis": "observation_key"
+          }
+        ],
+        "description": "FEI 3015144909: 1 483(s) on record; no firm response in this corpus"
+      }
+    ],
+    "response_timeliness": [
+      {
+        "rule_name": "response_timeliness",
+        "type": "timely_response",
+        "severity": "INFO",
+        "fei": "3010683157",
+        "form_document": "483_fei3010683157_2025_10_30_sca_pharmaceuticals_inc_190196",
+        "response_document": "483r_fei3010683157_2025_11_21_sca_pharmaceuticals_llc_193693",
+        "business_days": 15,
+        "issued": "2025-10-30",
+        "responded": "2025-11-21",
+        "response_date_basis": "letter_date",
+        "description": "FEI 3010683157: response dated 2025-11-21, 15 business days after the 2025-10-30 483 (within the 15-day window)"
+      },
+      {
+        "rule_name": "response_timeliness",
+        "type": "timely_response",
+        "severity": "INFO",
+        "fei": "3011834594",
+        "form_document": "483_fei3011834594_2020_10_16_juno_therapeutics_inc_144142",
+        "response_document": "483r_fei3011834594_2021_01_06_juno_therapeutics_inc_145363",
+        "business_days": 14,
+        "issued": "2020-10-16",
+        "responded": "2020-11-05",
+        "response_date_basis": "letter_date",
+        "description": "FEI 3011834594: response dated 2020-11-05, 14 business days after the 2020-10-16 483 (within the 15-day window)"
+      },
+      {
+        "rule_name": "response_timeliness",
+        "type": "timely_response",
+        "severity": "INFO",
+        "fei": "3013736415",
+        "form_document": "483_fei3013736415_2023_10_20_sca_pharmaceuticals_llc_174927",
+        "response_document": "483r_fei3013736415_2023_11_10_sca_pharmaceuticals_llc_174928",
+        "business_days": 14,
+        "issued": "2023-10-20",
+        "responded": "2023-11-10",
+        "response_date_basis": "letter_date",
+        "description": "FEI 3013736415: response dated 2023-11-10, 14 business days after the 2023-10-20 483 (within the 15-day window)"
+      }
+    ],
+    "hedged_observations": [],
+    "custom_findings": {
+      "repeat_observations": [
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_regulation",
+          "severity": "HIGH",
+          "fei": "3010683157",
+          "cited": "21 CFR 211.113(b)",
+          "cited_id": "regulation:21_cfr_211_113_b",
+          "inspections": [
+            "2014-04-01",
+            "2017-09-29",
+            "2025-10-30"
+          ],
+          "observations": [
+            "FEI3010683157/2014-04-01/OBS3",
+            "FEI3010683157/2017-09-29/OBS4",
+            "FEI3010683157/2025-10-30/OBS1"
+          ],
+          "description": "FEI 3010683157: 21 CFR 211.113(b) cited on 3 separate 483s (2014-04-01, 2017-09-29, 2025-10-30)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_regulation",
+          "severity": "HIGH",
+          "fei": "3010683157",
+          "cited": "21 CFR 211.192",
+          "cited_id": "regulation:21_cfr_211_192",
+          "inspections": [
+            "2014-04-01",
+            "2017-09-29",
+            "2019-11-07",
+            "2023-05-17",
+            "2025-10-30"
+          ],
+          "observations": [
+            "FEI3010683157/2014-04-01/OBS4",
+            "FEI3010683157/2017-09-29/OBS2",
+            "FEI3010683157/2019-11-07/OBS2",
+            "FEI3010683157/2023-05-17/OBS3",
+            "FEI3010683157/2025-10-30/OBS3"
+          ],
+          "description": "FEI 3010683157: 21 CFR 211.192 cited on 5 separate 483s (2014-04-01, 2017-09-29, 2019-11-07, 2023-05-17, 2025-10-30)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_regulation",
+          "severity": "MEDIUM",
+          "fei": "3010683157",
+          "cited": "21 CFR 211.28(a)",
+          "cited_id": "regulation:21_cfr_211_28_a",
+          "inspections": [
+            "2014-04-01",
+            "2017-09-29"
+          ],
+          "observations": [
+            "FEI3010683157/2014-04-01/OBS7",
+            "FEI3010683157/2017-09-29/OBS3"
+          ],
+          "description": "FEI 3010683157: 21 CFR 211.28(a) cited on 2 separate 483s (2014-04-01, 2017-09-29)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_regulation",
+          "severity": "MEDIUM",
+          "fei": "3010683157",
+          "cited": "21 CFR 211.42(c)(10)(iii)",
+          "cited_id": "regulation:21_cfr_211_42_c_10_iii",
+          "inspections": [
+            "2023-05-17",
+            "2025-10-30"
+          ],
+          "observations": [
+            "FEI3010683157/2023-05-17/OBS2",
+            "FEI3010683157/2025-10-30/OBS2"
+          ],
+          "description": "FEI 3010683157: 21 CFR 211.42(c)(10)(iii) cited on 2 separate 483s (2023-05-17, 2025-10-30)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_regulation",
+          "severity": "MEDIUM",
+          "fei": "3010683157",
+          "cited": "21 CFR 211.42(c)(10)(iv)",
+          "cited_id": "regulation:21_cfr_211_42_c_10_iv",
+          "inspections": [
+            "2017-09-29",
+            "2023-05-17"
+          ],
+          "observations": [
+            "FEI3010683157/2017-09-29/OBS1",
+            "FEI3010683157/2023-05-17/OBS1"
+          ],
+          "description": "FEI 3010683157: 21 CFR 211.42(c)(10)(iv) cited on 2 separate 483s (2017-09-29, 2023-05-17)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_regulation",
+          "severity": "MEDIUM",
+          "fei": "3010683157",
+          "cited": "21 CFR 211.42(c)(10)(vi)",
+          "cited_id": "regulation:21_cfr_211_42_c_10_vi",
+          "inspections": [
+            "2014-04-01",
+            "2017-09-29"
+          ],
+          "observations": [
+            "FEI3010683157/2014-04-01/OBS2",
+            "FEI3010683157/2017-09-29/OBS5"
+          ],
+          "description": "FEI 3010683157: 21 CFR 211.42(c)(10)(vi) cited on 2 separate 483s (2014-04-01, 2017-09-29)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_regulation",
+          "severity": "MEDIUM",
+          "fei": "3010683157",
+          "cited": "FD&C Act 503B(a)(10)",
+          "cited_id": "regulation:fd_c_act_503b_a_10",
+          "inspections": [
+            "2014-04-01",
+            "2017-09-29"
+          ],
+          "observations": [
+            "FEI3010683157/2014-04-01/OBS8",
+            "FEI3010683157/2017-09-29/OBS6"
+          ],
+          "description": "FEI 3010683157: FD&C Act 503B(a)(10) cited on 2 separate 483s (2014-04-01, 2017-09-29)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_citation_text",
+          "severity": "MEDIUM",
+          "fei": "3010683157",
+          "cited": "Aseptic processing areas are deficient regarding air supply filtered through high-efficiency particulate air filters under positive pressure",
+          "cited_id": "citation_text:aseptic_processing_areas_are_deficient_regarding_air_supply_filtered_through_high_efficiency_particulate_air_filters_under_positive_pressure",
+          "inspections": [
+            "2023-05-17",
+            "2025-10-30"
+          ],
+          "observations": [
+            "FEI3010683157/2023-05-17/OBS2",
+            "FEI3010683157/2025-10-30/OBS2"
+          ],
+          "description": "FEI 3010683157: Aseptic processing areas are deficient regarding air supply filtered through high-efficiency particulate air filters under positive pressure cited on 2 separate 483s (2023-05-17, 2025-10-30)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_citation_text",
+          "severity": "MEDIUM",
+          "fei": "3010683157",
+          "cited": "Aseptic processing areas are deficient regarding systems for maintaining any equipment used to control the aseptic conditions",
+          "cited_id": "citation_text:aseptic_processing_areas_are_deficient_regarding_systems_for_maintaining_any_equipment_used_to_control_the_aseptic_conditions",
+          "inspections": [
+            "2014-04-01",
+            "2017-09-29"
+          ],
+          "observations": [
+            "FEI3010683157/2014-04-01/OBS2",
+            "FEI3010683157/2017-09-29/OBS5"
+          ],
+          "description": "FEI 3010683157: Aseptic processing areas are deficient regarding systems for maintaining any equipment used to control the aseptic conditions cited on 2 separate 483s (2014-04-01, 2017-09-29)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_citation_text",
+          "severity": "MEDIUM",
+          "fei": "3010683157",
+          "cited": "Aseptic processing areas are deficient regarding the system for monitoring environmental conditions",
+          "cited_id": "citation_text:aseptic_processing_areas_are_deficient_regarding_the_system_for_monitoring_environmental_conditions",
+          "inspections": [
+            "2017-09-29",
+            "2023-05-17"
+          ],
+          "observations": [
+            "FEI3010683157/2017-09-29/OBS1",
+            "FEI3010683157/2023-05-17/OBS1"
+          ],
+          "description": "FEI 3010683157: Aseptic processing areas are deficient regarding the system for monitoring environmental conditions cited on 2 separate 483s (2017-09-29, 2023-05-17)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_citation_text",
+          "severity": "MEDIUM",
+          "fei": "3010683157",
+          "cited": "Clothing of personnel engaged in the manufacture, processing, packing and holding of drug products is not appropriate for the duties they perform",
+          "cited_id": "citation_text:clothing_of_personnel_engaged_in_the_manufacture_processing_packing_and_holding_of_drug_products_is_not_appropriate_for_the_duties_they_perform",
+          "inspections": [
+            "2014-04-01",
+            "2017-09-29"
+          ],
+          "observations": [
+            "FEI3010683157/2014-04-01/OBS7",
+            "FEI3010683157/2017-09-29/OBS3"
+          ],
+          "description": "FEI 3010683157: Clothing of personnel engaged in the manufacture, processing, packing and holding of drug products is not appropriate for the duties they perform cited on 2 separate 483s (2014-04-01, 2017-09-29)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_citation_text",
+          "severity": "MEDIUM",
+          "fei": "3010683157",
+          "cited": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile did not include adequate validation of the aseptic and sterilization process",
+          "cited_id": "citation_text:procedures_designed_to_prevent_microbiological_contamination_of_drug_products_purporting_to_be_sterile_did_not_include_adequate_validation_of_the_aseptic_and_sterilization_process",
+          "inspections": [
+            "2014-04-01",
+            "2017-09-29"
+          ],
+          "observations": [
+            "FEI3010683157/2014-04-01/OBS3",
+            "FEI3010683157/2017-09-29/OBS4"
+          ],
+          "description": "FEI 3010683157: Procedures designed to prevent microbiological contamination of drug products purporting to be sterile did not include adequate validation of the aseptic and sterilization process cited on 2 separate 483s (2014-04-01, 2017-09-29)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_citation_text",
+          "severity": "MEDIUM",
+          "fei": "3010683157",
+          "cited": "The labels of your outsourcing facility's drug products are deficient",
+          "cited_id": "citation_text:the_labels_of_your_outsourcing_facility_s_drug_products_are_deficient",
+          "inspections": [
+            "2014-04-01",
+            "2017-09-29"
+          ],
+          "observations": [
+            "FEI3010683157/2014-04-01/OBS8",
+            "FEI3010683157/2017-09-29/OBS6"
+          ],
+          "description": "FEI 3010683157: The labels of your outsourcing facility's drug products are deficient cited on 2 separate 483s (2014-04-01, 2017-09-29)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_citation_text",
+          "severity": "HIGH",
+          "fei": "3010683157",
+          "cited": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed",
+          "cited_id": "citation_text:there_is_a_failure_to_thoroughly_review_any_unexplained_discrepancy_and_the_failure_of_a_batch_or_any_of_its_components_to_meet_any_of_its_specifications_whether_or_not_the_batch_has_been_already_distributed",
+          "inspections": [
+            "2014-04-01",
+            "2019-11-07",
+            "2023-05-17",
+            "2025-10-30"
+          ],
+          "observations": [
+            "FEI3010683157/2014-04-01/OBS4",
+            "FEI3010683157/2019-11-07/OBS2",
+            "FEI3010683157/2023-05-17/OBS3",
+            "FEI3010683157/2025-10-30/OBS3"
+          ],
+          "description": "FEI 3010683157: There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed cited on 4 separate 483s (2014-04-01, 2019-11-07, 2023-05-17, 2025-10-30)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_citation_text",
+          "severity": "MEDIUM",
+          "fei": "3010683157",
+          "cited": "There is a failure to thoroughly review any unexplained discrepancy whether or not the batch has been already distributed",
+          "cited_id": "citation_text:there_is_a_failure_to_thoroughly_review_any_unexplained_discrepancy_whether_or_not_the_batch_has_been_already_distributed",
+          "inspections": [
+            "2017-09-29",
+            "2025-10-30"
+          ],
+          "observations": [
+            "FEI3010683157/2017-09-29/OBS2",
+            "FEI3010683157/2025-10-30/OBS3"
+          ],
+          "description": "FEI 3010683157: There is a failure to thoroughly review any unexplained discrepancy whether or not the batch has been already distributed cited on 2 separate 483s (2017-09-29, 2025-10-30)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_theme",
+          "severity": "HIGH",
+          "fei": "3010683157",
+          "cited": "Aseptic Practice",
+          "cited_id": "deficiency_theme:aseptic_practice",
+          "inspections": [
+            "2014-04-01",
+            "2017-09-29",
+            "2025-10-30"
+          ],
+          "observations": [
+            "FEI3010683157/2014-04-01/OBS7",
+            "FEI3010683157/2017-09-29/OBS3",
+            "FEI3010683157/2017-09-29/OBS5",
+            "FEI3010683157/2025-10-30/OBS1",
+            "FEI3010683157/2025-10-30/OBS3"
+          ],
+          "description": "FEI 3010683157: Aseptic Practice cited on 3 separate 483s (2014-04-01, 2017-09-29, 2025-10-30)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_theme",
+          "severity": "HIGH",
+          "fei": "3010683157",
+          "cited": "Cleaning and Disinfection",
+          "cited_id": "deficiency_theme:cleaning_and_disinfection",
+          "inspections": [
+            "2014-04-01",
+            "2017-09-29",
+            "2023-05-17"
+          ],
+          "observations": [
+            "FEI3010683157/2014-04-01/OBS1",
+            "FEI3010683157/2014-04-01/OBS6",
+            "FEI3010683157/2017-09-29/OBS5",
+            "FEI3010683157/2023-05-17/OBS4"
+          ],
+          "description": "FEI 3010683157: Cleaning and Disinfection cited on 3 separate 483s (2014-04-01, 2017-09-29, 2023-05-17)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_theme",
+          "severity": "HIGH",
+          "fei": "3010683157",
+          "cited": "Environmental Monitoring",
+          "cited_id": "deficiency_theme:environmental_monitoring",
+          "inspections": [
+            "2014-04-01",
+            "2017-09-29",
+            "2023-05-17",
+            "2025-10-30"
+          ],
+          "observations": [
+            "FEI3010683157/2014-04-01/OBS3",
+            "FEI3010683157/2017-09-29/OBS1",
+            "FEI3010683157/2017-09-29/OBS2",
+            "FEI3010683157/2023-05-17/OBS1",
+            "FEI3010683157/2023-05-17/OBS3",
+            "FEI3010683157/2025-10-30/OBS1",
+            "FEI3010683157/2025-10-30/OBS3"
+          ],
+          "description": "FEI 3010683157: Environmental Monitoring cited on 4 separate 483s (2014-04-01, 2017-09-29, 2023-05-17, 2025-10-30)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_theme",
+          "severity": "MEDIUM",
+          "fei": "3010683157",
+          "cited": "Equipment Qualification",
+          "cited_id": "deficiency_theme:equipment_qualification",
+          "inspections": [
+            "2014-04-01",
+            "2023-05-17"
+          ],
+          "observations": [
+            "FEI3010683157/2014-04-01/OBS2",
+            "FEI3010683157/2023-05-17/OBS4"
+          ],
+          "description": "FEI 3010683157: Equipment Qualification cited on 2 separate 483s (2014-04-01, 2023-05-17)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_theme",
+          "severity": "HIGH",
+          "fei": "3010683157",
+          "cited": "HVAC and Pressure Differentials",
+          "cited_id": "deficiency_theme:hvac_and_pressure_differentials",
+          "inspections": [
+            "2014-04-01",
+            "2017-09-29",
+            "2023-05-17",
+            "2025-10-30"
+          ],
+          "observations": [
+            "FEI3010683157/2014-04-01/OBS2",
+            "FEI3010683157/2017-09-29/OBS1",
+            "FEI3010683157/2017-09-29/OBS4",
+            "FEI3010683157/2023-05-17/OBS2",
+            "FEI3010683157/2025-10-30/OBS2"
+          ],
+          "description": "FEI 3010683157: HVAC and Pressure Differentials cited on 4 separate 483s (2014-04-01, 2017-09-29, 2023-05-17, 2025-10-30)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_theme",
+          "severity": "HIGH",
+          "fei": "3010683157",
+          "cited": "Investigations and OOS",
+          "cited_id": "deficiency_theme:investigations_and_oos",
+          "inspections": [
+            "2014-04-01",
+            "2017-09-29",
+            "2019-11-07",
+            "2023-05-17",
+            "2025-10-30"
+          ],
+          "observations": [
+            "FEI3010683157/2014-04-01/OBS2",
+            "FEI3010683157/2014-04-01/OBS4",
+            "FEI3010683157/2017-09-29/OBS2",
+            "FEI3010683157/2019-11-07/OBS2",
+            "FEI3010683157/2023-05-17/OBS3",
+            "FEI3010683157/2025-10-30/OBS3"
+          ],
+          "description": "FEI 3010683157: Investigations and OOS cited on 5 separate 483s (2014-04-01, 2017-09-29, 2019-11-07, 2023-05-17, 2025-10-30)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_theme",
+          "severity": "MEDIUM",
+          "fei": "3010683157",
+          "cited": "Labeling Control",
+          "cited_id": "deficiency_theme:labeling_control",
+          "inspections": [
+            "2014-04-01",
+            "2017-09-29"
+          ],
+          "observations": [
+            "FEI3010683157/2014-04-01/OBS8",
+            "FEI3010683157/2017-09-29/OBS6"
+          ],
+          "description": "FEI 3010683157: Labeling Control cited on 2 separate 483s (2014-04-01, 2017-09-29)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_theme",
+          "severity": "MEDIUM",
+          "fei": "3010683157",
+          "cited": "Media Fills and Process Simulation",
+          "cited_id": "deficiency_theme:media_fills_and_process_simulation",
+          "inspections": [
+            "2014-04-01",
+            "2017-09-29"
+          ],
+          "observations": [
+            "FEI3010683157/2014-04-01/OBS3",
+            "FEI3010683157/2017-09-29/OBS4"
+          ],
+          "description": "FEI 3010683157: Media Fills and Process Simulation cited on 2 separate 483s (2014-04-01, 2017-09-29)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_theme",
+          "severity": "HIGH",
+          "fei": "3010683157",
+          "cited": "Release Testing",
+          "cited_id": "deficiency_theme:release_testing",
+          "inspections": [
+            "2014-04-01",
+            "2019-11-07",
+            "2025-10-30"
+          ],
+          "observations": [
+            "FEI3010683157/2014-04-01/OBS5",
+            "FEI3010683157/2019-11-07/OBS4",
+            "FEI3010683157/2025-10-30/OBS4"
+          ],
+          "description": "FEI 3010683157: Release Testing cited on 3 separate 483s (2014-04-01, 2019-11-07, 2025-10-30)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_theme",
+          "severity": "HIGH",
+          "fei": "3010683157",
+          "cited": "Smoke Studies and Airflow",
+          "cited_id": "deficiency_theme:smoke_studies_and_airflow",
+          "inspections": [
+            "2014-04-01",
+            "2023-05-17",
+            "2025-10-30"
+          ],
+          "observations": [
+            "FEI3010683157/2014-04-01/OBS3",
+            "FEI3010683157/2023-05-17/OBS2",
+            "FEI3010683157/2025-10-30/OBS2"
+          ],
+          "description": "FEI 3010683157: Smoke Studies and Airflow cited on 3 separate 483s (2014-04-01, 2023-05-17, 2025-10-30)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_theme",
+          "severity": "MEDIUM",
+          "fei": "3010683157",
+          "cited": "Stability Program",
+          "cited_id": "deficiency_theme:stability_program",
+          "inspections": [
+            "2014-04-01",
+            "2019-11-07"
+          ],
+          "observations": [
+            "FEI3010683157/2014-04-01/OBS5",
+            "FEI3010683157/2019-11-07/OBS2"
+          ],
+          "description": "FEI 3010683157: Stability Program cited on 2 separate 483s (2014-04-01, 2019-11-07)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_theme",
+          "severity": "MEDIUM",
+          "fei": "3010683157",
+          "cited": "Sterility and Endotoxin Testing",
+          "cited_id": "deficiency_theme:sterility_and_endotoxin_testing",
+          "inspections": [
+            "2014-04-01",
+            "2019-11-07"
+          ],
+          "observations": [
+            "FEI3010683157/2014-04-01/OBS4",
+            "FEI3010683157/2019-11-07/OBS1"
+          ],
+          "description": "FEI 3010683157: Sterility and Endotoxin Testing cited on 2 separate 483s (2014-04-01, 2019-11-07)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_regulation",
+          "severity": "HIGH",
+          "fei": "3013736415",
+          "cited": "21 CFR 211.113(b)",
+          "cited_id": "regulation:21_cfr_211_113_b",
+          "inspections": [
+            "2018-03-05",
+            "2023-10-20",
+            "2024-12-20",
+            "2026-03-13"
+          ],
+          "observations": [
+            "FEI3013736415/2018-03-05/OBS2",
+            "FEI3013736415/2023-10-20/OBS5",
+            "FEI3013736415/2024-12-20/OBS6",
+            "FEI3013736415/2026-03-13/OBS1"
+          ],
+          "description": "FEI 3013736415: 21 CFR 211.113(b) cited on 4 separate 483s (2018-03-05, 2023-10-20, 2024-12-20, 2026-03-13)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_regulation",
+          "severity": "HIGH",
+          "fei": "3013736415",
+          "cited": "21 CFR 211.192",
+          "cited_id": "regulation:21_cfr_211_192",
+          "inspections": [
+            "2018-03-05",
+            "2019-11-19",
+            "2023-10-20",
+            "2024-12-20",
+            "2026-03-13"
+          ],
+          "observations": [
+            "FEI3013736415/2018-03-05/OBS3",
+            "FEI3013736415/2019-11-19/OBS1",
+            "FEI3013736415/2023-10-20/OBS3",
+            "FEI3013736415/2024-12-20/OBS1",
+            "FEI3013736415/2026-03-13/OBS2"
+          ],
+          "description": "FEI 3013736415: 21 CFR 211.192 cited on 5 separate 483s (2018-03-05, 2019-11-19, 2023-10-20, 2024-12-20, 2026-03-13)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_regulation",
+          "severity": "HIGH",
+          "fei": "3013736415",
+          "cited": "21 CFR 211.42(c)(10)(iv)",
+          "cited_id": "regulation:21_cfr_211_42_c_10_iv",
+          "inspections": [
+            "2018-03-05",
+            "2023-10-20",
+            "2024-12-20"
+          ],
+          "observations": [
+            "FEI3013736415/2018-03-05/OBS4",
+            "FEI3013736415/2023-10-20/OBS6",
+            "FEI3013736415/2024-12-20/OBS7"
+          ],
+          "description": "FEI 3013736415: 21 CFR 211.42(c)(10)(iv) cited on 3 separate 483s (2018-03-05, 2023-10-20, 2024-12-20)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_regulation",
+          "severity": "MEDIUM",
+          "fei": "3013736415",
+          "cited": "21 CFR 211.63",
+          "cited_id": "regulation:21_cfr_211_63",
+          "inspections": [
+            "2023-10-20",
+            "2024-12-20"
+          ],
+          "observations": [
+            "FEI3013736415/2023-10-20/OBS7",
+            "FEI3013736415/2024-12-20/OBS4"
+          ],
+          "description": "FEI 3013736415: 21 CFR 211.63 cited on 2 separate 483s (2023-10-20, 2024-12-20)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_regulation",
+          "severity": "HIGH",
+          "fei": "3013736415",
+          "cited": "21 CFR 211.67(b)",
+          "cited_id": "regulation:21_cfr_211_67_b",
+          "inspections": [
+            "2023-10-20",
+            "2024-12-20",
+            "2026-03-13"
+          ],
+          "observations": [
+            "FEI3013736415/2023-10-20/OBS4",
+            "FEI3013736415/2024-12-20/OBS3",
+            "FEI3013736415/2026-03-13/OBS3"
+          ],
+          "description": "FEI 3013736415: 21 CFR 211.67(b) cited on 3 separate 483s (2023-10-20, 2024-12-20, 2026-03-13)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_citation_text",
+          "severity": "HIGH",
+          "fei": "3013736415",
+          "cited": "Aseptic processing areas are deficient regarding the system for monitoring environmental conditions",
+          "cited_id": "citation_text:aseptic_processing_areas_are_deficient_regarding_the_system_for_monitoring_environmental_conditions",
+          "inspections": [
+            "2018-03-05",
+            "2023-10-20",
+            "2024-12-20"
+          ],
+          "observations": [
+            "FEI3013736415/2018-03-05/OBS4",
+            "FEI3013736415/2023-10-20/OBS6",
+            "FEI3013736415/2024-12-20/OBS7"
+          ],
+          "description": "FEI 3013736415: Aseptic processing areas are deficient regarding the system for monitoring environmental conditions cited on 3 separate 483s (2018-03-05, 2023-10-20, 2024-12-20)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_citation_text",
+          "severity": "MEDIUM",
+          "fei": "3013736415",
+          "cited": "Equipment used in the manufacture, processing, packing or holding of drug products is not of appropriate design to facilitate operations for its intended use and cleaning and maintenance",
+          "cited_id": "citation_text:equipment_used_in_the_manufacture_processing_packing_or_holding_of_drug_products_is_not_of_appropriate_design_to_facilitate_operations_for_its_intended_use_and_cleaning_and_maintenance",
+          "inspections": [
+            "2023-10-20",
+            "2024-12-20"
+          ],
+          "observations": [
+            "FEI3013736415/2023-10-20/OBS7",
+            "FEI3013736415/2024-12-20/OBS4"
+          ],
+          "description": "FEI 3013736415: Equipment used in the manufacture, processing, packing or holding of drug products is not of appropriate design to facilitate operations for its intended use and cleaning and maintenance cited on 2 separate 483s (2023-10-20, 2024-12-20)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_citation_text",
+          "severity": "HIGH",
+          "fei": "3013736415",
+          "cited": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established",
+          "cited_id": "citation_text:procedures_designed_to_prevent_microbiological_contamination_of_drug_products_purporting_to_be_sterile_are_not_established",
+          "inspections": [
+            "2023-10-20",
+            "2024-12-20",
+            "2026-03-13"
+          ],
+          "observations": [
+            "FEI3013736415/2023-10-20/OBS5",
+            "FEI3013736415/2024-12-20/OBS6",
+            "FEI3013736415/2026-03-13/OBS1"
+          ],
+          "description": "FEI 3013736415: Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established cited on 3 separate 483s (2023-10-20, 2024-12-20, 2026-03-13)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_citation_text",
+          "severity": "HIGH",
+          "fei": "3013736415",
+          "cited": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed",
+          "cited_id": "citation_text:there_is_a_failure_to_thoroughly_review_any_unexplained_discrepancy_and_the_failure_of_a_batch_or_any_of_its_components_to_meet_any_of_its_specifications_whether_or_not_the_batch_has_been_already_distributed",
+          "inspections": [
+            "2019-11-19",
+            "2023-10-20",
+            "2026-03-13"
+          ],
+          "observations": [
+            "FEI3013736415/2019-11-19/OBS1",
+            "FEI3013736415/2023-10-20/OBS3",
+            "FEI3013736415/2026-03-13/OBS2"
+          ],
+          "description": "FEI 3013736415: There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed cited on 3 separate 483s (2019-11-19, 2023-10-20, 2026-03-13)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_citation_text",
+          "severity": "MEDIUM",
+          "fei": "3013736415",
+          "cited": "There is a failure to thoroughly review any unexplained discrepancy whether or not the batch has been already distributed",
+          "cited_id": "citation_text:there_is_a_failure_to_thoroughly_review_any_unexplained_discrepancy_whether_or_not_the_batch_has_been_already_distributed",
+          "inspections": [
+            "2018-03-05",
+            "2024-12-20"
+          ],
+          "observations": [
+            "FEI3013736415/2018-03-05/OBS3",
+            "FEI3013736415/2024-12-20/OBS1"
+          ],
+          "description": "FEI 3013736415: There is a failure to thoroughly review any unexplained discrepancy whether or not the batch has been already distributed cited on 2 separate 483s (2018-03-05, 2024-12-20)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_citation_text",
+          "severity": "HIGH",
+          "fei": "3013736415",
+          "cited": "Written procedures are not established and followed for the cleaning and maintenance of equipment, including utensils, used in the manufacture, processing, packing or holding of a drug product",
+          "cited_id": "citation_text:written_procedures_are_not_established_and_followed_for_the_cleaning_and_maintenance_of_equipment_including_utensils_used_in_the_manufacture_processing_packing_or_holding_of_a_drug_product",
+          "inspections": [
+            "2023-10-20",
+            "2024-12-20",
+            "2026-03-13"
+          ],
+          "observations": [
+            "FEI3013736415/2023-10-20/OBS4",
+            "FEI3013736415/2024-12-20/OBS3",
+            "FEI3013736415/2026-03-13/OBS3"
+          ],
+          "description": "FEI 3013736415: Written procedures are not established and followed for the cleaning and maintenance of equipment, including utensils, used in the manufacture, processing, packing or holding of a drug product cited on 3 separate 483s (2023-10-20, 2024-12-20, 2026-03-13)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_theme",
+          "severity": "HIGH",
+          "fei": "3013736415",
+          "cited": "Aseptic Practice",
+          "cited_id": "deficiency_theme:aseptic_practice",
+          "inspections": [
+            "2018-03-05",
+            "2023-10-20",
+            "2024-12-20",
+            "2026-03-13"
+          ],
+          "observations": [
+            "FEI3013736415/2018-03-05/OBS2",
+            "FEI3013736415/2023-10-20/OBS5",
+            "FEI3013736415/2024-12-20/OBS6",
+            "FEI3013736415/2026-03-13/OBS1"
+          ],
+          "description": "FEI 3013736415: Aseptic Practice cited on 4 separate 483s (2018-03-05, 2023-10-20, 2024-12-20, 2026-03-13)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_theme",
+          "severity": "HIGH",
+          "fei": "3013736415",
+          "cited": "Batch Records",
+          "cited_id": "deficiency_theme:batch_records",
+          "inspections": [
+            "2018-03-05",
+            "2023-10-20",
+            "2024-12-20"
+          ],
+          "observations": [
+            "FEI3013736415/2018-03-05/OBS10",
+            "FEI3013736415/2023-10-20/OBS2",
+            "FEI3013736415/2024-12-20/OBS5"
+          ],
+          "description": "FEI 3013736415: Batch Records cited on 3 separate 483s (2018-03-05, 2023-10-20, 2024-12-20)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_theme",
+          "severity": "HIGH",
+          "fei": "3013736415",
+          "cited": "CAPA Effectiveness",
+          "cited_id": "deficiency_theme:capa_effectiveness",
+          "inspections": [
+            "2023-10-20",
+            "2024-12-20",
+            "2026-03-13"
+          ],
+          "observations": [
+            "FEI3013736415/2023-10-20/OBS3",
+            "FEI3013736415/2024-12-20/OBS1",
+            "FEI3013736415/2024-12-20/OBS2",
+            "FEI3013736415/2026-03-13/OBS2"
+          ],
+          "description": "FEI 3013736415: CAPA Effectiveness cited on 3 separate 483s (2023-10-20, 2024-12-20, 2026-03-13)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_theme",
+          "severity": "HIGH",
+          "fei": "3013736415",
+          "cited": "Cleaning and Disinfection",
+          "cited_id": "deficiency_theme:cleaning_and_disinfection",
+          "inspections": [
+            "2018-03-05",
+            "2023-10-20",
+            "2024-12-20",
+            "2026-03-13"
+          ],
+          "observations": [
+            "FEI3013736415/2018-03-05/OBS7",
+            "FEI3013736415/2023-10-20/OBS4",
+            "FEI3013736415/2024-12-20/OBS3",
+            "FEI3013736415/2026-03-13/OBS3"
+          ],
+          "description": "FEI 3013736415: Cleaning and Disinfection cited on 4 separate 483s (2018-03-05, 2023-10-20, 2024-12-20, 2026-03-13)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_theme",
+          "severity": "MEDIUM",
+          "fei": "3013736415",
+          "cited": "Complaint Handling",
+          "cited_id": "deficiency_theme:complaint_handling",
+          "inspections": [
+            "2019-11-19",
+            "2023-10-20"
+          ],
+          "observations": [
+            "FEI3013736415/2019-11-19/OBS1",
+            "FEI3013736415/2023-10-20/OBS8"
+          ],
+          "description": "FEI 3013736415: Complaint Handling cited on 2 separate 483s (2019-11-19, 2023-10-20)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_theme",
+          "severity": "HIGH",
+          "fei": "3013736415",
+          "cited": "Contamination Control",
+          "cited_id": "deficiency_theme:contamination_control",
+          "inspections": [
+            "2018-03-05",
+            "2023-10-20",
+            "2024-12-20"
+          ],
+          "observations": [
+            "FEI3013736415/2018-03-05/OBS2",
+            "FEI3013736415/2023-10-20/OBS7",
+            "FEI3013736415/2024-12-20/OBS3"
+          ],
+          "description": "FEI 3013736415: Contamination Control cited on 3 separate 483s (2018-03-05, 2023-10-20, 2024-12-20)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_theme",
+          "severity": "HIGH",
+          "fei": "3013736415",
+          "cited": "Environmental Monitoring",
+          "cited_id": "deficiency_theme:environmental_monitoring",
+          "inspections": [
+            "2018-03-05",
+            "2019-11-19",
+            "2023-10-20",
+            "2024-12-20",
+            "2026-03-13"
+          ],
+          "observations": [
+            "FEI3013736415/2018-03-05/OBS3",
+            "FEI3013736415/2018-03-05/OBS4",
+            "FEI3013736415/2019-11-19/OBS1",
+            "FEI3013736415/2023-10-20/OBS6",
+            "FEI3013736415/2024-12-20/OBS6",
+            "FEI3013736415/2024-12-20/OBS7",
+            "FEI3013736415/2026-03-13/OBS1"
+          ],
+          "description": "FEI 3013736415: Environmental Monitoring cited on 5 separate 483s (2018-03-05, 2019-11-19, 2023-10-20, 2024-12-20, 2026-03-13)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_theme",
+          "severity": "HIGH",
+          "fei": "3013736415",
+          "cited": "Equipment Qualification",
+          "cited_id": "deficiency_theme:equipment_qualification",
+          "inspections": [
+            "2018-03-05",
+            "2023-10-20",
+            "2024-12-20"
+          ],
+          "observations": [
+            "FEI3013736415/2018-03-05/OBS6",
+            "FEI3013736415/2023-10-20/OBS7",
+            "FEI3013736415/2024-12-20/OBS4"
+          ],
+          "description": "FEI 3013736415: Equipment Qualification cited on 3 separate 483s (2018-03-05, 2023-10-20, 2024-12-20)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_theme",
+          "severity": "MEDIUM",
+          "fei": "3013736415",
+          "cited": "HVAC and Pressure Differentials",
+          "cited_id": "deficiency_theme:hvac_and_pressure_differentials",
+          "inspections": [
+            "2018-03-05",
+            "2023-10-20"
+          ],
+          "observations": [
+            "FEI3013736415/2018-03-05/OBS4",
+            "FEI3013736415/2023-10-20/OBS5"
+          ],
+          "description": "FEI 3013736415: HVAC and Pressure Differentials cited on 2 separate 483s (2018-03-05, 2023-10-20)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_theme",
+          "severity": "HIGH",
+          "fei": "3013736415",
+          "cited": "Investigations and OOS",
+          "cited_id": "deficiency_theme:investigations_and_oos",
+          "inspections": [
+            "2018-03-05",
+            "2019-11-19",
+            "2023-10-20",
+            "2024-12-20",
+            "2026-03-13"
+          ],
+          "observations": [
+            "FEI3013736415/2018-03-05/OBS1",
+            "FEI3013736415/2018-03-05/OBS3",
+            "FEI3013736415/2019-11-19/OBS1",
+            "FEI3013736415/2023-10-20/OBS1",
+            "FEI3013736415/2023-10-20/OBS3",
+            "FEI3013736415/2023-10-20/OBS6",
+            "FEI3013736415/2023-10-20/OBS8",
+            "FEI3013736415/2024-12-20/OBS1",
+            "FEI3013736415/2024-12-20/OBS2",
+            "FEI3013736415/2026-03-13/OBS2"
+          ],
+          "description": "FEI 3013736415: Investigations and OOS cited on 5 separate 483s (2018-03-05, 2019-11-19, 2023-10-20, 2024-12-20, 2026-03-13)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_theme",
+          "severity": "MEDIUM",
+          "fei": "3013736415",
+          "cited": "Labeling Control",
+          "cited_id": "deficiency_theme:labeling_control",
+          "inspections": [
+            "2018-03-05",
+            "2023-10-20"
+          ],
+          "observations": [
+            "FEI3013736415/2018-03-05/OBS10",
+            "FEI3013736415/2023-10-20/OBS10"
+          ],
+          "description": "FEI 3013736415: Labeling Control cited on 2 separate 483s (2018-03-05, 2023-10-20)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_theme",
+          "severity": "MEDIUM",
+          "fei": "3013736415",
+          "cited": "Method Validation",
+          "cited_id": "deficiency_theme:method_validation",
+          "inspections": [
+            "2018-03-05",
+            "2019-11-19"
+          ],
+          "observations": [
+            "FEI3013736415/2018-03-05/OBS1",
+            "FEI3013736415/2019-11-19/OBS2"
+          ],
+          "description": "FEI 3013736415: Method Validation cited on 2 separate 483s (2018-03-05, 2019-11-19)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_theme",
+          "severity": "MEDIUM",
+          "fei": "3013736415",
+          "cited": "Quality Unit Oversight",
+          "cited_id": "deficiency_theme:quality_unit_oversight",
+          "inspections": [
+            "2018-03-05",
+            "2023-10-20"
+          ],
+          "observations": [
+            "FEI3013736415/2018-03-05/OBS10",
+            "FEI3013736415/2023-10-20/OBS1"
+          ],
+          "description": "FEI 3013736415: Quality Unit Oversight cited on 2 separate 483s (2018-03-05, 2023-10-20)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_theme",
+          "severity": "MEDIUM",
+          "fei": "3013736415",
+          "cited": "Release Testing",
+          "cited_id": "deficiency_theme:release_testing",
+          "inspections": [
+            "2018-03-05",
+            "2019-11-19"
+          ],
+          "observations": [
+            "FEI3013736415/2018-03-05/OBS11",
+            "FEI3013736415/2018-03-05/OBS9",
+            "FEI3013736415/2019-11-19/OBS2"
+          ],
+          "description": "FEI 3013736415: Release Testing cited on 2 separate 483s (2018-03-05, 2019-11-19)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_theme",
+          "severity": "HIGH",
+          "fei": "3013736415",
+          "cited": "Smoke Studies and Airflow",
+          "cited_id": "deficiency_theme:smoke_studies_and_airflow",
+          "inspections": [
+            "2018-03-05",
+            "2023-10-20",
+            "2026-03-13"
+          ],
+          "observations": [
+            "FEI3013736415/2018-03-05/OBS2",
+            "FEI3013736415/2023-10-20/OBS5",
+            "FEI3013736415/2026-03-13/OBS1"
+          ],
+          "description": "FEI 3013736415: Smoke Studies and Airflow cited on 3 separate 483s (2018-03-05, 2023-10-20, 2026-03-13)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_theme",
+          "severity": "HIGH",
+          "fei": "3013736415",
+          "cited": "Sterility and Endotoxin Testing",
+          "cited_id": "deficiency_theme:sterility_and_endotoxin_testing",
+          "inspections": [
+            "2018-03-05",
+            "2019-11-19",
+            "2023-10-20"
+          ],
+          "observations": [
+            "FEI3013736415/2018-03-05/OBS5",
+            "FEI3013736415/2019-11-19/OBS2",
+            "FEI3013736415/2023-10-20/OBS3"
+          ],
+          "description": "FEI 3013736415: Sterility and Endotoxin Testing cited on 3 separate 483s (2018-03-05, 2019-11-19, 2023-10-20)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_theme",
+          "severity": "MEDIUM",
+          "fei": "3013736415",
+          "cited": "Supplier Control",
+          "cited_id": "deficiency_theme:supplier_control",
+          "inspections": [
+            "2023-10-20",
+            "2024-12-20"
+          ],
+          "observations": [
+            "FEI3013736415/2023-10-20/OBS3",
+            "FEI3013736415/2024-12-20/OBS1"
+          ],
+          "description": "FEI 3013736415: Supplier Control cited on 2 separate 483s (2023-10-20, 2024-12-20)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "repeat_theme",
+          "severity": "HIGH",
+          "fei": "3013736415",
+          "cited": "Written Procedures",
+          "cited_id": "deficiency_theme:written_procedures",
+          "inspections": [
+            "2018-03-05",
+            "2023-10-20",
+            "2024-12-20"
+          ],
+          "observations": [
+            "FEI3013736415/2018-03-05/OBS11",
+            "FEI3013736415/2018-03-05/OBS4",
+            "FEI3013736415/2018-03-05/OBS7",
+            "FEI3013736415/2023-10-20/OBS1",
+            "FEI3013736415/2023-10-20/OBS4",
+            "FEI3013736415/2023-10-20/OBS5",
+            "FEI3013736415/2024-12-20/OBS3",
+            "FEI3013736415/2024-12-20/OBS7"
+          ],
+          "description": "FEI 3013736415: Written Procedures cited on 3 separate 483s (2018-03-05, 2023-10-20, 2024-12-20)"
+        },
+        {
+          "rule_name": "repeat_observations",
+          "type": "stated_repeat",
+          "severity": "HIGH",
+          "fei": "3013736415",
+          "observations": [
+            "FEI3013736415/2024-12-20/OBS1"
+          ],
+          "description": "FEI3013736415/2024-12-20/OBS1 is marked as a repeat observation on the 483"
+        }
+      ],
+      "response_coverage": [
+        {
+          "rule_name": "response_coverage",
+          "fei": "3010683157",
+          "observation": "FEI3010683157/2025-10-30/OBS1",
+          "observation_id": "observation:fei3010683157_2025_10_30_obs1",
+          "response_document": "483r_fei3010683157_2025_11_21_sca_pharmaceuticals_llc_193693",
+          "type": "disputed",
+          "severity": "MEDIUM",
+          "description": "The firm disputes FEI3010683157/2025-10-30/OBS1"
+        },
+        {
+          "rule_name": "response_coverage",
+          "fei": "3010683157",
+          "observation": "FEI3010683157/2025-10-30/OBS1",
+          "observation_id": "observation:fei3010683157_2025_10_30_obs1",
+          "response_document": "483r_fei3010683157_2025_11_21_sca_pharmaceuticals_llc_193693",
+          "type": "no_retrospective_review",
+          "severity": "LOW",
+          "description": "No retrospective review of affected batches/data offered for FEI3010683157/2025-10-30/OBS1"
+        },
+        {
+          "rule_name": "response_coverage",
+          "fei": "3010683157",
+          "observation": "FEI3010683157/2025-10-30/OBS2",
+          "observation_id": "observation:fei3010683157_2025_10_30_obs2",
+          "response_document": "483r_fei3010683157_2025_11_21_sca_pharmaceuticals_llc_193693",
+          "type": "disputed",
+          "severity": "MEDIUM",
+          "description": "The firm disputes FEI3010683157/2025-10-30/OBS2"
+        },
+        {
+          "rule_name": "response_coverage",
+          "fei": "3010683157",
+          "observation": "FEI3010683157/2025-10-30/OBS3",
+          "observation_id": "observation:fei3010683157_2025_10_30_obs3",
+          "response_document": "483r_fei3010683157_2025_11_21_sca_pharmaceuticals_llc_193693",
+          "type": "disputed",
+          "severity": "MEDIUM",
+          "description": "The firm disputes FEI3010683157/2025-10-30/OBS3"
+        },
+        {
+          "rule_name": "response_coverage",
+          "fei": "3010683157",
+          "observation": "FEI3010683157/2025-10-30/OBS3",
+          "observation_id": "observation:fei3010683157_2025_10_30_obs3",
+          "response_document": "483r_fei3010683157_2025_11_21_sca_pharmaceuticals_llc_193693",
+          "type": "no_retrospective_review",
+          "severity": "LOW",
+          "description": "No retrospective review of affected batches/data offered for FEI3010683157/2025-10-30/OBS3"
+        },
+        {
+          "rule_name": "response_coverage",
+          "fei": "3010683157",
+          "observation": "FEI3010683157/2025-10-30/OBS4",
+          "observation_id": "observation:fei3010683157_2025_10_30_obs4",
+          "response_document": "483r_fei3010683157_2025_11_21_sca_pharmaceuticals_llc_193693",
+          "type": "disputed",
+          "severity": "MEDIUM",
+          "description": "The firm disputes FEI3010683157/2025-10-30/OBS4"
+        },
+        {
+          "rule_name": "response_coverage",
+          "fei": "3010683157",
+          "observation": "FEI3010683157/2025-10-30/OBS4",
+          "observation_id": "observation:fei3010683157_2025_10_30_obs4",
+          "response_document": "483r_fei3010683157_2025_11_21_sca_pharmaceuticals_llc_193693",
+          "type": "no_retrospective_review",
+          "severity": "LOW",
+          "description": "No retrospective review of affected batches/data offered for FEI3010683157/2025-10-30/OBS4"
+        },
+        {
+          "rule_name": "response_coverage",
+          "fei": "3011834594",
+          "observation": "FEI3011834594/2020-10-16/OBS1",
+          "observation_id": "observation:fei3011834594_2020_10_16_obs1",
+          "response_document": "483r_fei3011834594_2021_01_06_juno_therapeutics_inc_145363",
+          "type": "disputed",
+          "severity": "MEDIUM",
+          "description": "The firm disputes FEI3011834594/2020-10-16/OBS1"
+        },
+        {
+          "rule_name": "response_coverage",
+          "fei": "3011834594",
+          "observation": "FEI3011834594/2020-10-16/OBS2",
+          "observation_id": "observation:fei3011834594_2020_10_16_obs2",
+          "response_document": "483r_fei3011834594_2021_01_06_juno_therapeutics_inc_145363",
+          "type": "disputed",
+          "severity": "MEDIUM",
+          "description": "The firm disputes FEI3011834594/2020-10-16/OBS2"
+        },
+        {
+          "rule_name": "response_coverage",
+          "fei": "3011834594",
+          "observation": "FEI3011834594/2020-10-16/OBS3",
+          "observation_id": "observation:fei3011834594_2020_10_16_obs3",
+          "response_document": "483r_fei3011834594_2021_01_06_juno_therapeutics_inc_145363",
+          "type": "undated_commitment",
+          "severity": "LOW",
+          "actions": [
+            "FEI3011834594/2020-10-16/OBS3: revise SOP-000512 with specific container inspection instructions",
+            "FEI3011834594/2020-10-16/OBS3: revise JCAR017 commercial EBR to document inspection outcomes",
+            "FEI3011834594/2020-10-16/OBS3: revise JCAR017 clinical EBR records to document inspection outcomes",
+            "FEI3011834594/2020-10-16/OBS3: revise SOP-000211 to add inspection check to sampling block",
+            "FEI3011834594/2020-10-16/OBS3: evaluate other manufacturing processes for step documentation"
+          ],
+          "description": "Commitments for FEI3011834594/2020-10-16/OBS3 carry no completion date"
+        },
+        {
+          "rule_name": "response_coverage",
+          "fei": "3011834594",
+          "observation": "FEI3011834594/2020-10-16/OBS3",
+          "observation_id": "observation:fei3011834594_2020_10_16_obs3",
+          "response_document": "483r_fei3011834594_2021_01_06_juno_therapeutics_inc_145363",
+          "type": "no_retrospective_review",
+          "severity": "LOW",
+          "description": "No retrospective review of affected batches/data offered for FEI3011834594/2020-10-16/OBS3"
+        },
+        {
+          "rule_name": "response_coverage",
+          "fei": "3011834594",
+          "observation": "FEI3011834594/2020-10-16/OBS5",
+          "observation_id": "observation:fei3011834594_2020_10_16_obs5",
+          "response_document": "483r_fei3011834594_2021_01_06_juno_therapeutics_inc_145363",
+          "type": "no_retrospective_review",
+          "severity": "LOW",
+          "description": "No retrospective review of affected batches/data offered for FEI3011834594/2020-10-16/OBS5"
+        },
+        {
+          "rule_name": "response_coverage",
+          "fei": "3013736415",
+          "observation": "FEI3013736415/2023-10-20/OBS1",
+          "observation_id": "observation:fei3013736415_2023_10_20_obs1",
+          "response_document": "483r_fei3013736415_2023_11_10_sca_pharmaceuticals_llc_174928",
+          "type": "disputed",
+          "severity": "MEDIUM",
+          "description": "The firm disputes FEI3013736415/2023-10-20/OBS1"
+        },
+        {
+          "rule_name": "response_coverage",
+          "fei": "3013736415",
+          "observation": "FEI3013736415/2023-10-20/OBS2",
+          "observation_id": "observation:fei3013736415_2023_10_20_obs2",
+          "response_document": "483r_fei3013736415_2023_11_10_sca_pharmaceuticals_llc_174928",
+          "type": "undated_commitment",
+          "severity": "LOW",
+          "actions": [
+            "FEI3013736415/2023-10-20/OBS2: train employees on revised SOP ILP-001-W"
+          ],
+          "description": "Commitments for FEI3013736415/2023-10-20/OBS2 carry no completion date"
+        },
+        {
+          "rule_name": "response_coverage",
+          "fei": "3013736415",
+          "observation": "FEI3013736415/2023-10-20/OBS3",
+          "observation_id": "observation:fei3013736415_2023_10_20_obs3",
+          "response_document": "483r_fei3013736415_2023_11_10_sca_pharmaceuticals_llc_174928",
+          "type": "disputed",
+          "severity": "MEDIUM",
+          "description": "The firm disputes FEI3013736415/2023-10-20/OBS3"
+        },
+        {
+          "rule_name": "response_coverage",
+          "fei": "3013736415",
+          "observation": "FEI3013736415/2023-10-20/OBS4",
+          "observation_id": "observation:fei3013736415_2023_10_20_obs4",
+          "response_document": "483r_fei3013736415_2023_11_10_sca_pharmaceuticals_llc_174928",
+          "type": "disputed",
+          "severity": "MEDIUM",
+          "description": "The firm disputes FEI3013736415/2023-10-20/OBS4"
+        },
+        {
+          "rule_name": "response_coverage",
+          "fei": "3013736415",
+          "observation": "FEI3013736415/2023-10-20/OBS4",
+          "observation_id": "observation:fei3013736415_2023_10_20_obs4",
+          "response_document": "483r_fei3013736415_2023_11_10_sca_pharmaceuticals_llc_174928",
+          "type": "no_retrospective_review",
+          "severity": "LOW",
+          "description": "No retrospective review of affected batches/data offered for FEI3013736415/2023-10-20/OBS4"
+        },
+        {
+          "rule_name": "response_coverage",
+          "fei": "3013736415",
+          "observation": "FEI3013736415/2023-10-20/OBS5",
+          "observation_id": "observation:fei3013736415_2023_10_20_obs5",
+          "response_document": "483r_fei3013736415_2023_11_10_sca_pharmaceuticals_llc_174928",
+          "type": "no_retrospective_review",
+          "severity": "LOW",
+          "description": "No retrospective review of affected batches/data offered for FEI3013736415/2023-10-20/OBS5"
+        },
+        {
+          "rule_name": "response_coverage",
+          "fei": "3013736415",
+          "observation": "FEI3013736415/2023-10-20/OBS6",
+          "observation_id": "observation:fei3013736415_2023_10_20_obs6",
+          "response_document": "483r_fei3013736415_2023_11_10_sca_pharmaceuticals_llc_174928",
+          "type": "disputed",
+          "severity": "MEDIUM",
+          "description": "The firm disputes FEI3013736415/2023-10-20/OBS6"
+        },
+        {
+          "rule_name": "response_coverage",
+          "fei": "3013736415",
+          "observation": "FEI3013736415/2023-10-20/OBS7",
+          "observation_id": "observation:fei3013736415_2023_10_20_obs7",
+          "response_document": "483r_fei3013736415_2023_11_10_sca_pharmaceuticals_llc_174928",
+          "type": "no_retrospective_review",
+          "severity": "LOW",
+          "description": "No retrospective review of affected batches/data offered for FEI3013736415/2023-10-20/OBS7"
+        },
+        {
+          "rule_name": "response_coverage",
+          "fei": "3013736415",
+          "observation": "FEI3013736415/2023-10-20/OBS9",
+          "observation_id": "observation:fei3013736415_2023_10_20_obs9",
+          "response_document": "483r_fei3013736415_2023_11_10_sca_pharmaceuticals_llc_174928",
+          "type": "no_retrospective_review",
+          "severity": "LOW",
+          "description": "No retrospective review of affected batches/data offered for FEI3013736415/2023-10-20/OBS9"
+        }
+      ],
+      "response_timeliness": [
+        {
+          "rule_name": "response_timeliness",
+          "type": "timely_response",
+          "severity": "INFO",
+          "fei": "3010683157",
+          "form_document": "483_fei3010683157_2025_10_30_sca_pharmaceuticals_inc_190196",
+          "response_document": "483r_fei3010683157_2025_11_21_sca_pharmaceuticals_llc_193693",
+          "business_days": 15,
+          "issued": "2025-10-30",
+          "responded": "2025-11-21",
+          "response_date_basis": "letter_date",
+          "description": "FEI 3010683157: response dated 2025-11-21, 15 business days after the 2025-10-30 483 (within the 15-day window)"
+        },
+        {
+          "rule_name": "response_timeliness",
+          "type": "timely_response",
+          "severity": "INFO",
+          "fei": "3011834594",
+          "form_document": "483_fei3011834594_2020_10_16_juno_therapeutics_inc_144142",
+          "response_document": "483r_fei3011834594_2021_01_06_juno_therapeutics_inc_145363",
+          "business_days": 14,
+          "issued": "2020-10-16",
+          "responded": "2020-11-05",
+          "response_date_basis": "letter_date",
+          "description": "FEI 3011834594: response dated 2020-11-05, 14 business days after the 2020-10-16 483 (within the 15-day window)"
+        },
+        {
+          "rule_name": "response_timeliness",
+          "type": "timely_response",
+          "severity": "INFO",
+          "fei": "3013736415",
+          "form_document": "483_fei3013736415_2023_10_20_sca_pharmaceuticals_llc_174927",
+          "response_document": "483r_fei3013736415_2023_11_10_sca_pharmaceuticals_llc_174928",
+          "business_days": 14,
+          "issued": "2023-10-20",
+          "responded": "2023-11-10",
+          "response_date_basis": "letter_date",
+          "description": "FEI 3013736415: response dated 2023-11-10, 14 business days after the 2023-10-20 483 (within the 15-day window)"
+        }
+      ],
+      "escalation_chain": [
+        {
+          "rule_name": "escalation_chain",
+          "type": "timeline",
+          "severity": "INFO",
+          "fei": "10000115571",
+          "form_483_count": 1,
+          "timeline": [
+            {
+              "date": "2024-07-26",
+              "doc_type": "483",
+              "document": "483_fei10000115571_2024_07_26_baxter_pharmaceutical_solutions_llc_195577",
+              "date_basis": "observation_key"
+            }
+          ],
+          "description": "FEI 10000115571: 1 483(s) on record; no firm response in this corpus"
+        },
+        {
+          "rule_name": "escalation_chain",
+          "type": "timeline",
+          "severity": "INFO",
+          "fei": "1416980",
+          "form_483_count": 1,
+          "timeline": [
+            {
+              "date": "2025-11-25",
+              "doc_type": "483",
+              "document": "483_fei1416980_2025_11_25_baxter_healthcare_corporation_195554",
+              "date_basis": "observation_key"
+            }
+          ],
+          "description": "FEI 1416980: 1 483(s) on record; no firm response in this corpus"
+        },
+        {
+          "rule_name": "escalation_chain",
+          "type": "timeline",
+          "severity": "INFO",
+          "fei": "3002806419",
+          "form_483_count": 1,
+          "timeline": [
+            {
+              "date": "2024-08-27",
+              "doc_type": "483",
+              "document": "483_fei3002806419_2024_08_27_baxter_oncology_gmbh_189489",
+              "date_basis": "observation_key"
+            }
+          ],
+          "description": "FEI 3002806419: 1 483(s) on record; no firm response in this corpus"
+        },
+        {
+          "rule_name": "escalation_chain",
+          "type": "timeline",
+          "severity": "MEDIUM",
+          "fei": "3010683157",
+          "form_483_count": 5,
+          "timeline": [
+            {
+              "date": "2014-04-01",
+              "doc_type": "483",
+              "document": "483_fei3010683157_2015_07_10_sca_pharmaceuticals_llc_88411",
+              "date_basis": "observation_key",
+              "record_date": "2015-07-10"
+            },
+            {
+              "date": "2017-09-29",
+              "doc_type": "483",
+              "document": "483_fei3010683157_2018_01_08_sca_pharmaceuticals_llc_109984",
+              "date_basis": "observation_key",
+              "record_date": "2018-01-08"
+            },
+            {
+              "date": "2019-11-07",
+              "doc_type": "483",
+              "document": "483_fei3010683157_2019_11_07_sca_pharmaceuticals_inc_133949",
+              "date_basis": "observation_key"
+            },
+            {
+              "date": "2023-05-17",
+              "doc_type": "483",
+              "document": "483_fei3010683157_2023_05_17_sca_pharmaceuticals_170293",
+              "date_basis": "observation_key"
+            },
+            {
+              "date": "2025-10-30",
+              "doc_type": "483",
+              "document": "483_fei3010683157_2025_10_30_sca_pharmaceuticals_inc_190196",
+              "date_basis": "observation_key"
+            },
+            {
+              "date": "2025-11-21",
+              "doc_type": "response",
+              "document": "483r_fei3010683157_2025_11_21_sca_pharmaceuticals_llc_193693",
+              "date_basis": "letter_date"
+            }
+          ],
+          "description": "FEI 3010683157: 5 483s on record"
+        },
+        {
+          "rule_name": "escalation_chain",
+          "type": "timeline",
+          "severity": "INFO",
+          "fei": "3011834594",
+          "form_483_count": 1,
+          "timeline": [
+            {
+              "date": "2020-10-16",
+              "doc_type": "483",
+              "document": "483_fei3011834594_2020_10_16_juno_therapeutics_inc_144142",
+              "date_basis": "observation_key"
+            },
+            {
+              "date": "2020-10-16",
+              "doc_type": "eir",
+              "document": "eir_fei3011834594_2020_10_16_juno_therapeutics_inc_147869",
+              "date_basis": "observation_key"
+            },
+            {
+              "date": "2020-11-05",
+              "doc_type": "response",
+              "document": "483r_fei3011834594_2021_01_06_juno_therapeutics_inc_145363",
+              "date_basis": "letter_date",
+              "record_date": "2021-01-06"
+            }
+          ],
+          "description": "FEI 3011834594: 1 483(s) on record"
+        },
+        {
+          "rule_name": "escalation_chain",
+          "type": "timeline",
+          "severity": "MEDIUM",
+          "fei": "3013736415",
+          "form_483_count": 5,
+          "timeline": [
+            {
+              "date": "2018-03-05",
+              "doc_type": "483",
+              "document": "483_fei3013736415_2018_04_09_sca_pharmaceuticals_llc_112499",
+              "date_basis": "observation_key",
+              "record_date": "2018-04-09"
+            },
+            {
+              "date": "2018-03-05",
+              "doc_type": "amended_483",
+              "document": "483_fei3013736415_2018_10_24_sca_pharmaceuticals_llc_112089",
+              "date_basis": "observation_key",
+              "record_date": "2018-10-24",
+              "amends": "483_fei3013736415_2018_04_09_sca_pharmaceuticals_llc_112499"
+            },
+            {
+              "date": "2019-11-19",
+              "doc_type": "483",
+              "document": "483_fei3013736415_2019_11_19_sca_pharmaceuticals_134901",
+              "date_basis": "observation_key"
+            },
+            {
+              "date": "2023-10-20",
+              "doc_type": "483",
+              "document": "483_fei3013736415_2023_10_20_sca_pharmaceuticals_llc_174927",
+              "date_basis": "observation_key"
+            },
+            {
+              "date": "2023-11-10",
+              "doc_type": "response",
+              "document": "483r_fei3013736415_2023_11_10_sca_pharmaceuticals_llc_174928",
+              "date_basis": "letter_date"
+            },
+            {
+              "date": "2024-12-20",
+              "doc_type": "483",
+              "document": "483_fei3013736415_2024_12_20_sca_pharmaceuticals_llc_185240",
+              "date_basis": "observation_key"
+            },
+            {
+              "date": "2026-03-13",
+              "doc_type": "483",
+              "document": "483_fei3013736415_2026_03_13_sca_pharmaceuticals_llc_192262",
+              "date_basis": "observation_key"
+            }
+          ],
+          "description": "FEI 3013736415: 5 483s on record"
+        },
+        {
+          "rule_name": "escalation_chain",
+          "type": "timeline",
+          "severity": "INFO",
+          "fei": "3015144909",
+          "form_483_count": 1,
+          "timeline": [
+            {
+              "date": "2026-09-08",
+              "doc_type": "483",
+              "document": "483_fei3015144909_2026_09_08_staq_pharma_inc_196834",
+              "date_basis": "observation_key"
+            }
+          ],
+          "description": "FEI 3015144909: 1 483(s) on record; no firm response in this corpus"
+        }
+      ],
+      "cross_site_pattern": [
+        {
+          "rule_name": "cross_site_pattern",
+          "type": "cross_site_concurrent",
+          "strength": "concurrent",
+          "severity": "MEDIUM",
+          "parent": "baxter",
+          "grouping_basis": "name_prefix",
+          "cited": "Equipment Qualification",
+          "labels": [
+            "Equipment Qualification"
+          ],
+          "themes": [
+            "Equipment Qualification"
+          ],
+          "regulations": [],
+          "sites": [
+            "10000115571",
+            "3002806419"
+          ],
+          "per_site": {
+            "10000115571": {
+              "inspections": 1,
+              "dates": [
+                "2024-07-26"
+              ],
+              "observations": [
+                "FEI10000115571/2024-07-26/OBS1"
+              ]
+            },
+            "3002806419": {
+              "inspections": 1,
+              "dates": [
+                "2024-08-27"
+              ],
+              "observations": [
+                "FEI3002806419/2024-08-27/OBS4",
+                "FEI3002806419/2024-08-27/OBS2",
+                "FEI3002806419/2024-08-27/OBS6"
+              ]
+            }
+          },
+          "description": "Equipment Qualification at 2 baxter sites \u2014 FEI 10000115571: 1 inspection (2024); FEI 3002806419: 1 inspection (2024)"
+        },
+        {
+          "rule_name": "cross_site_pattern",
+          "type": "cross_site_concurrent",
+          "strength": "concurrent",
+          "severity": "MEDIUM",
+          "parent": "baxter",
+          "grouping_basis": "name_prefix",
+          "cited": "Data Integrity",
+          "labels": [
+            "Data Integrity",
+            "Computerized Systems"
+          ],
+          "themes": [
+            "Data Integrity",
+            "Computerized Systems"
+          ],
+          "regulations": [],
+          "sites": [
+            "1416980",
+            "3002806419"
+          ],
+          "per_site": {
+            "1416980": {
+              "inspections": 1,
+              "dates": [
+                "2025-11-25"
+              ],
+              "observations": [
+                "FEI1416980/2025-11-25/OBS3",
+                "FEI1416980/2025-11-25/OBS5"
+              ]
+            },
+            "3002806419": {
+              "inspections": 1,
+              "dates": [
+                "2024-08-27"
+              ],
+              "observations": [
+                "FEI3002806419/2024-08-27/OBS5"
+              ]
+            }
+          },
+          "description": "Data Integrity / Computerized Systems at 2 baxter sites \u2014 FEI 1416980: 1 inspection (2025); FEI 3002806419: 1 inspection (2024)"
+        },
+        {
+          "rule_name": "cross_site_pattern",
+          "type": "cross_site_concurrent",
+          "strength": "concurrent",
+          "severity": "MEDIUM",
+          "parent": "baxter",
+          "grouping_basis": "name_prefix",
+          "cited": "Written Procedures",
+          "labels": [
+            "Written Procedures"
+          ],
+          "themes": [
+            "Written Procedures"
+          ],
+          "regulations": [],
+          "sites": [
+            "10000115571",
+            "1416980"
+          ],
+          "per_site": {
+            "10000115571": {
+              "inspections": 1,
+              "dates": [
+                "2024-07-26"
+              ],
+              "observations": [
+                "FEI10000115571/2024-07-26/OBS1"
+              ]
+            },
+            "1416980": {
+              "inspections": 1,
+              "dates": [
+                "2025-11-25"
+              ],
+              "observations": [
+                "FEI1416980/2025-11-25/OBS2"
+              ]
+            }
+          },
+          "description": "Written Procedures at 2 baxter sites \u2014 FEI 10000115571: 1 inspection (2024); FEI 1416980: 1 inspection (2025)"
+        },
+        {
+          "rule_name": "cross_site_pattern",
+          "type": "cross_site_procedure",
+          "strength": "shared_procedure",
+          "severity": "HIGH",
+          "parent": "sca",
+          "grouping_basis": "name_prefix",
+          "cited": "ILP-001",
+          "labels": [
+            "ILP-001"
+          ],
+          "procedure": "ILP-001",
+          "printed_as": [
+            "ILP-001",
+            "ILP-001-LR",
+            "ILP-001-W"
+          ],
+          "sites": [
+            "3010683157",
+            "3013736415"
+          ],
+          "per_site": {
+            "3010683157": {
+              "inspections": 1,
+              "dates": [
+                "2025-10-30"
+              ],
+              "observations": [
+                "FEI3010683157/2025-10-30/OBS4"
+              ]
+            },
+            "3013736415": {
+              "inspections": 2,
+              "dates": [
+                "2023-10-20",
+                "2024-12-20"
+              ],
+              "observations": [
+                "FEI3013736415/2023-10-20/OBS1",
+                "FEI3013736415/2024-12-20/OBS1"
+              ]
+            }
+          },
+          "description": "Procedure ILP-001 (ILP-001, ILP-001-LR, ILP-001-W) cited at 2 sca sites \u2014 FEI 3010683157: 1 inspection (2025); FEI 3013736415: 2 inspections (2023\u20132024)"
+        },
+        {
+          "rule_name": "cross_site_pattern",
+          "type": "cross_site_procedure",
+          "strength": "shared_procedure",
+          "severity": "HIGH",
+          "parent": "sca",
+          "grouping_basis": "name_prefix",
+          "cited": "LAB-007",
+          "labels": [
+            "LAB-007"
+          ],
+          "procedure": "LAB-007",
+          "printed_as": [
+            "LAB-007-5-LR",
+            "LAB-007-LR",
+            "LAB-007-W"
+          ],
+          "sites": [
+            "3010683157",
+            "3013736415"
+          ],
+          "per_site": {
+            "3010683157": {
+              "inspections": 2,
+              "dates": [
+                "2023-05-17",
+                "2025-10-30"
+              ],
+              "observations": [
+                "FEI3010683157/2023-05-17/OBS3",
+                "FEI3010683157/2025-10-30/OBS1"
+              ]
+            },
+            "3013736415": {
+              "inspections": 1,
+              "dates": [
+                "2024-12-20"
+              ],
+              "observations": [
+                "FEI3013736415/2024-12-20/OBS7"
+              ]
+            }
+          },
+          "description": "Procedure LAB-007 (LAB-007-5-LR, LAB-007-LR, LAB-007-W) cited at 2 sca sites \u2014 FEI 3010683157: 2 inspections (2023\u20132025); FEI 3013736415: 1 inspection (2024)"
+        },
+        {
+          "rule_name": "cross_site_pattern",
+          "type": "cross_site_recurring",
+          "strength": "recurring",
+          "severity": "HIGH",
+          "parent": "sca",
+          "grouping_basis": "name_prefix",
+          "cited": "Investigations and OOS",
+          "labels": [
+            "Investigations and OOS",
+            "21 CFR 211.192",
+            "CAPA Effectiveness",
+            "Complaint Handling"
+          ],
+          "themes": [
+            "Investigations and OOS",
+            "CAPA Effectiveness",
+            "Complaint Handling"
+          ],
+          "regulations": [
+            "21 CFR 211.192"
+          ],
+          "sites": [
+            "3010683157",
+            "3013736415"
+          ],
+          "per_site": {
+            "3010683157": {
+              "inspections": 5,
+              "dates": [
+                "2014-04-01",
+                "2017-09-29",
+                "2019-11-07",
+                "2023-05-17",
+                "2025-10-30"
+              ],
+              "observations": [
+                "FEI3010683157/2014-04-01/OBS2",
+                "FEI3010683157/2014-04-01/OBS4",
+                "FEI3010683157/2017-09-29/OBS2",
+                "FEI3010683157/2019-11-07/OBS2",
+                "FEI3010683157/2023-05-17/OBS3",
+                "FEI3010683157/2025-10-30/OBS3"
+              ]
+            },
+            "3013736415": {
+              "inspections": 5,
+              "dates": [
+                "2018-03-05",
+                "2019-11-19",
+                "2023-10-20",
+                "2024-12-20",
+                "2026-03-13"
+              ],
+              "observations": [
+                "FEI3013736415/2018-03-05/OBS1",
+                "FEI3013736415/2018-03-05/OBS3",
+                "FEI3013736415/2019-11-19/OBS1",
+                "FEI3013736415/2023-10-20/OBS8",
+                "FEI3013736415/2023-10-20/OBS6",
+                "FEI3013736415/2023-10-20/OBS1",
+                "FEI3013736415/2023-10-20/OBS3",
+                "FEI3013736415/2024-12-20/OBS1",
+                "FEI3013736415/2024-12-20/OBS2",
+                "FEI3013736415/2026-03-13/OBS2"
+              ]
+            }
+          },
+          "description": "Investigations and OOS / 21 CFR 211.192 / CAPA Effectiveness / Complaint Handling at 2 sca sites \u2014 FEI 3010683157: 5 inspections (2014\u20132025); FEI 3013736415: 5 inspections (2018\u20132026)"
+        },
+        {
+          "rule_name": "cross_site_pattern",
+          "type": "cross_site_recurring",
+          "strength": "recurring",
+          "severity": "HIGH",
+          "parent": "sca",
+          "grouping_basis": "name_prefix",
+          "cited": "Environmental Monitoring",
+          "labels": [
+            "Environmental Monitoring",
+            "21 CFR 211.42(c)(10)(iv)"
+          ],
+          "themes": [
+            "Environmental Monitoring"
+          ],
+          "regulations": [
+            "21 CFR 211.42(c)(10)(iv)"
+          ],
+          "sites": [
+            "3010683157",
+            "3013736415"
+          ],
+          "per_site": {
+            "3010683157": {
+              "inspections": 4,
+              "dates": [
+                "2014-04-01",
+                "2017-09-29",
+                "2023-05-17",
+                "2025-10-30"
+              ],
+              "observations": [
+                "FEI3010683157/2014-04-01/OBS3",
+                "FEI3010683157/2017-09-29/OBS2",
+                "FEI3010683157/2017-09-29/OBS1",
+                "FEI3010683157/2023-05-17/OBS3",
+                "FEI3010683157/2023-05-17/OBS1",
+                "FEI3010683157/2025-10-30/OBS3",
+                "FEI3010683157/2025-10-30/OBS1"
+              ]
+            },
+            "3013736415": {
+              "inspections": 5,
+              "dates": [
+                "2018-03-05",
+                "2019-11-19",
+                "2023-10-20",
+                "2024-12-20",
+                "2026-03-13"
+              ],
+              "observations": [
+                "FEI3013736415/2018-03-05/OBS4",
+                "FEI3013736415/2018-03-05/OBS3",
+                "FEI3013736415/2019-11-19/OBS1",
+                "FEI3013736415/2023-10-20/OBS6",
+                "FEI3013736415/2024-12-20/OBS7",
+                "FEI3013736415/2024-12-20/OBS6",
+                "FEI3013736415/2026-03-13/OBS1"
+              ]
+            }
+          },
+          "description": "Environmental Monitoring / 21 CFR 211.42(c)(10)(iv) at 2 sca sites \u2014 FEI 3010683157: 4 inspections (2014\u20132025); FEI 3013736415: 5 inspections (2018\u20132026)"
+        },
+        {
+          "rule_name": "cross_site_pattern",
+          "type": "cross_site_recurring",
+          "strength": "recurring",
+          "severity": "HIGH",
+          "parent": "sca",
+          "grouping_basis": "name_prefix",
+          "cited": "Aseptic Practice",
+          "labels": [
+            "Aseptic Practice"
+          ],
+          "themes": [
+            "Aseptic Practice"
+          ],
+          "regulations": [],
+          "sites": [
+            "3010683157",
+            "3013736415"
+          ],
+          "per_site": {
+            "3010683157": {
+              "inspections": 3,
+              "dates": [
+                "2014-04-01",
+                "2017-09-29",
+                "2025-10-30"
+              ],
+              "observations": [
+                "FEI3010683157/2014-04-01/OBS7",
+                "FEI3010683157/2017-09-29/OBS5",
+                "FEI3010683157/2017-09-29/OBS3",
+                "FEI3010683157/2025-10-30/OBS3",
+                "FEI3010683157/2025-10-30/OBS1"
+              ]
+            },
+            "3013736415": {
+              "inspections": 4,
+              "dates": [
+                "2018-03-05",
+                "2023-10-20",
+                "2024-12-20",
+                "2026-03-13"
+              ],
+              "observations": [
+                "FEI3013736415/2018-03-05/OBS2",
+                "FEI3013736415/2023-10-20/OBS5",
+                "FEI3013736415/2024-12-20/OBS6",
+                "FEI3013736415/2026-03-13/OBS1"
+              ]
+            }
+          },
+          "description": "Aseptic Practice at 2 sca sites \u2014 FEI 3010683157: 3 inspections (2014\u20132025); FEI 3013736415: 4 inspections (2018\u20132026)"
+        },
+        {
+          "rule_name": "cross_site_pattern",
+          "type": "cross_site_recurring",
+          "strength": "recurring",
+          "severity": "HIGH",
+          "parent": "sca",
+          "grouping_basis": "name_prefix",
+          "cited": "Cleaning and Disinfection",
+          "labels": [
+            "Cleaning and Disinfection",
+            "21 CFR 211.42(c)(10)(v)"
+          ],
+          "themes": [
+            "Cleaning and Disinfection"
+          ],
+          "regulations": [
+            "21 CFR 211.42(c)(10)(v)"
+          ],
+          "sites": [
+            "3010683157",
+            "3013736415"
+          ],
+          "per_site": {
+            "3010683157": {
+              "inspections": 3,
+              "dates": [
+                "2014-04-01",
+                "2017-09-29",
+                "2023-05-17"
+              ],
+              "observations": [
+                "FEI3010683157/2014-04-01/OBS6",
+                "FEI3010683157/2014-04-01/OBS1",
+                "FEI3010683157/2017-09-29/OBS5",
+                "FEI3010683157/2023-05-17/OBS4"
+              ]
+            },
+            "3013736415": {
+              "inspections": 4,
+              "dates": [
+                "2018-03-05",
+                "2023-10-20",
+                "2024-12-20",
+                "2026-03-13"
+              ],
+              "observations": [
+                "FEI3013736415/2018-03-05/OBS7",
+                "FEI3013736415/2023-10-20/OBS4",
+                "FEI3013736415/2024-12-20/OBS3",
+                "FEI3013736415/2026-03-13/OBS3"
+              ]
+            }
+          },
+          "description": "Cleaning and Disinfection / 21 CFR 211.42(c)(10)(v) at 2 sca sites \u2014 FEI 3010683157: 3 inspections (2014\u20132023); FEI 3013736415: 4 inspections (2018\u20132026)"
+        },
+        {
+          "rule_name": "cross_site_pattern",
+          "type": "cross_site_recurring",
+          "strength": "recurring",
+          "severity": "HIGH",
+          "parent": "sca",
+          "grouping_basis": "name_prefix",
+          "cited": "21 CFR 211.113(b)",
+          "labels": [
+            "21 CFR 211.113(b)"
+          ],
+          "themes": [],
+          "regulations": [
+            "21 CFR 211.113(b)"
+          ],
+          "sites": [
+            "3010683157",
+            "3013736415"
+          ],
+          "per_site": {
+            "3010683157": {
+              "inspections": 3,
+              "dates": [
+                "2014-04-01",
+                "2017-09-29",
+                "2025-10-30"
+              ],
+              "observations": [
+                "FEI3010683157/2014-04-01/OBS3",
+                "FEI3010683157/2017-09-29/OBS4",
+                "FEI3010683157/2025-10-30/OBS1"
+              ]
+            },
+            "3013736415": {
+              "inspections": 4,
+              "dates": [
+                "2018-03-05",
+                "2023-10-20",
+                "2024-12-20",
+                "2026-03-13"
+              ],
+              "observations": [
+                "FEI3013736415/2018-03-05/OBS2",
+                "FEI3013736415/2023-10-20/OBS5",
+                "FEI3013736415/2024-12-20/OBS6",
+                "FEI3013736415/2026-03-13/OBS1"
+              ]
+            }
+          },
+          "description": "21 CFR 211.113(b) at 2 sca sites \u2014 FEI 3010683157: 3 inspections (2014\u20132025); FEI 3013736415: 4 inspections (2018\u20132026)"
+        },
+        {
+          "rule_name": "cross_site_pattern",
+          "type": "cross_site_recurring",
+          "strength": "recurring",
+          "severity": "HIGH",
+          "parent": "sca",
+          "grouping_basis": "name_prefix",
+          "cited": "HVAC and Pressure Differentials",
+          "labels": [
+            "HVAC and Pressure Differentials"
+          ],
+          "themes": [
+            "HVAC and Pressure Differentials"
+          ],
+          "regulations": [],
+          "sites": [
+            "3010683157",
+            "3013736415"
+          ],
+          "per_site": {
+            "3010683157": {
+              "inspections": 4,
+              "dates": [
+                "2014-04-01",
+                "2017-09-29",
+                "2023-05-17",
+                "2025-10-30"
+              ],
+              "observations": [
+                "FEI3010683157/2014-04-01/OBS2",
+                "FEI3010683157/2017-09-29/OBS1",
+                "FEI3010683157/2017-09-29/OBS4",
+                "FEI3010683157/2023-05-17/OBS2",
+                "FEI3010683157/2025-10-30/OBS2"
+              ]
+            },
+            "3013736415": {
+              "inspections": 2,
+              "dates": [
+                "2018-03-05",
+                "2023-10-20"
+              ],
+              "observations": [
+                "FEI3013736415/2018-03-05/OBS4",
+                "FEI3013736415/2023-10-20/OBS5"
+              ]
+            }
+          },
+          "description": "HVAC and Pressure Differentials at 2 sca sites \u2014 FEI 3010683157: 4 inspections (2014\u20132025); FEI 3013736415: 2 inspections (2018\u20132023)"
+        },
+        {
+          "rule_name": "cross_site_pattern",
+          "type": "cross_site_recurring",
+          "strength": "recurring",
+          "severity": "HIGH",
+          "parent": "sca",
+          "grouping_basis": "name_prefix",
+          "cited": "Smoke Studies and Airflow",
+          "labels": [
+            "Smoke Studies and Airflow"
+          ],
+          "themes": [
+            "Smoke Studies and Airflow"
+          ],
+          "regulations": [],
+          "sites": [
+            "3010683157",
+            "3013736415"
+          ],
+          "per_site": {
+            "3010683157": {
+              "inspections": 3,
+              "dates": [
+                "2014-04-01",
+                "2023-05-17",
+                "2025-10-30"
+              ],
+              "observations": [
+                "FEI3010683157/2014-04-01/OBS3",
+                "FEI3010683157/2023-05-17/OBS2",
+                "FEI3010683157/2025-10-30/OBS2"
+              ]
+            },
+            "3013736415": {
+              "inspections": 3,
+              "dates": [
+                "2018-03-05",
+                "2023-10-20",
+                "2026-03-13"
+              ],
+              "observations": [
+                "FEI3013736415/2018-03-05/OBS2",
+                "FEI3013736415/2023-10-20/OBS5",
+                "FEI3013736415/2026-03-13/OBS1"
+              ]
+            }
+          },
+          "description": "Smoke Studies and Airflow at 2 sca sites \u2014 FEI 3010683157: 3 inspections (2014\u20132025); FEI 3013736415: 3 inspections (2018\u20132026)"
+        },
+        {
+          "rule_name": "cross_site_pattern",
+          "type": "cross_site_recurring",
+          "strength": "recurring",
+          "severity": "HIGH",
+          "parent": "sca",
+          "grouping_basis": "name_prefix",
+          "cited": "Release Testing",
+          "labels": [
+            "Release Testing",
+            "21 CFR 211.165(a)"
+          ],
+          "themes": [
+            "Release Testing"
+          ],
+          "regulations": [
+            "21 CFR 211.165(a)"
+          ],
+          "sites": [
+            "3010683157",
+            "3013736415"
+          ],
+          "per_site": {
+            "3010683157": {
+              "inspections": 3,
+              "dates": [
+                "2014-04-01",
+                "2019-11-07",
+                "2025-10-30"
+              ],
+              "observations": [
+                "FEI3010683157/2014-04-01/OBS5",
+                "FEI3010683157/2019-11-07/OBS4",
+                "FEI3010683157/2025-10-30/OBS4"
+              ]
+            },
+            "3013736415": {
+              "inspections": 2,
+              "dates": [
+                "2018-03-05",
+                "2019-11-19"
+              ],
+              "observations": [
+                "FEI3013736415/2018-03-05/OBS9",
+                "FEI3013736415/2018-03-05/OBS11",
+                "FEI3013736415/2019-11-19/OBS2"
+              ]
+            }
+          },
+          "description": "Release Testing / 21 CFR 211.165(a) at 2 sca sites \u2014 FEI 3010683157: 3 inspections (2014\u20132025); FEI 3013736415: 2 inspections (2018\u20132019)"
+        },
+        {
+          "rule_name": "cross_site_pattern",
+          "type": "cross_site_recurring",
+          "strength": "recurring",
+          "severity": "HIGH",
+          "parent": "sca",
+          "grouping_basis": "name_prefix",
+          "cited": "Equipment Qualification",
+          "labels": [
+            "Equipment Qualification",
+            "21 CFR 211.63"
+          ],
+          "themes": [
+            "Equipment Qualification"
+          ],
+          "regulations": [
+            "21 CFR 211.63"
+          ],
+          "sites": [
+            "3010683157",
+            "3013736415"
+          ],
+          "per_site": {
+            "3010683157": {
+              "inspections": 2,
+              "dates": [
+                "2014-04-01",
+                "2023-05-17"
+              ],
+              "observations": [
+                "FEI3010683157/2014-04-01/OBS2",
+                "FEI3010683157/2023-05-17/OBS4"
+              ]
+            },
+            "3013736415": {
+              "inspections": 3,
+              "dates": [
+                "2018-03-05",
+                "2023-10-20",
+                "2024-12-20"
+              ],
+              "observations": [
+                "FEI3013736415/2018-03-05/OBS6",
+                "FEI3013736415/2023-10-20/OBS7",
+                "FEI3013736415/2024-12-20/OBS4"
+              ]
+            }
+          },
+          "description": "Equipment Qualification / 21 CFR 211.63 at 2 sca sites \u2014 FEI 3010683157: 2 inspections (2014\u20132023); FEI 3013736415: 3 inspections (2018\u20132024)"
+        },
+        {
+          "rule_name": "cross_site_pattern",
+          "type": "cross_site_recurring",
+          "strength": "recurring",
+          "severity": "HIGH",
+          "parent": "sca",
+          "grouping_basis": "name_prefix",
+          "cited": "Sterility and Endotoxin Testing",
+          "labels": [
+            "Sterility and Endotoxin Testing"
+          ],
+          "themes": [
+            "Sterility and Endotoxin Testing"
+          ],
+          "regulations": [],
+          "sites": [
+            "3010683157",
+            "3013736415"
+          ],
+          "per_site": {
+            "3010683157": {
+              "inspections": 2,
+              "dates": [
+                "2014-04-01",
+                "2019-11-07"
+              ],
+              "observations": [
+                "FEI3010683157/2014-04-01/OBS4",
+                "FEI3010683157/2019-11-07/OBS1"
+              ]
+            },
+            "3013736415": {
+              "inspections": 3,
+              "dates": [
+                "2018-03-05",
+                "2019-11-19",
+                "2023-10-20"
+              ],
+              "observations": [
+                "FEI3013736415/2018-03-05/OBS5",
+                "FEI3013736415/2019-11-19/OBS2",
+                "FEI3013736415/2023-10-20/OBS3"
+              ]
+            }
+          },
+          "description": "Sterility and Endotoxin Testing at 2 sca sites \u2014 FEI 3010683157: 2 inspections (2014\u20132019); FEI 3013736415: 3 inspections (2018\u20132023)"
+        },
+        {
+          "rule_name": "cross_site_pattern",
+          "type": "cross_site_recurring",
+          "strength": "recurring",
+          "severity": "HIGH",
+          "parent": "sca",
+          "grouping_basis": "name_prefix",
+          "cited": "Labeling Control",
+          "labels": [
+            "Labeling Control",
+            "FD&C Act 503B(a)(10)(A)"
+          ],
+          "themes": [
+            "Labeling Control"
+          ],
+          "regulations": [
+            "FD&C Act 503B(a)(10)(A)"
+          ],
+          "sites": [
+            "3010683157",
+            "3013736415"
+          ],
+          "per_site": {
+            "3010683157": {
+              "inspections": 2,
+              "dates": [
+                "2014-04-01",
+                "2017-09-29"
+              ],
+              "observations": [
+                "FEI3010683157/2014-04-01/OBS8",
+                "FEI3010683157/2017-09-29/OBS6"
+              ]
+            },
+            "3013736415": {
+              "inspections": 2,
+              "dates": [
+                "2018-03-05",
+                "2023-10-20"
+              ],
+              "observations": [
+                "FEI3013736415/2018-03-05/OBS10",
+                "FEI3013736415/2023-10-20/OBS10"
+              ]
+            }
+          },
+          "description": "Labeling Control / FD&C Act 503B(a)(10)(A) at 2 sca sites \u2014 FEI 3010683157: 2 inspections (2014\u20132017); FEI 3013736415: 2 inspections (2018\u20132023)"
+        },
+        {
+          "rule_name": "cross_site_pattern",
+          "type": "cross_site_concurrent",
+          "strength": "concurrent",
+          "severity": "MEDIUM",
+          "parent": "sca",
+          "grouping_basis": "name_prefix",
+          "cited": "Written Procedures",
+          "labels": [
+            "Written Procedures"
+          ],
+          "themes": [
+            "Written Procedures"
+          ],
+          "regulations": [],
+          "sites": [
+            "3010683157",
+            "3013736415"
+          ],
+          "per_site": {
+            "3010683157": {
+              "inspections": 1,
+              "dates": [
+                "2025-10-30"
+              ],
+              "observations": [
+                "FEI3010683157/2025-10-30/OBS1"
+              ]
+            },
+            "3013736415": {
+              "inspections": 3,
+              "dates": [
+                "2018-03-05",
+                "2023-10-20",
+                "2024-12-20"
+              ],
+              "observations": [
+                "FEI3013736415/2018-03-05/OBS7",
+                "FEI3013736415/2018-03-05/OBS4",
+                "FEI3013736415/2018-03-05/OBS11",
+                "FEI3013736415/2023-10-20/OBS4",
+                "FEI3013736415/2023-10-20/OBS5",
+                "FEI3013736415/2023-10-20/OBS1",
+                "FEI3013736415/2024-12-20/OBS7",
+                "FEI3013736415/2024-12-20/OBS3"
+              ]
+            }
+          },
+          "description": "Written Procedures at 2 sca sites \u2014 FEI 3010683157: 1 inspection (2025); FEI 3013736415: 3 inspections (2018\u20132024)"
+        },
+        {
+          "rule_name": "cross_site_pattern",
+          "type": "cross_site_concurrent",
+          "strength": "concurrent",
+          "severity": "MEDIUM",
+          "parent": "sca",
+          "grouping_basis": "name_prefix",
+          "cited": "Batch Records",
+          "labels": [
+            "Batch Records"
+          ],
+          "themes": [
+            "Batch Records"
+          ],
+          "regulations": [],
+          "sites": [
+            "3010683157",
+            "3013736415"
+          ],
+          "per_site": {
+            "3010683157": {
+              "inspections": 1,
+              "dates": [
+                "2019-11-07"
+              ],
+              "observations": [
+                "FEI3010683157/2019-11-07/OBS4"
+              ]
+            },
+            "3013736415": {
+              "inspections": 3,
+              "dates": [
+                "2018-03-05",
+                "2023-10-20",
+                "2024-12-20"
+              ],
+              "observations": [
+                "FEI3013736415/2018-03-05/OBS10",
+                "FEI3013736415/2023-10-20/OBS2",
+                "FEI3013736415/2024-12-20/OBS5"
+              ]
+            }
+          },
+          "description": "Batch Records at 2 sca sites \u2014 FEI 3010683157: 1 inspection (2019); FEI 3013736415: 3 inspections (2018\u20132024)"
+        },
+        {
+          "rule_name": "cross_site_pattern",
+          "type": "cross_site_concurrent",
+          "strength": "concurrent",
+          "severity": "MEDIUM",
+          "parent": "sca",
+          "grouping_basis": "name_prefix",
+          "cited": "Contamination Control",
+          "labels": [
+            "Contamination Control"
+          ],
+          "themes": [
+            "Contamination Control"
+          ],
+          "regulations": [],
+          "sites": [
+            "3010683157",
+            "3013736415"
+          ],
+          "per_site": {
+            "3010683157": {
+              "inspections": 1,
+              "dates": [
+                "2025-10-30"
+              ],
+              "observations": [
+                "FEI3010683157/2025-10-30/OBS4"
+              ]
+            },
+            "3013736415": {
+              "inspections": 3,
+              "dates": [
+                "2018-03-05",
+                "2023-10-20",
+                "2024-12-20"
+              ],
+              "observations": [
+                "FEI3013736415/2018-03-05/OBS2",
+                "FEI3013736415/2023-10-20/OBS7",
+                "FEI3013736415/2024-12-20/OBS3"
+              ]
+            }
+          },
+          "description": "Contamination Control at 2 sca sites \u2014 FEI 3010683157: 1 inspection (2025); FEI 3013736415: 3 inspections (2018\u20132024)"
+        },
+        {
+          "rule_name": "cross_site_pattern",
+          "type": "cross_site_concurrent",
+          "strength": "concurrent",
+          "severity": "MEDIUM",
+          "parent": "sca",
+          "grouping_basis": "name_prefix",
+          "cited": "Method Validation",
+          "labels": [
+            "Method Validation",
+            "21 CFR 211.165(b)"
+          ],
+          "themes": [
+            "Method Validation"
+          ],
+          "regulations": [
+            "21 CFR 211.165(b)"
+          ],
+          "sites": [
+            "3010683157",
+            "3013736415"
+          ],
+          "per_site": {
+            "3010683157": {
+              "inspections": 1,
+              "dates": [
+                "2019-11-07"
+              ],
+              "observations": [
+                "FEI3010683157/2019-11-07/OBS1"
+              ]
+            },
+            "3013736415": {
+              "inspections": 2,
+              "dates": [
+                "2018-03-05",
+                "2019-11-19"
+              ],
+              "observations": [
+                "FEI3013736415/2018-03-05/OBS1",
+                "FEI3013736415/2019-11-19/OBS2"
+              ]
+            }
+          },
+          "description": "Method Validation / 21 CFR 211.165(b) at 2 sca sites \u2014 FEI 3010683157: 1 inspection (2019); FEI 3013736415: 2 inspections (2018\u20132019)"
+        },
+        {
+          "rule_name": "cross_site_pattern",
+          "type": "cross_site_isolated",
+          "strength": "isolated",
+          "severity": "LOW",
+          "parent": "sca",
+          "grouping_basis": "name_prefix",
+          "cited": "Component Testing",
+          "labels": [
+            "Component Testing"
+          ],
+          "themes": [
+            "Component Testing"
+          ],
+          "regulations": [],
+          "sites": [
+            "3010683157",
+            "3013736415"
+          ],
+          "per_site": {
+            "3010683157": {
+              "inspections": 1,
+              "dates": [
+                "2025-10-30"
+              ],
+              "observations": [
+                "FEI3010683157/2025-10-30/OBS4"
+              ]
+            },
+            "3013736415": {
+              "inspections": 1,
+              "dates": [
+                "2018-03-05"
+              ],
+              "observations": [
+                "FEI3013736415/2018-03-05/OBS6",
+                "FEI3013736415/2018-03-05/OBS5"
+              ]
+            }
+          },
+          "description": "Component Testing at 2 sca sites \u2014 FEI 3010683157: 1 inspection (2025); FEI 3013736415: 1 inspection (2018)"
+        },
+        {
+          "rule_name": "cross_site_pattern",
+          "type": "cross_site_isolated",
+          "strength": "isolated",
+          "severity": "LOW",
+          "parent": "sca",
+          "grouping_basis": "name_prefix",
+          "cited": "21 CFR 211.68(b)",
+          "labels": [
+            "21 CFR 211.68(b)",
+            "Computerized Systems",
+            "Data Integrity"
+          ],
+          "themes": [
+            "Computerized Systems",
+            "Data Integrity"
+          ],
+          "regulations": [
+            "21 CFR 211.68(b)"
+          ],
+          "sites": [
+            "3010683157",
+            "3013736415"
+          ],
+          "per_site": {
+            "3010683157": {
+              "inspections": 1,
+              "dates": [
+                "2019-11-07"
+              ],
+              "observations": [
+                "FEI3010683157/2019-11-07/OBS3"
+              ]
+            },
+            "3013736415": {
+              "inspections": 1,
+              "dates": [
+                "2023-10-20"
+              ],
+              "observations": [
+                "FEI3013736415/2023-10-20/OBS9"
+              ]
+            }
+          },
+          "description": "21 CFR 211.68(b) / Computerized Systems / Data Integrity at 2 sca sites \u2014 FEI 3010683157: 1 inspection (2019); FEI 3013736415: 1 inspection (2023)"
+        },
+        {
+          "rule_name": "cross_site_pattern",
+          "type": "cross_site_isolated",
+          "strength": "isolated",
+          "severity": "LOW",
+          "parent": "sca",
+          "grouping_basis": "name_prefix",
+          "cited": "Facility Maintenance",
+          "labels": [
+            "Facility Maintenance"
+          ],
+          "themes": [
+            "Facility Maintenance"
+          ],
+          "regulations": [],
+          "sites": [
+            "3010683157",
+            "3013736415"
+          ],
+          "per_site": {
+            "3010683157": {
+              "inspections": 1,
+              "dates": [
+                "2023-05-17"
+              ],
+              "observations": [
+                "FEI3010683157/2023-05-17/OBS4"
+              ]
+            },
+            "3013736415": {
+              "inspections": 1,
+              "dates": [
+                "2018-03-05"
+              ],
+              "observations": [
+                "FEI3013736415/2018-03-05/OBS8"
+              ]
+            }
+          },
+          "description": "Facility Maintenance at 2 sca sites \u2014 FEI 3010683157: 1 inspection (2023); FEI 3013736415: 1 inspection (2018)"
+        }
+      ],
+      "hedged_findings": []
+    }
+  },
+  "generator": "label_epistemic"
+}
