@@ -1,0 +1,16 @@
+{
+  "status": "ok",
+  "documents_validated": 4,
+  "errors": 0,
+  "warnings": 1,
+  "issues": [
+    {
+      "document_id": "483_fei3002806419_2024_08_27_baxter_oncology_gmbh_189489",
+      "check": "observation_count",
+      "level": "warning",
+      "entity": null,
+      "message": "6 OBSERVATION entities but only 5 markers found (OCR may have garbled a marker; check by hand)"
+    }
+  ],
+  "read_errors": []
+}

@@ -1,0 +1,2613 @@
+{
+  "document_id": "483_fei3013736415_2023_10_20_sca_pharmaceuticals_llc_174927",
+  "document_path": "",
+  "chunks_processed": 1,
+  "entities": [
+    {
+      "name": "SCA Pharmaceuticals (FEI 3013736415)",
+      "entity_type": "ESTABLISHMENT",
+      "attributes": {
+        "fei": "3013736415",
+        "firm_name_printed": "SCA Pharmaceuticals, LLC",
+        "address": "755 Rainbow Rd Ste B",
+        "city": "Windsor",
+        "state": "CT",
+        "zip": "06095-1024",
+        "country": "USA",
+        "establishment_type": "Outsourcing Facility"
+      },
+      "confidence": 0.98,
+      "context": "SCA Pharmaceuticals, LLC 755 Rainbow Rd Ste B"
+    },
+    {
+      "name": "FEI3013736415/2023-09-18..2023-10-20",
+      "entity_type": "INSPECTION",
+      "attributes": {
+        "start_date": "2023-09-18",
+        "end_date": "2023-10-20",
+        "issue_date": "2023-10-20",
+        "district": "Stoneham, MA",
+        "record_type": "483",
+        "record_date": "2023-10-20",
+        "observation_count": 10
+      },
+      "confidence": 0.97,
+      "context": "9/18/2023-10/20/2023*"
+    },
+    {
+      "name": "Jonah Ufferfilge",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "investigator",
+        "title": "Investigator",
+        "name_printed": "Jonah S Ufferfilge"
+      },
+      "confidence": 0.96,
+      "context": "Jonah S Ufferfilge, Investigator"
+    },
+    {
+      "name": "John Mistler",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "investigator",
+        "title": "Investigator",
+        "name_printed": "John P Mistler"
+      },
+      "confidence": 0.96,
+      "context": "John P Mistler, Investigator"
+    },
+    {
+      "name": "Scott Luce",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_official",
+        "title": "Chief Executive Officer",
+        "name_printed": "Scott P. Luce"
+      },
+      "confidence": 0.96,
+      "context": "Scott P. Luce, Chief Executive Officer"
+    },
+    {
+      "name": "Hydromorphone Hydrochloride 1 mg/mL in 0.9% Sodium Chloride 30 mL fill 35 mL plungerless syringe",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "hydromorphone hydrochloride",
+        "strength": "1 mg/mL",
+        "dosage_form": "30 mL fill 35 mL plungerless syringe",
+        "product_type": "drug",
+        "name_printed": "Hydromorphone HCL 1mg/mL in 0.9% Sodium Chloride 30mL fill 35mL Plungerless Syringe"
+      },
+      "confidence": 0.92,
+      "context": "Hydromorphone HCL 1mg/mL in 0.9% Sodium Chloride 30mL fill 35mL Plungerless Syringe"
+    },
+    {
+      "name": "Hydromorphone Hydrochloride 0.2 mg/mL in 0.9% Sodium Chloride 30 mL fill 35 mL plungerless syringe",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "hydromorphone hydrochloride",
+        "strength": "0.2 mg/mL",
+        "dosage_form": "30 mL fill 35 mL plungerless syringe",
+        "product_type": "drug",
+        "name_printed": "Hydromorphone HCL 0.2 mg/mL in 0.9% Sodium Chloride 30mL fill 35mL Plungerless Syringe"
+      },
+      "confidence": 0.92,
+      "context": "Hydromorphone HCL 0.2 mg/mL in 0.9% Sodium Chloride 30mL fill 35mL"
+    },
+    {
+      "name": "Hydromorphone Hydrochloride 0.2 mg/mL in 0.9% Sodium Chloride 50 mL fill syringe",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "hydromorphone hydrochloride",
+        "strength": "0.2 mg/mL",
+        "dosage_form": "50 mL fill syringe",
+        "product_type": "drug",
+        "name_printed": "Hydromorphone HCl 0.2 mg/mL in 0.9% Sodium Chloride 50 mL fill Syringe (10 mg/50 mL)"
+      },
+      "confidence": 0.92,
+      "context": "12230488 Hydromorphone 8/21/23 188 183 Fail"
+    },
+    {
+      "name": "Labetalol 5 mg/mL 4 mL fill syringe",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "labetalol",
+        "strength": "5 mg/mL",
+        "dosage_form": "4 mL fill syringe",
+        "product_type": "drug",
+        "name_printed": "Labetalol 5 mg/mL 4 mL fill Syringe (20 mg/4 mL)"
+      },
+      "confidence": 0.92,
+      "context": "12230481 Labetalol 5 7/26/23 1,295 1,231 Fail"
+    },
+    {
+      "name": "Fentanyl 50 mcg/mL 50 mL bag",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "fentanyl",
+        "strength": "50 mcg/mL",
+        "dosage_form": "50 mL bag",
+        "product_type": "drug",
+        "name_printed": "Fentanyl 50mcg/mL 50mL bag"
+      },
+      "confidence": 0.92,
+      "context": "Fentanyl 50mcg/mL 50mL bag, Lot number 1223048351"
+    },
+    {
+      "name": "Midazolam Hydrochloride 1 mg/mL in 0.9% Sodium Chloride 100 mL bag",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "midazolam hydrochloride",
+        "strength": "1 mg/mL",
+        "dosage_form": "100 mL bag",
+        "product_type": "drug",
+        "name_printed": "Midazolam HCl 1 mg/mL in 0.9% Sodium Chloride 100 mL Bag (100 mg/100 mL)"
+      },
+      "confidence": 0.92,
+      "context": "12230488 Midazolam HCl 1 8/21/23"
+    },
+    {
+      "name": "Fentanyl 10 mcg/mL in 0.9% Sodium Chloride 50 mL fill syringe",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "fentanyl",
+        "strength": "10 mcg/mL",
+        "dosage_form": "50 mL fill syringe",
+        "product_type": "drug",
+        "name_printed": "Fentanyl 10 mcg/mL in 0.9% Sodium Chloride 50 mL fill Syringe (500 mcg/50 mL)"
+      },
+      "confidence": 0.92,
+      "context": "12230489 Fentanyl 10 8/28/23"
+    },
+    {
+      "name": "Norepinephrine 4 mg in 0.9% Sodium Chloride 250 mL bag",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "norepinephrine bitartrate",
+        "strength": "4 mg/250 mL",
+        "dosage_form": "250 mL bag",
+        "product_type": "drug",
+        "name_printed": "Norepinephrine 4 mg contains sulfites in 0.9% Sodium Chloride 250 mL Bag (16 mcg/mL)"
+      },
+      "confidence": 0.92,
+      "context": "Norepinephrine 4 mg in 0.9% Sodium Chloride 250 mL bag"
+    },
+    {
+      "name": "Norepinephrine 16 mg in 0.9% Sodium Chloride 250 mL bag",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "norepinephrine",
+        "strength": "16 mg/250 mL",
+        "dosage_form": "250 mL bag",
+        "product_type": "drug",
+        "name_printed": "Norepinephrine 16 mg contains sulfites in 0.9% Sodium Chloride 250 mL Bag (64 mcg/mL)"
+      },
+      "confidence": 0.92,
+      "context": "1223048904 F078540 Norepinephrine 16 mg contains sulfites in"
+    },
+    {
+      "name": "Phenylephrine Hydrochloride 40 mcg/mL in 0.9% Sodium Chloride 10 mL fill 12 mL syringe",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "phenylephrine hydrochloride",
+        "strength": "40 mcg/mL",
+        "dosage_form": "10 mL fill 12 mL syringe",
+        "product_type": "drug",
+        "name_printed": "Phenylephrine HCl 40 mcg/mL in 0.9per Sodium Chloride 10 mL fill 12 mL Syringe 400 mcg 10 mL"
+      },
+      "confidence": 0.92,
+      "context": "lot# 1223048877 (Phenylephrine HCl 40 mcg/mL"
+    },
+    {
+      "name": "Fentanyl 20 mcg/mL in 0.9% Sodium Chloride 100 mL bag",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "fentanyl",
+        "strength": "20 mcg/mL",
+        "dosage_form": "100 mL bag",
+        "product_type": "drug",
+        "name_printed": "Fentanyl 20mcg/mL in 0.9% Sodium Chloride 100mL Bags"
+      },
+      "confidence": 0.92,
+      "context": "lot 1223049390 Fentanyl 20mcg/mL in 0.9% Sodium Chloride 100mL Bags"
+    },
+    {
+      "name": "Fentanyl 2 mcg/mL and Ropivacaine Hydrochloride 0.2% in 0.9% Sodium Chloride 100 mL bag",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "fentanyl; ropivacaine hydrochloride",
+        "strength": "2 mcg/mL; 0.2%",
+        "dosage_form": "100 mL bag",
+        "product_type": "drug",
+        "name_printed": "Fentanyl 2 mcg/mL and Ropivacaine HCl 0.2% in 0.9% Sodium Chloride 100 mL Bag"
+      },
+      "confidence": 0.92,
+      "context": "lot# 1223046077 (Fentanyl 2 mcg/mL and Ropivacaine HCl 0.2% in 0.9% Sodium Chloride 100 mL Bag)"
+    },
+    {
+      "name": "Phenylephrine Hydrochloride 100 mcg/mL in 0.9% Sodium Chloride 10 mL fill 12 mL syringe",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "phenylephrine hydrochloride",
+        "strength": "100 mcg/mL",
+        "dosage_form": "10 mL fill 12 mL syringe",
+        "product_type": "drug",
+        "name_printed": "Phenylephrine HCl 100mcg/mL in 0.9% Sodium Chloride 10 mL fill 12 mL Syringe"
+      },
+      "confidence": 0.92,
+      "context": "lot# 1221027041 (Phenylephrine HCl 100mcg/mL in 0.9% Sodium Chloride 10 mL fill 12 mL Syringe)"
+    },
+    {
+      "name": "Fentanyl 100 mcg/2 mL",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "fentanyl citrate",
+        "strength": "100 mcg/2 mL",
+        "product_type": "drug",
+        "name_printed": "Fentanyl 100 mcg/2 mL"
+      },
+      "confidence": 0.92,
+      "context": "A.Fentanyl 100 mcg/2 mL."
+    },
+    {
+      "name": "Ketamine 100 mg/10 mL",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "ketamine hydrochloride",
+        "strength": "100 mg/10 mL",
+        "product_type": "drug",
+        "name_printed": "Ketamine 100 mg/10 mL"
+      },
+      "confidence": 0.92,
+      "context": "C.Ketamine 100 mg/10 mL does not include the full name Ketamine HCL (Hydrochloride)."
+    },
+    {
+      "name": "FEI3013736415/2023-10-20/OBS1",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "1",
+        "headline": "There is no quality control unit",
+        "evidence_summary": "Visual inspection SOP ILP-001-W does not require investigation or particulate identification after 100% visual inspection failures; ~783 of ~3663 batches failed 100% inspection in 6 months and were released on passing AQL without investigation (examples charted); AQL is performed by Production, not Quality.",
+        "sub_items": "A, B, C (a, b)",
+        "repeat_flag": false,
+        "record_type": "483",
+        "redacted": false,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "OBSERVATION 1 There is no quality control unit."
+    },
+    {
+      "name": "There is no quality control unit",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "There is no quality control unit."
+      },
+      "confidence": 0.93,
+      "context": "There is no quality control unit."
+    },
+    {
+      "name": "21 CFR 211.22(a)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.8,
+      "context": "There is no quality control unit."
+    },
+    {
+      "name": "Quality System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.95,
+      "context": "There is no quality control unit."
+    },
+    {
+      "name": "Quality Unit Oversight",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "There is no quality control unit."
+    },
+    {
+      "name": "Investigations and OOS",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "There is no quality control unit."
+    },
+    {
+      "name": "Written Procedures",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "There is no quality control unit."
+    },
+    {
+      "name": "Lot 1223048045",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.93,
+      "context": "12230480 Hydromorphone 7/20/23"
+    },
+    {
+      "name": "Lot 1223048117",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.93,
+      "context": "12230481 Hydromorphone 7/24/23"
+    },
+    {
+      "name": "Lot 1223048170",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.93,
+      "context": "12230481 Labetalol 5 7/26/23"
+    },
+    {
+      "name": "Lot 1223048351",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.93,
+      "context": "12230483 Fentanyl 50 8/2/23"
+    },
+    {
+      "name": "Lot 1223048461",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.93,
+      "context": "12230484 Hydromorphone 8/7/23"
+    },
+    {
+      "name": "Lot 1223048694",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.93,
+      "context": "12230486 Hydromorphone 8/18/23"
+    },
+    {
+      "name": "Lot 1223048807",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.93,
+      "context": "12230488 Midazolam HCl 1 8/21/23"
+    },
+    {
+      "name": "Lot 1223048801",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.93,
+      "context": "12230488 Hydromorphone 8/21/23"
+    },
+    {
+      "name": "Lot 1223048865",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.93,
+      "context": "12230488 Hydromorphone 8/23/23"
+    },
+    {
+      "name": "Lot 1223048963",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.93,
+      "context": "12230489 Hydromorphone 8/25/23"
+    },
+    {
+      "name": "Lot 1223048959",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.93,
+      "context": "12230489 Fentanyl 10 8/28/23"
+    },
+    {
+      "name": "Lot 1223049009",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.93,
+      "context": "12230490 Fentanyl 10 8/29/23"
+    },
+    {
+      "name": "Lot 1223049559",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.93,
+      "context": "12230495 Hydromorphone 9/21/23"
+    },
+    {
+      "name": "Visual inspection procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "ILP-001-W"
+      },
+      "confidence": 0.92,
+      "context": "The firm\u2019s visual inspection process governed by SOP ILP-001-W \u201cProduct Inspection and Defect Classification\u201d effective 2/22/2023 is deficient"
+    },
+    {
+      "name": "Deviation report",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "DEV-2023-0343, DEV-2023-0350, DEV-2023-0353, DEV-2023-0404, DEV-2023-0449, DEV-2023-0431, DEV-2023-0446, DEV-2023-0435, DEV-2023-0525"
+      },
+      "confidence": 0.85,
+      "context": "Reason Deviation #"
+    },
+    {
+      "name": "Investigation procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "The firm\u2019s investigation process is deficient in that the firm does not require identification of particulates found during the visual inspection process."
+    },
+    {
+      "name": "FEI3013736415/2023-10-20/OBS2",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "2",
+        "headline": "Actual yield and percentages of theoretical yield are not determined at the conclusion of each appropriate phase of manufacturing of the drug product",
+        "evidence_summary": "Visual inspection % yield is not calculated or established in the batch record; batches with ~70%, ~86% and ~74% post-inspection yields were compounded and released.",
+        "sub_items": "A, B, C",
+        "repeat_flag": false,
+        "record_type": "483",
+        "redacted": false,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "OBSERVATION 2 Actual yield and percentages of theoretical yield are not determined at the conclusion of each appropriate phase of manufacturing of the drug product."
+    },
+    {
+      "name": "Actual yield and percentages of theoretical yield are not determined at the conclusion of each appropriate phase of manufacturing of the drug product",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Actual yield and percentages of theoretical yield are not determined at the conclusion of each appropriate phase of manufacturing of the drug product."
+      },
+      "confidence": 0.96,
+      "context": "Actual yield and percentages of theoretical yield are not determined at the conclusion of each appropriate phase of manufacturing of the drug product."
+    },
+    {
+      "name": "21 CFR 211.103",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.86,
+      "context": "Actual yield and percentages of theoretical yield are not determined at the conclusion of each appropriate phase of manufacturing of the drug product."
+    },
+    {
+      "name": "Production System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.95,
+      "context": "Actual yield and percentages of theoretical yield are not determined at the conclusion of each appropriate phase of manufacturing of the drug product."
+    },
+    {
+      "name": "Batch Records",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Actual yield and percentages of theoretical yield are not determined at the conclusion of each appropriate phase of manufacturing of the drug product."
+    },
+    {
+      "name": "Process Validation",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Actual yield and percentages of theoretical yield are not determined at the conclusion of each appropriate phase of manufacturing of the drug product."
+    },
+    {
+      "name": "Batch production record",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "The visual inspection % yield is not calculated or established in the batch record"
+    },
+    {
+      "name": "FEI3013736415/2023-10-20/OBS3",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "3",
+        "headline": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed",
+        "evidence_summary": "SOP TM 008 allows release after a USP <788> light-obscuration failure and microscopic pass without investigation (~38 instances, released norepinephrine lots); 29 sterility OOS (ScanRDI) not adequately investigated for spore-formers, incl. OOS-2023-0069 on lot 1223048877 with short sporicide contact times; foreign material in supplier syringe tray packs not adequately assessed; CAPA-2022-0034 action not implemented while ~480 lots failed 100% inspection.",
+        "sub_items": "A, B, C, D",
+        "repeat_flag": false,
+        "record_type": "483",
+        "redacted": false,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "OBSERVATION 3 There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed."
+    },
+    {
+      "name": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed."
+      },
+      "confidence": 0.96,
+      "context": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed."
+    },
+    {
+      "name": "21 CFR 211.192",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.87,
+      "context": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed."
+    },
+    {
+      "name": "CAPA Effectiveness",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed."
+    },
+    {
+      "name": "Sterility and Endotoxin Testing",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed."
+    },
+    {
+      "name": "Lot 1223048899",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.93,
+      "context": "1223048899 F078140 Norepinephrine 4 mg contains sulfites in"
+    },
+    {
+      "name": "Lot 1223048904",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.93,
+      "context": "1223048904 F078540 Norepinephrine 16 mg contains sulfites in"
+    },
+    {
+      "name": "Lot 1223043932",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.93,
+      "context": "1223043932 F078140 Norepinephrine 4 mg contains sulfites in"
+    },
+    {
+      "name": "Lot 1223048877",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.93,
+      "context": "identified circular spore like structures in lot# 1223048877 (Phenylephrine HCl 40 mcg/mL"
+    },
+    {
+      "name": "Material transfer tote",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "kind": "equipment"
+      },
+      "confidence": 0.8,
+      "context": "sporicidal disinfectant contact times for the 10 totes associated with lot 1223048877 were observed to be as low as 63 seconds"
+    },
+    {
+      "name": "Particulate matter test method",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "TM 008"
+      },
+      "confidence": 0.9,
+      "context": "Your SOP TM 008 \u201cUSP <788> Particulate Matter\u201d is deficient"
+    },
+    {
+      "name": "Sterility test",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "BioM\u00e9rieux ScanRDI"
+      },
+      "confidence": 0.85,
+      "context": "rapid scan method (BioM\u00e9rieux ScanRDI)"
+    },
+    {
+      "name": "Out-of-specification investigation",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "OOS-2023-0069"
+      },
+      "confidence": 0.9,
+      "context": "Out of Specification (OOS-2023-0069) initiated on or about 29-Aug-2023"
+    },
+    {
+      "name": "Video surveillance recording",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "Avigilon"
+      },
+      "confidence": 0.8,
+      "context": "On 26-SEP-2023 via the firm\u2019s Avigilon video recordings"
+    },
+    {
+      "name": "CAPA",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "CAPA-2023-0017, CAPA-2022-0034"
+      },
+      "confidence": 0.9,
+      "context": "the firm opened CAPA-2023-0017 in response to a lack of standardized material sanitization"
+    },
+    {
+      "name": "Media fill",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "the firm opened DEV-2023-0525 as a result of a failed media fill"
+    },
+    {
+      "name": "Foreign material documentation form",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "QA-01401"
+      },
+      "confidence": 0.85,
+      "context": "via Form QA-01401, Foreign Material Documentation forms"
+    },
+    {
+      "name": "FEI3013736415/2023-10-20/OBS4",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "4",
+        "headline": "Written procedures are not established and followed for the cleaning and maintenance of equipment, including utensils, used in the manufacture, processing, packing or holding of a drug product",
+        "evidence_summary": "No procedure for preparing Spor-Klenz wipes (undefined amounts); totes moved into the ISO-7 suite wiped with IPA before the 5-minute Spor-Klenz contact time (as low as 63 seconds for lot 1223048877); grates covering the HEPA filters of the 15 ISO-5 hoods never sporicidally cleaned, no risk assessment.",
+        "sub_items": "A, B, C",
+        "repeat_flag": false,
+        "record_type": "483",
+        "redacted": false,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "OBSERVATION 4 Written procedures are not established and followed for the cleaning and maintenance of equipment,"
+    },
+    {
+      "name": "Written procedures are not established and followed for the cleaning and maintenance of equipment, including utensils, used in the manufacture, processing, packing or holding of a drug product",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Written procedures are not established and followed for the cleaning and maintenance of equipment, including utensils, used in the manufacture, processing, packing or holding of a drug product."
+      },
+      "confidence": 0.96,
+      "context": "Written procedures are not established and followed for the cleaning and maintenance of equipment, including utensils, used in the manufacture, processing, packing or holding of a drug product."
+    },
+    {
+      "name": "21 CFR 211.67(b)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.87,
+      "context": "Written procedures are not established and followed for the cleaning and maintenance of equipment, including utensils, used in the manufacture, processing, packing or holding of a drug product."
+    },
+    {
+      "name": "Facilities and Equipment System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.95,
+      "context": "Written procedures are not established and followed for the cleaning and maintenance of equipment, including utensils, used in the manufacture, processing, packing or holding of a drug product."
+    },
+    {
+      "name": "Cleaning and Disinfection",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Written procedures are not established and followed for the cleaning and maintenance of equipment, including utensils, used in the manufacture, processing, packing or holding of a drug product."
+    },
+    {
+      "name": "ISO 5 laminar airflow workstation",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "kind": "equipment"
+      },
+      "confidence": 0.9,
+      "context": "cleanroom equipment such as the firm\u2019s ISO-5 Horizontal Laminar Flow Hoods"
+    },
+    {
+      "name": "ISO 7 cleanroom",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "room": "1102, 1104, 1107, 1110"
+      },
+      "confidence": 0.85,
+      "context": "to the ISO-7 compounding suite (rooms 1102, 1104, 1107, & 1110)"
+    },
+    {
+      "name": "HEPA filter",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "kind": "equipment"
+      },
+      "confidence": 0.88,
+      "context": "the firm does not perform periodic sporicidal cleanings of the grate covering the HEPA filter for any of the hoods"
+    },
+    {
+      "name": "Disinfectant wipe preparation procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "missing": true
+      },
+      "confidence": 0.88,
+      "context": "There are no established procedures for preparing Spor-Klenz wipes"
+    },
+    {
+      "name": "Risk assessment",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "missing": true
+      },
+      "confidence": 0.8,
+      "context": "The firm has not performed a risk assessment for this practice."
+    },
+    {
+      "name": "FEI3013736415/2023-10-20/OBS5",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "5",
+        "headline": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not written",
+        "evidence_summary": "On 18-Sep-2023 during production of Fentanyl lot 1223049390 an Aseptic Assistant touched totes, a chair, pumps, gowning, a table with non-sterile items and the batch record, then reached into the ISO-5 hood without sanitizing or changing gloves (contrary to SOP COM-001-W); HVAC return vents beside the hoods were obstructed (contrary to SOP SAN-002-W).",
+        "sub_items": "A, B",
+        "repeat_flag": false,
+        "record_type": "483",
+        "redacted": false,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "OBSERVATION 5 Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not written."
+    },
+    {
+      "name": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not written",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not written."
+      },
+      "confidence": 0.95,
+      "context": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not written."
+    },
+    {
+      "name": "21 CFR 211.113(b)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.85,
+      "context": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not written."
+    },
+    {
+      "name": "Aseptic Practice",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not written."
+    },
+    {
+      "name": "HVAC and Pressure Differentials",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not written."
+    },
+    {
+      "name": "Lot 1223049390",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.93,
+      "context": "during production of lot 1223049390 Fentanyl 20mcg/mL in 0.9% Sodium Chloride 100mL Bags in bay CT0120"
+    },
+    {
+      "name": "HVAC return vent",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "kind": "equipment"
+      },
+      "confidence": 0.85,
+      "context": "air return vents for the firm\u2019s HVAC system, located in half walls separating the firm\u2019s ISO-5 hoods, were observed to be obstructed"
+    },
+    {
+      "name": "Aseptic technique procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "COM-001-W"
+      },
+      "confidence": 0.88,
+      "context": "The firm\u2019s SOP (COM-001-W) requires operators to don new sterile gloves or sanitize gloves with 70% IPA"
+    },
+    {
+      "name": "Cleanroom material staging procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "SAN-002-W"
+      },
+      "confidence": 0.85,
+      "context": "The firm\u2019s SOP (SAN-002-W) requires materials or totes on carts to be stored in a manner that does not block airflow"
+    },
+    {
+      "name": "FEI3013736415/2023-10-20/OBS6",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "6",
+        "headline": "Aseptic processing areas are deficient regarding the system for monitoring environmental conditions",
+        "evidence_summary": "Aseptic Assistants' gloved fingertips never monitored and 30 sub-action-limit spore-former sleeve recoveries not investigated; 404 ISO-7 spore-former recoveries investigated only at >=10 CFU; active air sampler probe placed facing the HEPA filter without directionality studies; touched cleanroom items never sampled.",
+        "sub_items": "A, B, C, D, E",
+        "repeat_flag": false,
+        "record_type": "483",
+        "redacted": false,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "OBSERVATION 6 Aseptic processing areas are deficient regarding the system for monitoring environmental conditions."
+    },
+    {
+      "name": "Aseptic processing areas are deficient regarding the system for monitoring environmental conditions",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Aseptic processing areas are deficient regarding the system for monitoring environmental conditions."
+      },
+      "confidence": 0.96,
+      "context": "Aseptic processing areas are deficient regarding the system for monitoring environmental conditions."
+    },
+    {
+      "name": "21 CFR 211.42(c)(10)(iv)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.87,
+      "context": "Aseptic processing areas are deficient regarding the system for monitoring environmental conditions."
+    },
+    {
+      "name": "Environmental Monitoring",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Aseptic processing areas are deficient regarding the system for monitoring environmental conditions."
+    },
+    {
+      "name": "Active air sampler",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "kind": "equipment",
+        "model": "SAS Super 180"
+      },
+      "confidence": 0.9,
+      "context": "The firm performs viable active air monitoring during compounding via SAS Super 180 Portable Microbial Air Monitors"
+    },
+    {
+      "name": "Personnel monitoring program",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.88,
+      "context": "Personnel monitoring of gloved fingertips for Aseptic Assistants never occurs as part of the firm\u2019s routine personnel monitoring program"
+    },
+    {
+      "name": "Environmental monitoring program",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.88,
+      "context": "are never sampled as part of the firm\u2019s routine environmental monitoring program."
+    },
+    {
+      "name": "Airflow directionality study",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "missing": true
+      },
+      "confidence": 0.75,
+      "context": "The firm did not perform or provided directionality studies or scientific justification for this practice."
+    },
+    {
+      "name": "FEI3013736415/2023-10-20/OBS7",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "7",
+        "headline": "Equipment used in the manufacture, processing, packing or holding of drug products is not of appropriate design to facilitate operations for its intended use and cleaning and maintenance",
+        "evidence_summary": "Polypropylene transfer totes staged next to ISO-5 hoods had scratches and shedding UPC stickers; a July 2023 tote study found microbial recoveries after standard sanitization, 60% Bacillus (spore-former).",
+        "repeat_flag": false,
+        "record_type": "483",
+        "redacted": false,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "OBSERVATION 7 Equipment used in the manufacture, processing, packing or holding of drug products is not of"
+    },
+    {
+      "name": "Equipment used in the manufacture, processing, packing or holding of drug products is not of appropriate design to facilitate operations for its intended use and cleaning and maintenance",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Equipment used in the manufacture, processing, packing or holding of drug products is not of appropriate design to facilitate operations for its intended use and cleaning and maintenance."
+      },
+      "confidence": 0.96,
+      "context": "Equipment used in the manufacture, processing, packing or holding of drug products is not of appropriate design to facilitate operations for its intended use and cleaning and maintenance."
+    },
+    {
+      "name": "21 CFR 211.63",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.86,
+      "context": "Equipment used in the manufacture, processing, packing or holding of drug products is not of appropriate design to facilitate operations for its intended use and cleaning and maintenance."
+    },
+    {
+      "name": "Equipment Qualification",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Equipment used in the manufacture, processing, packing or holding of drug products is not of appropriate design to facilitate operations for its intended use and cleaning and maintenance."
+    },
+    {
+      "name": "Contamination Control",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Equipment used in the manufacture, processing, packing or holding of drug products is not of appropriate design to facilitate operations for its intended use and cleaning and maintenance."
+    },
+    {
+      "name": "Tote bioburden study",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "in July 2023, the firm performed a tote study to determine bioburden found on the totes."
+    },
+    {
+      "name": "FEI3013736415/2023-10-20/OBS8",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "8",
+        "headline": "Procedures describing the handling of written and oral complaints related to drug products are deficiently written or followed",
+        "evidence_summary": "Complaints of suspected super potency with patient adverse events (CUS-2023-0066/67/68 for fentanyl/ropivacaine lot 1223046077; CUS-2021-0051 for phenylephrine lot 1221027041) were closed as unconfirmed without testing returned product.",
+        "sub_items": "A, B",
+        "repeat_flag": false,
+        "record_type": "483",
+        "redacted": false,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "OBSERVATION 8 Procedures describing the handling of written and oral complaints related to drug products are deficiently written or followed."
+    },
+    {
+      "name": "Procedures describing the handling of written and oral complaints related to drug products are deficiently written or followed",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Procedures describing the handling of written and oral complaints related to drug products are deficiently written or followed."
+      },
+      "confidence": 0.96,
+      "context": "Procedures describing the handling of written and oral complaints related to drug products are deficiently written or followed."
+    },
+    {
+      "name": "21 CFR 211.198(a)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.86,
+      "context": "Procedures describing the handling of written and oral complaints related to drug products are deficiently written or followed."
+    },
+    {
+      "name": "Complaint Handling",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Procedures describing the handling of written and oral complaints related to drug products are deficiently written or followed."
+    },
+    {
+      "name": "Lot 1223046077",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.93,
+      "context": "following administration of lot# 1223046077 (Fentanyl 2 mcg/mL and Ropivacaine HCl 0.2% in 0.9% Sodium Chloride 100 mL Bag)"
+    },
+    {
+      "name": "Lot 1221027041",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.93,
+      "context": "following administration of lot# 1221027041 (Phenylephrine HCl 100mcg/mL in 0.9% Sodium Chloride 10 mL fill 12 mL Syringe)"
+    },
+    {
+      "name": "Complaint record",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "CUS-2023-0066, CUS-2023-0067, CUS-2023-0068, CUS-2021-0051"
+      },
+      "confidence": 0.9,
+      "context": "CUS-2023-0066, CUS-2023-0067, and CUS-2023-0068 were initiated on 25-Jul-23"
+    },
+    {
+      "name": "Adverse event report",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "AE-21-009-W, AE-21-010-W"
+      },
+      "confidence": 0.85,
+      "context": "CUS-2021-0051 (AE-21-009-W and AE-21-010-W) were initiated on 24-May-21"
+    },
+    {
+      "name": "FEI3013736415/2023-10-20/OBS9",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "9",
+        "headline": "Appropriate controls are not exercised over computers or related systems to assure that changes in master production and control records or other records are instituted only by authorized personnel",
+        "evidence_summary": "Partially completed and blank original GMP documents (laboratory, stability and sterility worksheets) were found in shred bins, contrary to SOP QA0001; MasterControl QMIS places no restriction on the number of copies printed.",
+        "sub_items": "A, B",
+        "repeat_flag": false,
+        "record_type": "483",
+        "redacted": false,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "OBSERVATION 9 Appropriate controls are not exercised over computers or related systems to assure that changes in"
+    },
+    {
+      "name": "Appropriate controls are not exercised over computers or related systems to assure that changes in master production and control records or other records are instituted only by authorized personnel",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Appropriate controls are not exercised over computers or related systems to assure that changes in master production and control records or other records are instituted only by authorized personnel."
+      },
+      "confidence": 0.96,
+      "context": "Appropriate controls are not exercised over computers or related systems to assure that changes in master production and control records or other records are instituted only by authorized personnel."
+    },
+    {
+      "name": "21 CFR 211.68(b)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.86,
+      "context": "Appropriate controls are not exercised over computers or related systems to assure that changes in master production and control records or other records are instituted only by authorized personnel."
+    },
+    {
+      "name": "Data Integrity",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Appropriate controls are not exercised over computers or related systems to assure that changes in master production and control records or other records are instituted only by authorized personnel."
+    },
+    {
+      "name": "Computerized Systems",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Appropriate controls are not exercised over computers or related systems to assure that changes in master production and control records or other records are instituted only by authorized personnel."
+    },
+    {
+      "name": "Good documentation practices procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "QA0001"
+      },
+      "confidence": 0.88,
+      "context": "The firm\u2019s procedure, SOP QA0001 \u2013 Good Documentation Practices, prohibits this practice."
+    },
+    {
+      "name": "MasterControl QMIS",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "The firm maintains GMP documents in MasterControl QMIS"
+    },
+    {
+      "name": "Laboratory worksheet",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "Partially completed original GMP documents including but not limited to laboratory sheets and stability study sheets were found in the firm\u2019s shred bins."
+    },
+    {
+      "name": "Stability study record",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "laboratory sheets and stability study sheets were found in the firm\u2019s shred bins"
+    },
+    {
+      "name": "Sterility test worksheet",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "sterility worksheets and additional laboratory worksheets were found in the firm\u2019s shred bins"
+    },
+    {
+      "name": "FEI3013736415/2023-10-20/OBS10",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "10",
+        "headline": "The labels of your outsourcing facility's drug products do not include information required by section 503B(a)(10)(A) of the Federal Food, Drug, and Cosmetic Act (FD&C Act)",
+        "evidence_summary": "Labels omit the salt from the established name (fentanyl citrate, norepinephrine bitartrate, ketamine hydrochloride).",
+        "sub_items": "A, B, C",
+        "repeat_flag": false,
+        "record_type": "483",
+        "redacted": false,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "OBSERVATION 10 The labels of your outsourcing facility's drug products do not include information required by section"
+    },
+    {
+      "name": "The labels of your outsourcing facility's drug products do not include information required by section 503B(a)(10)(A) of the Federal Food, Drug, and Cosmetic Act",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "The labels of your outsourcing facility's drug products do not include information required by section 503B(a)(10)(A) of the Federal Food, Drug, and Cosmetic Act (FD&C Act)."
+      },
+      "confidence": 0.92,
+      "context": "The labels of your outsourcing facility's drug products do not include information required by section 503B(a)(10)(A) of the Federal Food, Drug, and Cosmetic Act (FD&C Act)."
+    },
+    {
+      "name": "FD&C Act 503B(a)(10)(A)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "stated"
+      },
+      "confidence": 0.95,
+      "context": "do not include information required by section 503B(a)(10)(A) of the Federal Food, Drug, and Cosmetic Act (FD&C Act)."
+    },
+    {
+      "name": "Packaging and Labeling System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.95,
+      "context": "The labels of your outsourcing facility's drug products do not include information required by section 503B(a)(10)(A) of the Federal Food, Drug, and Cosmetic Act (FD&C Act)."
+    },
+    {
+      "name": "Labeling Control",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "The labels of your outsourcing facility's drug products do not include information required by section 503B(a)(10)(A) of the Federal Food, Drug, and Cosmetic Act (FD&C Act)."
+    },
+    {
+      "name": "Product label",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.88,
+      "context": "some of your drug product labels did not include the complete established name of the drug product"
+    }
+  ],
+  "relations": [
+    {
+      "relation_type": "HAS_INSPECTION",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "FEI3013736415/2023-09-18..2023-10-20",
+      "confidence": 0.98,
+      "evidence": "9/18/2023-10/20/2023*"
+    },
+    {
+      "relation_type": "INSPECTS",
+      "source_entity": "Jonah Ufferfilge",
+      "target_entity": "FEI3013736415/2023-09-18..2023-10-20",
+      "confidence": 0.96,
+      "evidence": "Jonah S Ufferfilge, Investigator"
+    },
+    {
+      "relation_type": "INSPECTS",
+      "source_entity": "John Mistler",
+      "target_entity": "FEI3013736415/2023-09-18..2023-10-20",
+      "confidence": 0.96,
+      "evidence": "John P Mistler, Investigator"
+    },
+    {
+      "relation_type": "RECEIVES_REPORT",
+      "source_entity": "Scott Luce",
+      "target_entity": "FEI3013736415/2023-09-18..2023-10-20",
+      "confidence": 0.96,
+      "evidence": "Scott P. Luce, Chief Executive Officer"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "Scott Luce",
+      "confidence": 0.93,
+      "evidence": "Scott P. Luce, Chief Executive Officer"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "Hydromorphone Hydrochloride 1 mg/mL in 0.9% Sodium Chloride 30 mL fill 35 mL plungerless syringe",
+      "confidence": 0.9,
+      "evidence": "Hydromorphone HCL 1mg/mL in 0.9% Sodium Chloride 30mL fill 35mL Plungerless Syringe"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "Hydromorphone Hydrochloride 0.2 mg/mL in 0.9% Sodium Chloride 30 mL fill 35 mL plungerless syringe",
+      "confidence": 0.9,
+      "evidence": "Hydromorphone HCL 0.2 mg/mL in 0.9% Sodium Chloride 30mL fill 35mL"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "Hydromorphone Hydrochloride 0.2 mg/mL in 0.9% Sodium Chloride 50 mL fill syringe",
+      "confidence": 0.9,
+      "evidence": "12230488 Hydromorphone 8/21/23 188 183 Fail"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "Labetalol 5 mg/mL 4 mL fill syringe",
+      "confidence": 0.9,
+      "evidence": "12230481 Labetalol 5 7/26/23 1,295 1,231 Fail"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "Fentanyl 50 mcg/mL 50 mL bag",
+      "confidence": 0.9,
+      "evidence": "Fentanyl 50mcg/mL 50mL bag, Lot number 1223048351"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "Midazolam Hydrochloride 1 mg/mL in 0.9% Sodium Chloride 100 mL bag",
+      "confidence": 0.9,
+      "evidence": "12230488 Midazolam HCl 1 8/21/23"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "Fentanyl 10 mcg/mL in 0.9% Sodium Chloride 50 mL fill syringe",
+      "confidence": 0.9,
+      "evidence": "12230489 Fentanyl 10 8/28/23"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "Norepinephrine 4 mg in 0.9% Sodium Chloride 250 mL bag",
+      "confidence": 0.9,
+      "evidence": "Norepinephrine 4 mg in 0.9% Sodium Chloride 250 mL bag"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "Norepinephrine 16 mg in 0.9% Sodium Chloride 250 mL bag",
+      "confidence": 0.9,
+      "evidence": "1223048904 F078540 Norepinephrine 16 mg contains sulfites in"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "Phenylephrine Hydrochloride 40 mcg/mL in 0.9% Sodium Chloride 10 mL fill 12 mL syringe",
+      "confidence": 0.9,
+      "evidence": "lot# 1223048877 (Phenylephrine HCl 40 mcg/mL"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "Fentanyl 20 mcg/mL in 0.9% Sodium Chloride 100 mL bag",
+      "confidence": 0.9,
+      "evidence": "lot 1223049390 Fentanyl 20mcg/mL in 0.9% Sodium Chloride 100mL Bags"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "Fentanyl 2 mcg/mL and Ropivacaine Hydrochloride 0.2% in 0.9% Sodium Chloride 100 mL bag",
+      "confidence": 0.9,
+      "evidence": "lot# 1223046077 (Fentanyl 2 mcg/mL and Ropivacaine HCl 0.2% in 0.9% Sodium Chloride 100 mL Bag)"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "Phenylephrine Hydrochloride 100 mcg/mL in 0.9% Sodium Chloride 10 mL fill 12 mL syringe",
+      "confidence": 0.9,
+      "evidence": "lot# 1221027041 (Phenylephrine HCl 100mcg/mL in 0.9% Sodium Chloride 10 mL fill 12 mL Syringe)"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "Fentanyl 100 mcg/2 mL",
+      "confidence": 0.9,
+      "evidence": "A.Fentanyl 100 mcg/2 mL."
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "Ketamine 100 mg/10 mL",
+      "confidence": 0.9,
+      "evidence": "C.Ketamine 100 mg/10 mL does not include the full name Ketamine HCL (Hydrochloride)."
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3013736415/2023-09-18..2023-10-20",
+      "target_entity": "FEI3013736415/2023-10-20/OBS1",
+      "confidence": 0.98,
+      "evidence": "OBSERVATION 1 There is no quality control unit."
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS1",
+      "target_entity": "There is no quality control unit",
+      "confidence": 0.93,
+      "evidence": "There is no quality control unit."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3013736415/2023-10-20/OBS1",
+      "target_entity": "21 CFR 211.22(a)",
+      "confidence": 0.8,
+      "evidence": "There is no quality control unit.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "There is no quality control unit",
+      "target_entity": "21 CFR 211.22(a)",
+      "confidence": 0.8,
+      "evidence": "There is no quality control unit."
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3013736415/2023-10-20/OBS1",
+      "target_entity": "Quality System",
+      "confidence": 0.82,
+      "evidence": "There is no quality control unit."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2023-10-20/OBS1",
+      "target_entity": "Quality Unit Oversight",
+      "confidence": 0.85,
+      "evidence": "There is no quality control unit."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2023-10-20/OBS1",
+      "target_entity": "Investigations and OOS",
+      "confidence": 0.75,
+      "evidence": "There is no quality control unit."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2023-10-20/OBS1",
+      "target_entity": "Written Procedures",
+      "confidence": 0.65,
+      "evidence": "There is no quality control unit."
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS1",
+      "target_entity": "Hydromorphone Hydrochloride 1 mg/mL in 0.9% Sodium Chloride 30 mL fill 35 mL plungerless syringe",
+      "confidence": 0.9,
+      "evidence": "12230480 Hydromorphone 7/20/23"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS1",
+      "target_entity": "Labetalol 5 mg/mL 4 mL fill syringe",
+      "confidence": 0.9,
+      "evidence": "12230481 Labetalol 5 7/26/23"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS1",
+      "target_entity": "Fentanyl 50 mcg/mL 50 mL bag",
+      "confidence": 0.9,
+      "evidence": "12230483 Fentanyl 50 8/2/23"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS1",
+      "target_entity": "Midazolam Hydrochloride 1 mg/mL in 0.9% Sodium Chloride 100 mL bag",
+      "confidence": 0.9,
+      "evidence": "12230488 Midazolam HCl 1 8/21/23"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS1",
+      "target_entity": "Hydromorphone Hydrochloride 0.2 mg/mL in 0.9% Sodium Chloride 50 mL fill syringe",
+      "confidence": 0.9,
+      "evidence": "12230488 Hydromorphone 8/21/23"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS1",
+      "target_entity": "Hydromorphone Hydrochloride 0.2 mg/mL in 0.9% Sodium Chloride 30 mL fill 35 mL plungerless syringe",
+      "confidence": 0.9,
+      "evidence": "12230489 Hydromorphone 8/25/23"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS1",
+      "target_entity": "Fentanyl 10 mcg/mL in 0.9% Sodium Chloride 50 mL fill syringe",
+      "confidence": 0.9,
+      "evidence": "12230489 Fentanyl 10 8/28/23"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS1",
+      "target_entity": "Lot 1223048045",
+      "confidence": 0.88,
+      "evidence": "12230480 Hydromorphone 7/20/23"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1223048045",
+      "target_entity": "Hydromorphone Hydrochloride 1 mg/mL in 0.9% Sodium Chloride 30 mL fill 35 mL plungerless syringe",
+      "confidence": 0.88,
+      "evidence": "12230480 Hydromorphone 7/20/23"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS1",
+      "target_entity": "Lot 1223048117",
+      "confidence": 0.88,
+      "evidence": "12230481 Hydromorphone 7/24/23"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1223048117",
+      "target_entity": "Hydromorphone Hydrochloride 1 mg/mL in 0.9% Sodium Chloride 30 mL fill 35 mL plungerless syringe",
+      "confidence": 0.88,
+      "evidence": "12230481 Hydromorphone 7/24/23"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS1",
+      "target_entity": "Lot 1223048170",
+      "confidence": 0.88,
+      "evidence": "12230481 Labetalol 5 7/26/23"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1223048170",
+      "target_entity": "Labetalol 5 mg/mL 4 mL fill syringe",
+      "confidence": 0.88,
+      "evidence": "12230481 Labetalol 5 7/26/23"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS1",
+      "target_entity": "Lot 1223048351",
+      "confidence": 0.88,
+      "evidence": "12230483 Fentanyl 50 8/2/23"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1223048351",
+      "target_entity": "Fentanyl 50 mcg/mL 50 mL bag",
+      "confidence": 0.88,
+      "evidence": "12230483 Fentanyl 50 8/2/23"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS1",
+      "target_entity": "Lot 1223048461",
+      "confidence": 0.88,
+      "evidence": "12230484 Hydromorphone 8/7/23"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1223048461",
+      "target_entity": "Hydromorphone Hydrochloride 1 mg/mL in 0.9% Sodium Chloride 30 mL fill 35 mL plungerless syringe",
+      "confidence": 0.88,
+      "evidence": "12230484 Hydromorphone 8/7/23"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS1",
+      "target_entity": "Lot 1223048694",
+      "confidence": 0.88,
+      "evidence": "12230486 Hydromorphone 8/18/23"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1223048694",
+      "target_entity": "Hydromorphone Hydrochloride 1 mg/mL in 0.9% Sodium Chloride 30 mL fill 35 mL plungerless syringe",
+      "confidence": 0.88,
+      "evidence": "12230486 Hydromorphone 8/18/23"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS1",
+      "target_entity": "Lot 1223048807",
+      "confidence": 0.88,
+      "evidence": "12230488 Midazolam HCl 1 8/21/23"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1223048807",
+      "target_entity": "Midazolam Hydrochloride 1 mg/mL in 0.9% Sodium Chloride 100 mL bag",
+      "confidence": 0.88,
+      "evidence": "12230488 Midazolam HCl 1 8/21/23"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS1",
+      "target_entity": "Lot 1223048801",
+      "confidence": 0.88,
+      "evidence": "12230488 Hydromorphone 8/21/23"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1223048801",
+      "target_entity": "Hydromorphone Hydrochloride 0.2 mg/mL in 0.9% Sodium Chloride 50 mL fill syringe",
+      "confidence": 0.88,
+      "evidence": "12230488 Hydromorphone 8/21/23"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS1",
+      "target_entity": "Lot 1223048865",
+      "confidence": 0.88,
+      "evidence": "12230488 Hydromorphone 8/23/23"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1223048865",
+      "target_entity": "Hydromorphone Hydrochloride 1 mg/mL in 0.9% Sodium Chloride 30 mL fill 35 mL plungerless syringe",
+      "confidence": 0.88,
+      "evidence": "12230488 Hydromorphone 8/23/23"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS1",
+      "target_entity": "Lot 1223048963",
+      "confidence": 0.88,
+      "evidence": "12230489 Hydromorphone 8/25/23"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1223048963",
+      "target_entity": "Hydromorphone Hydrochloride 0.2 mg/mL in 0.9% Sodium Chloride 30 mL fill 35 mL plungerless syringe",
+      "confidence": 0.88,
+      "evidence": "12230489 Hydromorphone 8/25/23"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS1",
+      "target_entity": "Lot 1223048959",
+      "confidence": 0.88,
+      "evidence": "12230489 Fentanyl 10 8/28/23"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1223048959",
+      "target_entity": "Fentanyl 10 mcg/mL in 0.9% Sodium Chloride 50 mL fill syringe",
+      "confidence": 0.88,
+      "evidence": "12230489 Fentanyl 10 8/28/23"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS1",
+      "target_entity": "Lot 1223049009",
+      "confidence": 0.88,
+      "evidence": "12230490 Fentanyl 10 8/29/23"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1223049009",
+      "target_entity": "Fentanyl 10 mcg/mL in 0.9% Sodium Chloride 50 mL fill syringe",
+      "confidence": 0.88,
+      "evidence": "12230490 Fentanyl 10 8/29/23"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS1",
+      "target_entity": "Lot 1223049559",
+      "confidence": 0.88,
+      "evidence": "12230495 Hydromorphone 9/21/23"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1223049559",
+      "target_entity": "Hydromorphone Hydrochloride 0.2 mg/mL in 0.9% Sodium Chloride 30 mL fill 35 mL plungerless syringe",
+      "confidence": 0.88,
+      "evidence": "12230495 Hydromorphone 9/21/23"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2023-10-20/OBS1",
+      "target_entity": "Visual inspection procedure",
+      "confidence": 0.92,
+      "evidence": "The firm\u2019s visual inspection process governed by SOP ILP-001-W \u201cProduct Inspection and Defect Classification\u201d effective 2/22/2023 is deficient"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2023-10-20/OBS1",
+      "target_entity": "Deviation report",
+      "confidence": 0.85,
+      "evidence": "Reason Deviation #"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2023-10-20/OBS1",
+      "target_entity": "Investigation procedure",
+      "confidence": 0.85,
+      "evidence": "The firm\u2019s investigation process is deficient in that the firm does not require identification of particulates found during the visual inspection process."
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3013736415/2023-09-18..2023-10-20",
+      "target_entity": "FEI3013736415/2023-10-20/OBS2",
+      "confidence": 0.98,
+      "evidence": "OBSERVATION 2 Actual yield and percentages of theoretical yield are not determined at the conclusion of each appropriate phase of manufacturing of the drug product."
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS2",
+      "target_entity": "Actual yield and percentages of theoretical yield are not determined at the conclusion of each appropriate phase of manufacturing of the drug product",
+      "confidence": 0.96,
+      "evidence": "Actual yield and percentages of theoretical yield are not determined at the conclusion of each appropriate phase of manufacturing of the drug product."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3013736415/2023-10-20/OBS2",
+      "target_entity": "21 CFR 211.103",
+      "confidence": 0.86,
+      "evidence": "Actual yield and percentages of theoretical yield are not determined at the conclusion of each appropriate phase of manufacturing of the drug product.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Actual yield and percentages of theoretical yield are not determined at the conclusion of each appropriate phase of manufacturing of the drug product",
+      "target_entity": "21 CFR 211.103",
+      "confidence": 0.86,
+      "evidence": "Actual yield and percentages of theoretical yield are not determined at the conclusion of each appropriate phase of manufacturing of the drug product."
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3013736415/2023-10-20/OBS2",
+      "target_entity": "Production System",
+      "confidence": 0.84,
+      "evidence": "Actual yield and percentages of theoretical yield are not determined at the conclusion of each appropriate phase of manufacturing of the drug product."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2023-10-20/OBS2",
+      "target_entity": "Batch Records",
+      "confidence": 0.88,
+      "evidence": "Actual yield and percentages of theoretical yield are not determined at the conclusion of each appropriate phase of manufacturing of the drug product."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2023-10-20/OBS2",
+      "target_entity": "Process Validation",
+      "confidence": 0.6,
+      "evidence": "Actual yield and percentages of theoretical yield are not determined at the conclusion of each appropriate phase of manufacturing of the drug product."
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS2",
+      "target_entity": "Hydromorphone Hydrochloride 1 mg/mL in 0.9% Sodium Chloride 30 mL fill 35 mL plungerless syringe",
+      "confidence": 0.95,
+      "evidence": "Batch record for Hydromorphone HCL 1mg/mL in 0.9% Sodium Chloride 30mL fill 35mL Plungerless Syringe, Lot number 1223048865"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS2",
+      "target_entity": "Fentanyl 50 mcg/mL 50 mL bag",
+      "confidence": 0.95,
+      "evidence": "Batch record for Fentanyl 50mcg/mL 50mL bag, Lot number 1223048351"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS2",
+      "target_entity": "Hydromorphone Hydrochloride 0.2 mg/mL in 0.9% Sodium Chloride 30 mL fill 35 mL plungerless syringe",
+      "confidence": 0.95,
+      "evidence": "Batch record for Hydromorphone HCL 0.2 mg/mL in 0.9% Sodium Chloride 30mL fill 35mL Plungerless Syringe, Lot number 1223049559"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS2",
+      "target_entity": "Lot 1223048865",
+      "confidence": 0.95,
+      "evidence": "Plungerless Syringe, Lot number 1223048865"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS2",
+      "target_entity": "Lot 1223048351",
+      "confidence": 0.95,
+      "evidence": "Batch record for Fentanyl 50mcg/mL 50mL bag, Lot number 1223048351"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS2",
+      "target_entity": "Lot 1223049559",
+      "confidence": 0.95,
+      "evidence": "Plungerless Syringe, Lot number 1223049559"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2023-10-20/OBS2",
+      "target_entity": "Batch production record",
+      "confidence": 0.9,
+      "evidence": "The visual inspection % yield is not calculated or established in the batch record"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3013736415/2023-09-18..2023-10-20",
+      "target_entity": "FEI3013736415/2023-10-20/OBS3",
+      "confidence": 0.98,
+      "evidence": "OBSERVATION 3 There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed."
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS3",
+      "target_entity": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed",
+      "confidence": 0.96,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3013736415/2023-10-20/OBS3",
+      "target_entity": "21 CFR 211.192",
+      "confidence": 0.87,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed",
+      "target_entity": "21 CFR 211.192",
+      "confidence": 0.87,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed."
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3013736415/2023-10-20/OBS3",
+      "target_entity": "Quality System",
+      "confidence": 0.85,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2023-10-20/OBS3",
+      "target_entity": "Investigations and OOS",
+      "confidence": 0.9,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2023-10-20/OBS3",
+      "target_entity": "CAPA Effectiveness",
+      "confidence": 0.8,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2023-10-20/OBS3",
+      "target_entity": "Sterility and Endotoxin Testing",
+      "confidence": 0.65,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed."
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS3",
+      "target_entity": "Norepinephrine 4 mg in 0.9% Sodium Chloride 250 mL bag",
+      "confidence": 0.9,
+      "evidence": "1223048899 F078140 Norepinephrine 4 mg contains sulfites in"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS3",
+      "target_entity": "Norepinephrine 16 mg in 0.9% Sodium Chloride 250 mL bag",
+      "confidence": 0.9,
+      "evidence": "1223048904 F078540 Norepinephrine 16 mg contains sulfites in"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS3",
+      "target_entity": "Phenylephrine Hydrochloride 40 mcg/mL in 0.9% Sodium Chloride 10 mL fill 12 mL syringe",
+      "confidence": 0.93,
+      "evidence": "identified circular spore like structures in lot# 1223048877 (Phenylephrine HCl 40 mcg/mL"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS3",
+      "target_entity": "Lot 1223048899",
+      "confidence": 0.92,
+      "evidence": "1223048899 F078140 Norepinephrine 4 mg contains sulfites in"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1223048899",
+      "target_entity": "Norepinephrine 4 mg in 0.9% Sodium Chloride 250 mL bag",
+      "confidence": 0.92,
+      "evidence": "1223048899 F078140 Norepinephrine 4 mg contains sulfites in"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS3",
+      "target_entity": "Lot 1223048904",
+      "confidence": 0.92,
+      "evidence": "1223048904 F078540 Norepinephrine 16 mg contains sulfites in"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1223048904",
+      "target_entity": "Norepinephrine 16 mg in 0.9% Sodium Chloride 250 mL bag",
+      "confidence": 0.92,
+      "evidence": "1223048904 F078540 Norepinephrine 16 mg contains sulfites in"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS3",
+      "target_entity": "Lot 1223043932",
+      "confidence": 0.92,
+      "evidence": "1223043932 F078140 Norepinephrine 4 mg contains sulfites in"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1223043932",
+      "target_entity": "Norepinephrine 4 mg in 0.9% Sodium Chloride 250 mL bag",
+      "confidence": 0.92,
+      "evidence": "1223043932 F078140 Norepinephrine 4 mg contains sulfites in"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS3",
+      "target_entity": "Lot 1223048877",
+      "confidence": 0.94,
+      "evidence": "identified circular spore like structures in lot# 1223048877 (Phenylephrine HCl 40 mcg/mL"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1223048877",
+      "target_entity": "Phenylephrine Hydrochloride 40 mcg/mL in 0.9% Sodium Chloride 10 mL fill 12 mL syringe",
+      "confidence": 0.94,
+      "evidence": "identified circular spore like structures in lot# 1223048877 (Phenylephrine HCl 40 mcg/mL"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS3",
+      "target_entity": "Material transfer tote",
+      "confidence": 0.8,
+      "evidence": "sporicidal disinfectant contact times for the 10 totes associated with lot 1223048877 were observed to be as low as 63 seconds"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2023-10-20/OBS3",
+      "target_entity": "Particulate matter test method",
+      "confidence": 0.9,
+      "evidence": "Your SOP TM 008 \u201cUSP <788> Particulate Matter\u201d is deficient"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2023-10-20/OBS3",
+      "target_entity": "Sterility test",
+      "confidence": 0.85,
+      "evidence": "rapid scan method (BioM\u00e9rieux ScanRDI)"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2023-10-20/OBS3",
+      "target_entity": "Out-of-specification investigation",
+      "confidence": 0.9,
+      "evidence": "Out of Specification (OOS-2023-0069) initiated on or about 29-Aug-2023"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2023-10-20/OBS3",
+      "target_entity": "Deviation report",
+      "confidence": 0.88,
+      "evidence": "The firm\u2019s accompanying manufacturing deviation (DEV-2023-0435)"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2023-10-20/OBS3",
+      "target_entity": "Video surveillance recording",
+      "confidence": 0.8,
+      "evidence": "On 26-SEP-2023 via the firm\u2019s Avigilon video recordings"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2023-10-20/OBS3",
+      "target_entity": "CAPA",
+      "confidence": 0.9,
+      "evidence": "the firm opened CAPA-2023-0017 in response to a lack of standardized material sanitization"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2023-10-20/OBS3",
+      "target_entity": "Media fill",
+      "confidence": 0.85,
+      "evidence": "the firm opened DEV-2023-0525 as a result of a failed media fill"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2023-10-20/OBS3",
+      "target_entity": "Foreign material documentation form",
+      "confidence": 0.85,
+      "evidence": "via Form QA-01401, Foreign Material Documentation forms"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3013736415/2023-09-18..2023-10-20",
+      "target_entity": "FEI3013736415/2023-10-20/OBS4",
+      "confidence": 0.98,
+      "evidence": "OBSERVATION 4 Written procedures are not established and followed for the cleaning and maintenance of equipment,"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS4",
+      "target_entity": "Written procedures are not established and followed for the cleaning and maintenance of equipment, including utensils, used in the manufacture, processing, packing or holding of a drug product",
+      "confidence": 0.96,
+      "evidence": "Written procedures are not established and followed for the cleaning and maintenance of equipment, including utensils, used in the manufacture, processing, packing or holding of a drug product."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3013736415/2023-10-20/OBS4",
+      "target_entity": "21 CFR 211.67(b)",
+      "confidence": 0.87,
+      "evidence": "Written procedures are not established and followed for the cleaning and maintenance of equipment, including utensils, used in the manufacture, processing, packing or holding of a drug product.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Written procedures are not established and followed for the cleaning and maintenance of equipment, including utensils, used in the manufacture, processing, packing or holding of a drug product",
+      "target_entity": "21 CFR 211.67(b)",
+      "confidence": 0.87,
+      "evidence": "Written procedures are not established and followed for the cleaning and maintenance of equipment, including utensils, used in the manufacture, processing, packing or holding of a drug product."
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3013736415/2023-10-20/OBS4",
+      "target_entity": "Facilities and Equipment System",
+      "confidence": 0.85,
+      "evidence": "Written procedures are not established and followed for the cleaning and maintenance of equipment, including utensils, used in the manufacture, processing, packing or holding of a drug product."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2023-10-20/OBS4",
+      "target_entity": "Cleaning and Disinfection",
+      "confidence": 0.9,
+      "evidence": "Written procedures are not established and followed for the cleaning and maintenance of equipment, including utensils, used in the manufacture, processing, packing or holding of a drug product."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2023-10-20/OBS4",
+      "target_entity": "Written Procedures",
+      "confidence": 0.8,
+      "evidence": "Written procedures are not established and followed for the cleaning and maintenance of equipment, including utensils, used in the manufacture, processing, packing or holding of a drug product."
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS4",
+      "target_entity": "Phenylephrine Hydrochloride 40 mcg/mL in 0.9% Sodium Chloride 10 mL fill 12 mL syringe",
+      "confidence": 0.93,
+      "evidence": "Spor-Klenz contact times for 10 totes associated with lot 1223048877 (Phenylephrine HCl 40mcg/ml in Sodium Chloride 10mL fill in 12 mL Syringes)"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS4",
+      "target_entity": "Lot 1223048877",
+      "confidence": 0.94,
+      "evidence": "Spor-Klenz contact times for 10 totes associated with lot 1223048877 (Phenylephrine HCl 40mcg/ml in Sodium Chloride 10mL fill in 12 mL Syringes)"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS4",
+      "target_entity": "ISO 5 laminar airflow workstation",
+      "confidence": 0.9,
+      "evidence": "cleanroom equipment such as the firm\u2019s ISO-5 Horizontal Laminar Flow Hoods"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS4",
+      "target_entity": "Material transfer tote",
+      "confidence": 0.92,
+      "evidence": "Polypropylene totes used to transfer all compounding materials from an unclassified staging area (room 252) to the ISO-7 compounding suite"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS4",
+      "target_entity": "ISO 7 cleanroom",
+      "confidence": 0.85,
+      "evidence": "to the ISO-7 compounding suite (rooms 1102, 1104, 1107, & 1110)"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS4",
+      "target_entity": "HEPA filter",
+      "confidence": 0.88,
+      "evidence": "the firm does not perform periodic sporicidal cleanings of the grate covering the HEPA filter for any of the hoods"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2023-10-20/OBS4",
+      "target_entity": "Disinfectant wipe preparation procedure",
+      "confidence": 0.88,
+      "evidence": "There are no established procedures for preparing Spor-Klenz wipes"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2023-10-20/OBS4",
+      "target_entity": "Risk assessment",
+      "confidence": 0.8,
+      "evidence": "The firm has not performed a risk assessment for this practice."
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3013736415/2023-09-18..2023-10-20",
+      "target_entity": "FEI3013736415/2023-10-20/OBS5",
+      "confidence": 0.98,
+      "evidence": "OBSERVATION 5 Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not written."
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS5",
+      "target_entity": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not written",
+      "confidence": 0.95,
+      "evidence": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not written."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3013736415/2023-10-20/OBS5",
+      "target_entity": "21 CFR 211.113(b)",
+      "confidence": 0.85,
+      "evidence": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not written.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not written",
+      "target_entity": "21 CFR 211.113(b)",
+      "confidence": 0.85,
+      "evidence": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not written."
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3013736415/2023-10-20/OBS5",
+      "target_entity": "Production System",
+      "confidence": 0.84,
+      "evidence": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not written."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2023-10-20/OBS5",
+      "target_entity": "Aseptic Practice",
+      "confidence": 0.9,
+      "evidence": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not written."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2023-10-20/OBS5",
+      "target_entity": "HVAC and Pressure Differentials",
+      "confidence": 0.65,
+      "evidence": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not written."
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS5",
+      "target_entity": "Fentanyl 20 mcg/mL in 0.9% Sodium Chloride 100 mL bag",
+      "confidence": 0.95,
+      "evidence": "during production of lot 1223049390 Fentanyl 20mcg/mL in 0.9% Sodium Chloride 100mL Bags in bay CT0120"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS5",
+      "target_entity": "Lot 1223049390",
+      "confidence": 0.95,
+      "evidence": "during production of lot 1223049390 Fentanyl 20mcg/mL in 0.9% Sodium Chloride 100mL Bags in bay CT0120"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1223049390",
+      "target_entity": "Fentanyl 20 mcg/mL in 0.9% Sodium Chloride 100 mL bag",
+      "confidence": 0.95,
+      "evidence": "during production of lot 1223049390 Fentanyl 20mcg/mL in 0.9% Sodium Chloride 100mL Bags in bay CT0120"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS5",
+      "target_entity": "ISO 5 laminar airflow workstation",
+      "confidence": 0.92,
+      "evidence": "subsequently reached into the ISO-5 hood to provide additional starting materials"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS5",
+      "target_entity": "Material transfer tote",
+      "confidence": 0.75,
+      "evidence": "Aseptic Assistant (PJ) was observed to touch items including totes, a chair, repeater pumps, gowning"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS5",
+      "target_entity": "HVAC return vent",
+      "confidence": 0.85,
+      "evidence": "air return vents for the firm\u2019s HVAC system, located in half walls separating the firm\u2019s ISO-5 hoods, were observed to be obstructed"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2023-10-20/OBS5",
+      "target_entity": "Aseptic technique procedure",
+      "confidence": 0.88,
+      "evidence": "The firm\u2019s SOP (COM-001-W) requires operators to don new sterile gloves or sanitize gloves with 70% IPA"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2023-10-20/OBS5",
+      "target_entity": "Cleanroom material staging procedure",
+      "confidence": 0.85,
+      "evidence": "The firm\u2019s SOP (SAN-002-W) requires materials or totes on carts to be stored in a manner that does not block airflow"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2023-10-20/OBS5",
+      "target_entity": "Video surveillance recording",
+      "confidence": 0.8,
+      "evidence": "upon review of the firm\u2019s Avigilon video recordings"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2023-10-20/OBS5",
+      "target_entity": "Batch production record",
+      "confidence": 0.7,
+      "evidence": "as well as the paper batch record"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3013736415/2023-09-18..2023-10-20",
+      "target_entity": "FEI3013736415/2023-10-20/OBS6",
+      "confidence": 0.98,
+      "evidence": "OBSERVATION 6 Aseptic processing areas are deficient regarding the system for monitoring environmental conditions."
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS6",
+      "target_entity": "Aseptic processing areas are deficient regarding the system for monitoring environmental conditions",
+      "confidence": 0.96,
+      "evidence": "Aseptic processing areas are deficient regarding the system for monitoring environmental conditions."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3013736415/2023-10-20/OBS6",
+      "target_entity": "21 CFR 211.42(c)(10)(iv)",
+      "confidence": 0.87,
+      "evidence": "Aseptic processing areas are deficient regarding the system for monitoring environmental conditions.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Aseptic processing areas are deficient regarding the system for monitoring environmental conditions",
+      "target_entity": "21 CFR 211.42(c)(10)(iv)",
+      "confidence": 0.87,
+      "evidence": "Aseptic processing areas are deficient regarding the system for monitoring environmental conditions."
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3013736415/2023-10-20/OBS6",
+      "target_entity": "Facilities and Equipment System",
+      "confidence": 0.85,
+      "evidence": "Aseptic processing areas are deficient regarding the system for monitoring environmental conditions."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2023-10-20/OBS6",
+      "target_entity": "Environmental Monitoring",
+      "confidence": 0.92,
+      "evidence": "Aseptic processing areas are deficient regarding the system for monitoring environmental conditions."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2023-10-20/OBS6",
+      "target_entity": "Investigations and OOS",
+      "confidence": 0.7,
+      "evidence": "Aseptic processing areas are deficient regarding the system for monitoring environmental conditions."
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS6",
+      "target_entity": "ISO 5 laminar airflow workstation",
+      "confidence": 0.88,
+      "evidence": "Aseptic Assistants were observed reaching into ISO-5 hoods to stage starting materials"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS6",
+      "target_entity": "ISO 7 cleanroom",
+      "confidence": 0.85,
+      "evidence": "404 media plates which identified spore-forming microbial recoveries from ISO-7 environments"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS6",
+      "target_entity": "Active air sampler",
+      "confidence": 0.9,
+      "evidence": "The firm performs viable active air monitoring during compounding via SAS Super 180 Portable Microbial Air Monitors"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS6",
+      "target_entity": "HEPA filter",
+      "confidence": 0.8,
+      "evidence": "with the probe approximately six inches and directly facing the HEPA filter"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS6",
+      "target_entity": "Material transfer tote",
+      "confidence": 0.75,
+      "evidence": "Cleanroom items such totes, chair, and repeater pumps, observed to be touched by Aseptic"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2023-10-20/OBS6",
+      "target_entity": "Personnel monitoring program",
+      "confidence": 0.88,
+      "evidence": "Personnel monitoring of gloved fingertips for Aseptic Assistants never occurs as part of the firm\u2019s routine personnel monitoring program"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2023-10-20/OBS6",
+      "target_entity": "Environmental monitoring program",
+      "confidence": 0.88,
+      "evidence": "are never sampled as part of the firm\u2019s routine environmental monitoring program."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2023-10-20/OBS6",
+      "target_entity": "Airflow directionality study",
+      "confidence": 0.75,
+      "evidence": "The firm did not perform or provided directionality studies or scientific justification for this practice."
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3013736415/2023-09-18..2023-10-20",
+      "target_entity": "FEI3013736415/2023-10-20/OBS7",
+      "confidence": 0.98,
+      "evidence": "OBSERVATION 7 Equipment used in the manufacture, processing, packing or holding of drug products is not of"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS7",
+      "target_entity": "Equipment used in the manufacture, processing, packing or holding of drug products is not of appropriate design to facilitate operations for its intended use and cleaning and maintenance",
+      "confidence": 0.96,
+      "evidence": "Equipment used in the manufacture, processing, packing or holding of drug products is not of appropriate design to facilitate operations for its intended use and cleaning and maintenance."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3013736415/2023-10-20/OBS7",
+      "target_entity": "21 CFR 211.63",
+      "confidence": 0.86,
+      "evidence": "Equipment used in the manufacture, processing, packing or holding of drug products is not of appropriate design to facilitate operations for its intended use and cleaning and maintenance.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Equipment used in the manufacture, processing, packing or holding of drug products is not of appropriate design to facilitate operations for its intended use and cleaning and maintenance",
+      "target_entity": "21 CFR 211.63",
+      "confidence": 0.86,
+      "evidence": "Equipment used in the manufacture, processing, packing or holding of drug products is not of appropriate design to facilitate operations for its intended use and cleaning and maintenance."
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3013736415/2023-10-20/OBS7",
+      "target_entity": "Facilities and Equipment System",
+      "confidence": 0.85,
+      "evidence": "Equipment used in the manufacture, processing, packing or holding of drug products is not of appropriate design to facilitate operations for its intended use and cleaning and maintenance."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2023-10-20/OBS7",
+      "target_entity": "Equipment Qualification",
+      "confidence": 0.8,
+      "evidence": "Equipment used in the manufacture, processing, packing or holding of drug products is not of appropriate design to facilitate operations for its intended use and cleaning and maintenance."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2023-10-20/OBS7",
+      "target_entity": "Contamination Control",
+      "confidence": 0.65,
+      "evidence": "Equipment used in the manufacture, processing, packing or holding of drug products is not of appropriate design to facilitate operations for its intended use and cleaning and maintenance."
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS7",
+      "target_entity": "Material transfer tote",
+      "confidence": 0.93,
+      "evidence": "The firm uses polypropylene totes to transfer all compound materials from non-classified environments into the ISO-7 compounding suite"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS7",
+      "target_entity": "ISO 7 cleanroom",
+      "confidence": 0.8,
+      "evidence": "within the firm\u2019s ISO-7 environment found 3% of samples collected yielded microbial recoveries"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2023-10-20/OBS7",
+      "target_entity": "Tote bioburden study",
+      "confidence": 0.85,
+      "evidence": "in July 2023, the firm performed a tote study to determine bioburden found on the totes."
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3013736415/2023-09-18..2023-10-20",
+      "target_entity": "FEI3013736415/2023-10-20/OBS8",
+      "confidence": 0.98,
+      "evidence": "OBSERVATION 8 Procedures describing the handling of written and oral complaints related to drug products are deficiently written or followed."
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS8",
+      "target_entity": "Procedures describing the handling of written and oral complaints related to drug products are deficiently written or followed",
+      "confidence": 0.96,
+      "evidence": "Procedures describing the handling of written and oral complaints related to drug products are deficiently written or followed."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3013736415/2023-10-20/OBS8",
+      "target_entity": "21 CFR 211.198(a)",
+      "confidence": 0.86,
+      "evidence": "Procedures describing the handling of written and oral complaints related to drug products are deficiently written or followed.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Procedures describing the handling of written and oral complaints related to drug products are deficiently written or followed",
+      "target_entity": "21 CFR 211.198(a)",
+      "confidence": 0.86,
+      "evidence": "Procedures describing the handling of written and oral complaints related to drug products are deficiently written or followed."
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3013736415/2023-10-20/OBS8",
+      "target_entity": "Quality System",
+      "confidence": 0.85,
+      "evidence": "Procedures describing the handling of written and oral complaints related to drug products are deficiently written or followed."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2023-10-20/OBS8",
+      "target_entity": "Complaint Handling",
+      "confidence": 0.92,
+      "evidence": "Procedures describing the handling of written and oral complaints related to drug products are deficiently written or followed."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2023-10-20/OBS8",
+      "target_entity": "Investigations and OOS",
+      "confidence": 0.7,
+      "evidence": "Procedures describing the handling of written and oral complaints related to drug products are deficiently written or followed."
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS8",
+      "target_entity": "Fentanyl 2 mcg/mL and Ropivacaine Hydrochloride 0.2% in 0.9% Sodium Chloride 100 mL bag",
+      "confidence": 0.95,
+      "evidence": "following administration of lot# 1223046077 (Fentanyl 2 mcg/mL and Ropivacaine HCl 0.2% in 0.9% Sodium Chloride 100 mL Bag)"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS8",
+      "target_entity": "Phenylephrine Hydrochloride 100 mcg/mL in 0.9% Sodium Chloride 10 mL fill 12 mL syringe",
+      "confidence": 0.95,
+      "evidence": "following administration of lot# 1221027041 (Phenylephrine HCl 100mcg/mL in 0.9% Sodium Chloride 10 mL fill 12 mL Syringe)"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS8",
+      "target_entity": "Lot 1223046077",
+      "confidence": 0.95,
+      "evidence": "following administration of lot# 1223046077 (Fentanyl 2 mcg/mL and Ropivacaine HCl 0.2% in 0.9% Sodium Chloride 100 mL Bag)"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1223046077",
+      "target_entity": "Fentanyl 2 mcg/mL and Ropivacaine Hydrochloride 0.2% in 0.9% Sodium Chloride 100 mL bag",
+      "confidence": 0.95,
+      "evidence": "following administration of lot# 1223046077 (Fentanyl 2 mcg/mL and Ropivacaine HCl 0.2% in 0.9% Sodium Chloride 100 mL Bag)"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS8",
+      "target_entity": "Lot 1221027041",
+      "confidence": 0.95,
+      "evidence": "following administration of lot# 1221027041 (Phenylephrine HCl 100mcg/mL in 0.9% Sodium Chloride 10 mL fill 12 mL Syringe)"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1221027041",
+      "target_entity": "Phenylephrine Hydrochloride 100 mcg/mL in 0.9% Sodium Chloride 10 mL fill 12 mL syringe",
+      "confidence": 0.95,
+      "evidence": "following administration of lot# 1221027041 (Phenylephrine HCl 100mcg/mL in 0.9% Sodium Chloride 10 mL fill 12 mL Syringe)"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2023-10-20/OBS8",
+      "target_entity": "Complaint record",
+      "confidence": 0.9,
+      "evidence": "CUS-2023-0066, CUS-2023-0067, and CUS-2023-0068 were initiated on 25-Jul-23"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2023-10-20/OBS8",
+      "target_entity": "Adverse event report",
+      "confidence": 0.85,
+      "evidence": "CUS-2021-0051 (AE-21-009-W and AE-21-010-W) were initiated on 24-May-21"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3013736415/2023-09-18..2023-10-20",
+      "target_entity": "FEI3013736415/2023-10-20/OBS9",
+      "confidence": 0.98,
+      "evidence": "OBSERVATION 9 Appropriate controls are not exercised over computers or related systems to assure that changes in"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS9",
+      "target_entity": "Appropriate controls are not exercised over computers or related systems to assure that changes in master production and control records or other records are instituted only by authorized personnel",
+      "confidence": 0.96,
+      "evidence": "Appropriate controls are not exercised over computers or related systems to assure that changes in master production and control records or other records are instituted only by authorized personnel."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3013736415/2023-10-20/OBS9",
+      "target_entity": "21 CFR 211.68(b)",
+      "confidence": 0.86,
+      "evidence": "Appropriate controls are not exercised over computers or related systems to assure that changes in master production and control records or other records are instituted only by authorized personnel.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Appropriate controls are not exercised over computers or related systems to assure that changes in master production and control records or other records are instituted only by authorized personnel",
+      "target_entity": "21 CFR 211.68(b)",
+      "confidence": 0.86,
+      "evidence": "Appropriate controls are not exercised over computers or related systems to assure that changes in master production and control records or other records are instituted only by authorized personnel."
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3013736415/2023-10-20/OBS9",
+      "target_entity": "Facilities and Equipment System",
+      "confidence": 0.84,
+      "evidence": "Appropriate controls are not exercised over computers or related systems to assure that changes in master production and control records or other records are instituted only by authorized personnel."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2023-10-20/OBS9",
+      "target_entity": "Data Integrity",
+      "confidence": 0.92,
+      "evidence": "Appropriate controls are not exercised over computers or related systems to assure that changes in master production and control records or other records are instituted only by authorized personnel."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2023-10-20/OBS9",
+      "target_entity": "Computerized Systems",
+      "confidence": 0.8,
+      "evidence": "Appropriate controls are not exercised over computers or related systems to assure that changes in master production and control records or other records are instituted only by authorized personnel."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2023-10-20/OBS9",
+      "target_entity": "Good documentation practices procedure",
+      "confidence": 0.88,
+      "evidence": "The firm\u2019s procedure, SOP QA0001 \u2013 Good Documentation Practices, prohibits this practice."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2023-10-20/OBS9",
+      "target_entity": "MasterControl QMIS",
+      "confidence": 0.9,
+      "evidence": "The firm maintains GMP documents in MasterControl QMIS"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2023-10-20/OBS9",
+      "target_entity": "Laboratory worksheet",
+      "confidence": 0.85,
+      "evidence": "Partially completed original GMP documents including but not limited to laboratory sheets and stability study sheets were found in the firm\u2019s shred bins."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2023-10-20/OBS9",
+      "target_entity": "Stability study record",
+      "confidence": 0.8,
+      "evidence": "laboratory sheets and stability study sheets were found in the firm\u2019s shred bins"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2023-10-20/OBS9",
+      "target_entity": "Sterility test worksheet",
+      "confidence": 0.8,
+      "evidence": "sterility worksheets and additional laboratory worksheets were found in the firm\u2019s shred bins"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3013736415/2023-09-18..2023-10-20",
+      "target_entity": "FEI3013736415/2023-10-20/OBS10",
+      "confidence": 0.98,
+      "evidence": "OBSERVATION 10 The labels of your outsourcing facility's drug products do not include information required by section"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS10",
+      "target_entity": "The labels of your outsourcing facility's drug products do not include information required by section 503B(a)(10)(A) of the Federal Food, Drug, and Cosmetic Act",
+      "confidence": 0.92,
+      "evidence": "The labels of your outsourcing facility's drug products do not include information required by section 503B(a)(10)(A) of the Federal Food, Drug, and Cosmetic Act (FD&C Act)."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3013736415/2023-10-20/OBS10",
+      "target_entity": "FD&C Act 503B(a)(10)(A)",
+      "confidence": 0.95,
+      "evidence": "do not include information required by section 503B(a)(10)(A) of the Federal Food, Drug, and Cosmetic Act (FD&C Act).",
+      "attributes": {
+        "basis": "stated"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "The labels of your outsourcing facility's drug products do not include information required by section 503B(a)(10)(A) of the Federal Food, Drug, and Cosmetic Act",
+      "target_entity": "FD&C Act 503B(a)(10)(A)",
+      "confidence": 0.95,
+      "evidence": "do not include information required by section 503B(a)(10)(A) of the Federal Food, Drug, and Cosmetic Act (FD&C Act)."
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3013736415/2023-10-20/OBS10",
+      "target_entity": "Packaging and Labeling System",
+      "confidence": 0.9,
+      "evidence": "The labels of your outsourcing facility's drug products do not include information required by section 503B(a)(10)(A) of the Federal Food, Drug, and Cosmetic Act (FD&C Act)."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2023-10-20/OBS10",
+      "target_entity": "Labeling Control",
+      "confidence": 0.93,
+      "evidence": "The labels of your outsourcing facility's drug products do not include information required by section 503B(a)(10)(A) of the Federal Food, Drug, and Cosmetic Act (FD&C Act)."
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS10",
+      "target_entity": "Fentanyl 100 mcg/2 mL",
+      "confidence": 0.9,
+      "evidence": "A.Fentanyl 100 mcg/2 mL. The label does not include the full name Fentanyl Citrate"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS10",
+      "target_entity": "Norepinephrine 4 mg in 0.9% Sodium Chloride 250 mL bag",
+      "confidence": 0.92,
+      "evidence": "B.Norepinephrine 4 mg in 0.9% Sodium Chloride 250 mL bag. The label does not include the full name Norepinephrine Bitartrate."
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2023-10-20/OBS10",
+      "target_entity": "Ketamine 100 mg/10 mL",
+      "confidence": 0.9,
+      "evidence": "C.Ketamine 100 mg/10 mL does not include the full name Ketamine HCL (Hydrochloride)."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2023-10-20/OBS10",
+      "target_entity": "Product label",
+      "confidence": 0.88,
+      "evidence": "some of your drug product labels did not include the complete established name of the drug product"
+    }
+  ],
+  "cost_usd": 0,
+  "model_used": "claude-subagent",
+  "domain_name": "fda-483",
+  "chunk_size": 0,
+  "extracted_at": "2026-12-01T22:19:44.583185+00:00",
+  "error": null
+}

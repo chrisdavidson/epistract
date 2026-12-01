@@ -1,0 +1,518 @@
+SOURCE: FDA OII FOIA Electronic Reading Room | RECORD TYPE: 483 | FEI: 3013736415
+FIRM: SCA Pharmaceuticals LLC | LOCATION: Connecticut | RECORD DATE: 2024-12-20 | PUBLISHED: 2025-01-21
+ESTABLISHMENT TYPE: Outsourcing Facility | MEDIA ID: 185240 | URL: https://www.fda.gov/media/185240/download
+NOTE: Form 483 observations are an investigator's inspectional observations, not a final FDA determination.
+----
+
+DEPARTMENT OF HEALTH AND HUMAN SERVI CES
+                                                           FOOD AND DRUG ADMINISTRATION
+DISTRICT ADDRESS AND PHONE NUMBER                                                        DATE(S) OF INSPECTION
+
+109 Holt on St ree t                                                                     1 2/2/2024 - 1 2/20/2024*
+Winchest er, MA 01890                                                                    FEJ NUMBER
+
+                                                                                         301373641 5
+(781)587 - 7500 Fax : (781)587 - 7556
+
+NAME ANO TmE OF INDIVIDUAL TO WHOM REPORT ISSUED
+
+Scott P . Luce, Chief Executive Officer
+F IRM NAME                                                              STREET AOORESS
+
+SCA Pharmaceuticals, LLC                                                755 Rainbow Rd Ste B
+CITY. STATE. ZIP CODE. COUNTRY                                          TYPE ESTABLISHMENT INSPECTED
+
+Windsor, CT 06095 - 1024                                                Outsourcing Facility
+
+This document lists observations made by the FDA representative(s) dtu-ing the inspection ofyotu· facility. They are inspectional
+observations, and do not represent a final Agency determination regarding yotu· compliance. Ifyou have an objection regarding an
+observation, or have in1plemented, or plan to implement, corrective action in response to an observation, you may discuss the objection or
+action with the FDA representative{s) dtu-ing the inspection or submit this infom1ation to FDA at the address above. If you have any
+questions, please contact FDA at the phone ntunber and address above.
+
+DURING AN INSPECTION OF YOUR FIRM WE OBSERVED:
+OBSERVATION 1
+There is a failure to thoroughly review any unexplained discrepancy whether or not the batch has been
+ah eady distributed.
+
+Specifically,
+   A. Your fnm failed to adequately assess and implement an effective co1Tective and preventative
+       action plan to remediate numerous findings of foreign material described as, cardboard, hair,
+       fiber, or other, inside the[[REDACTED-b4]         I tray packs containing un-filled sterile syringes. These
+       ~ ringe tray packs are received from l[REDACTED-b4]              I syringe suppliers in configurations ofD,
+         <4 , and□ units. Since November 2023, your fnm documented over 1200 supplier concern
+
+       repo1is of foreign material found in these syringe tray packs and continued to use them as
+       container closures in your manufacturing activities. Your fnm continues to provide~~
+       supplier complaints to syringe suppliers regarding the foreign materials found in sten le synnge
+       trays. Foreign material was repo1ied in the following batches:
+                 i.27 units rejected from Phenylephrine HCl 100 mcg/mL in 0.9% Sodium Chloride 10 mL
+                    fill 12 mL Syringe (1,000 mcg/10 mL), Lot[(D (4)           I, Expiration: 05/20/2025;
+                ii. 105 units rejected from Phenylephrine HCl 80 mcg/mL in 0.9% Sodium Chloride 10 mL
+                    fill Syringe (800 mcg/10 mL) (KC), Lot: [[REDACTED-b4] I, Expiration: 05/25/2025; and,
+               iii.60 units rejected from Rocuronium Bromide 10 mg/mL 5 mL fill 6 mL Syringe (50 mg/5
+                    mL), Lot[o) (4)       I, Expiration 02/17/2025.
+             The foreign material stemming from the syringe trays was a known issue found during your
+             supplier qualification noted in the 2019 Questionnaire.
+
+                            EMPLOYEE($) SIGNATURE                                                                                          DATE lSSUEO
+
+                                                                                                             ..- -
+SEE REVERSE                  Jazmine N Bro wn, Investigato r                                                                               1 2/20/2024
+OF THIS PAGE                 Samir C Gala, Investigator
+                                                                                                         X
+                                                                                                             -·
+                                                                                                             81;1rit4~Jo\ZMIME N. 8ACMtf
+                                                                                                             Oillll-8tine« 12-21r2@1
+                                                                                                             1G:2Q1$
+
+FORM FDA 483 (09/08)                PREVIOUS EDmON OBSOlEJE         INSPECTIONAL OBSERVATIONS                                               PAGE I of!0 PAGES
+
+D ISTRICT ADDR ESS AND PHONE NUMBER                                                         DATE(S) OF INSPECTION
+
+109 Holt on Street                                                                          12/2/202 4- 12/20/202 4*
+Winche s ter, MA 01890                                                                      FEJ NUMBER
+
+(7 81 )58 7- 7500 Fax : (7 81 )58 7- 7556                                                   3013 736415
+
+NAME ANO Tm E OF INDIVIDUAL TO WHOM REPORT ISSUED
+
+Scott P. Luce, Chief Executive Offi c er
+
+SCA Pharma c e utic a ls , LLC                                            755 Rainbow Rd Ste B
+C ITY. STATE. Z IP CODE. COUNTRY                                          TYPE ESTABLISHMENT IN SPECTED
+
+Wind sor, CT 06095 - 102 4                                                Out sour c i ng Fac i l ity
+
+   B. Your fnm failed to perfo1m adequate risk assessments for diug products that were released in
+       cases where Environmental Monitoring or Personnel Monitoring samples were not collected
+       during production. For example:
+Deviation Number        Drng Product          Lot number               EM Inissing
+DEV-2024-0490          Hydi·omorphone HCl 1 (b (4)       I             Aseptic Compounder
+                       mg/mL in o.9%          Compound date :          finge1i ip samples
+                       Sodium Chloride 30     10/10/2024, Expiration :
+                       mL fill Syringe (30    01/23/2025
+                       mg/3o mL)
+DEV-2023-0572          Diltiazem HCl 125 mg [REDACTED-b4]      I             Aseptic Compounder
+                       lin 0.9% Sodium        Compound date :          finge1i ip samples
+                       ~ hloride 125 mL Bag 10/30/2024, Expiration:
+                                              02/27/2025
+DEV-2024-0185          IVancomycin HCl 1.5 g [REDACTED-b4]     I             Continuous non-viable
+                       ~dded to 0.9% Sodium Compound date :            pa1iiculate
+                       ~ hloride 500 mL Bag 03/20/2024, Expiration:
+                       /1500 mg/500 mL)       07/18/2024
+DEV-2024-0266          Diltiazem HCl 125 mg [REDACTED-b4]                                 .J.
+                                                                       Aseptic Assistant
+                       tin 0.9% Sodium       Compouna date :           1=1ingertip samples
+                       ~ hloride 125 mL Bag 05/06/2024, Expiration :
+                                              09/03/2024
+DEV-2024-0413          Rocuronium Broinide [REDACTED-b4]       I             Surface Samples from
+                       10 mg/mL 5 mL fill 6 Compound date :            End of Run
+                       mL Syringe (50 mg/5 08/06/2024, Expiration:
+                       mL)                    11/04/2024
+
+      C. Your fnm has not adequately justified the release of finished diug products that had opened
+
+                               J azmine N Brown , Inve stiga t o r                                                                              12/20/202 4
+OF THIS PAGE                   Sami r C Ga l a, I nve s tigato r
+                                                                                                            X
+                                                                                                                -..-·-
+                                                                                                                81;1rit4~ Jo\ZMIME N. 8 ACMtf
+
+FORM FDA 483 (09/08)                  PREVIOUS EDmON OBSOlEJE         INSPECTIONAL OBSERVATIONS                                                  PAGE 2 of!0 PAGES
+
+109 Holt on St reet                                                                      12/2/2024 - 12/20/2024*
+Winchest er, MA 01890                                                                    FEJ NUMBER
+
+(78 1 )587 - 7500 Fax : (78 1 )587 - 7556                                                3013736415
+
+Scott P. Luce, Chief Executive Officer
+
+CITY. STATE. ZIP CODE. COUNTRY                                          TYPE ESTABLISHMENT INSPECTED
+
+Windsor, CT 06095 - 1024                                                Outsourcing Facility
+
+             deviations due to exceeding the critical, major, and minor defect rate limits during the 100%
+             visual inspection. Your fnm has approximately 60 deviations since October 2023 that were
+             opened due to exceeding the levels of critical, major, and minor defect classification defect
+             levels. For example:
+                i.Deviation 2024-0320 was opened due to exceeding the critical defect limit identified in three
+                  (3) syringes of non-integral or non-functional container. e.g. broken syringe (Defect Rate
+                  Limit (DRL) for critical defects is[[REDACTED-b4]                       1- According to ILP-001-W, part
+                  of the definition of a critical defect is regarding defects that may cause serious adverse
+                  reaction or death to the patient if the product is use. Your fnm's root cause and impact
+                  assessment were not adequate to release Phenylephrine HCl 80 mcg/mL in 0.9% Sodium
+                  Chloride 10 mL fill Syringe (800 mcg/10 mL), Lot[[REDACTED-b4]            I, since the acceptance
+                  qualified limit (AQL) passed, and it was dete1mined that there was no impact identified.
+               ii.Deviation 2024-0329 was opened due to exceeding a critical defect limit rate for 6 non-
+                  integral or non-functional container, e.g. broken syringe, identified and calculated to be a
+                  DRL of 1.6%. (DRL specification is[{ b) (-4)                        I) for Fentanyl Citrate 10
+                  mcg/mL in 0.9% Sodium Chloride 50 mL fill Syringe (500 mcg/50 mL), Lot[(D) -(,4)               1-
+                  After your investigation dete1mined the root cause to be material damaged that was sent from
+                  the syringe manufacturer, your fnm release the batch lot and stated that there was no impact
+                  on additional units since the yield percentage was within the acceptable range at b) <4 and
+                  there were no additional units found during AQL.
+              iii.Deviation 2024-0064 was opened due to exceeding a maj or DRL at [REDACTED-b4] for 8 units rejected
+                  for paiiiculate/material in solution which exceeds the specified limit of (b) (4~ for Fentanyl
+                  Citrate 50mcg/ml in 100ml Bag (5,000 mcg/l 00ml), Lot[(b (4) JExpiration 04/26/2024.
+                  This batch was released based on identifying the pa1iiculate as plasticizer in the inner filling
+                  po1i sealing film of your sterile bag. This was dete1mined to be an inti·insic material to your
+                  process.
+
+REPEAT OBSERVATION
+
+                             Jazmine N Brown, Investigato r                                                                                1 2/20/2024
+OF THIS PAGE                 Samir C Gala, Investigator
+                                                                                                         X
+                                                                                                             -·
+                                                                                                             81;1rit4~Jo\ZMIME N. 8ACMtf
+
+FORM FDA 483 (09/08)                PREVIOUS EDmON OBSOlEJE         INSPECTIONAL OBSERVATIONS                                               PAGE 3 of!0 PAGES
+
+D ISTRICT ADDRESS AND PHONE NUMBER                                                          DATE(S) OF INSPECTION
+
+109 Holt on Street                                                                          12/2/2024 - 12/20/2024*
+Winchester, MA 01890                                                                        FEJ NUMBER
+
+(78 1 )587 - 7500 Fax : (78 1 )587 - 7556                                                   3013736415
+
+Scott P. Luce, Chief Executive Office r
+
+C ITY. STATE. Z IP CODE. COUNTRY                                          TYPE ESTABLISHMENT INSPECTED
+
+Windsor, CT 06095 - 102 4                                                 Out sour cing Facility
+
+OBSERVATION 2
+Your fnm failed to establish written procedures for production and process controls designed to assure
+that the drng products have the identity, strength, purity, and quality that they are pmported or
+represented to possess.
+
+Specifically,
+Your fnm failed to adequately validate the manufacturing process for your sterile injectable products
+across multiple product lines, e.g., Vancomycin, Potassium Chloride, Norepinephrine, Potassium
+Phosphate, Phenylephrine, Diltiazem, and Oxytocin. From October 2023 until December 2024, your
+fnm initiated approximately 24 manufacturing investigations classified as "Confnm ed for potency
+OOS" representing 34 lots of sterile drng products.
+
+Your fnm fails to address the root causes of ''variable potency results" when using commercially
+available sta1ting materials in order to ensure finished drng product produced are made consistently and
+remain within a state of control. Your fnm failed to demonstrate the manufacturing process is capable of
+producing products that consistently meet established specifications and deliver a quality product.
+
+Deviation #                  Lnitiated          Product                Lot Number                                                         Disposition
+DEV-2023-
+0573
+                             10/31/2023 IVancomycin                     b)(4)           I and[(b) 4)                      I               Rejected
+DEV-2023-
+0682
+                             12/7/2023          IVancomycin            [REDACTED-b4]          I and[REDACTED-b4]                      I               Rejected
+DEV-2024-
+                             1/31/2024          Potassium Chloride [REDACTED-b4]              I                                                 Rejected
+0095
+DEV-2024-
+0116
+                             2/12/2024          Norepinephrine          b)(4)           I and[(b) 4)                      I               Rejected
+DEV-2024-
+0129
+                             6/27/2024          Norepinephrine         [REDACTED-b4]          I and[REDACTED-b4]                      I               Rejected
+
+                               Jazmine N Brown, Investigato r                                                                                  12/20/2024
+OF THIS PAGE                   Sami r C Gala, I nvestigat o r
+                                                                                                            X
+                                                                                                                -·
+                                                                                                                81;1rit4~Jo\ZMIME N. 8 ACMtf
+
+FORM FDA 483 (09/08)                  PREVIOUS EDmON OBSOlEJE         INSPECTIONAL OBSERVATIONS                                                 PAGE 4 of!0 PAGES
+
+                                                      DEPARTMENT OF HEALTH AND HUMAN SERVICES
+D ISTRICT ADDRESS AND PHONE NUMBER                                                          DATE(S) OF INSPECTION
+
+109 Holt on Street                                                                          12/2/2024 - 12/20/2024*
+Winchester, MA 01890                                                                        FEJ NUMBER
+
+(781)587- 7500 Fax: (781)587- 7556                                                          3013736415
+
+Scott P. Luce, Chief Executive Officer
+
+C ITY. STATE. Z IP CODE. COUNTRY                                          TYPE ESTABLISHMENT INSPECTED
+
+Windsor, CT 06095 - 102 4                                                 Out sourcing Facility
+
+DEV-2024-
+0134
+                             2/20/2024          IVancomycin HCl        14 lot #s                                                          Rejected
+DEV-2024-
+0137
+                             2/21/2024          Norepinephrine          b)(4)           I and[( b) 4)                     I               Rejected
+DEV-2024-                                       Potassium
+0172
+                             3/14/2024
+                                                Phosphate
+                                                                       (6) (~)          I                                                 Rejected
+DEV-2024-
+0173
+                             3/14/2024          IVancomycin             b)(4)           I                                                 Rejected
+DEV-2024-
+                             3/29/2024          Potassium Chloride I 6)(~)              I                                                 Rejected
+0199
+DEV-2024-
+0263
+                             5/7/2024           IVancomycin            (6) (~)          I                                                 Rejected
+DEV-2024-
+0280
+                             5/9/2024           Phenylephrine           b)(4)           I                                                 Rejected
+DEV-2024-
+0300
+                             5/21/2024          Diltiazem             I 6) (~)          I                                                 Rejected
+DEV-2024-
+                             6/26/2024          Potassium Chloride (6) (~)              I                                                 Rejected
+0335
+DEV-2024-
+0350
+                             7/10/2024          Oxytocin                b)(4)           I                                                 Rejected
+DEV-2024-
+                             7/12/2024          Potassium Chloride I 6)(~)              I                                                 Rejected
+0355
+DEV-2024-
+0361
+                             7/17/2024          Norepinephrine         (6) (~)          I                                                 Rejected
+DEV-2024-
+                             7/22/2024          Oxytocin               [REDACTED-b4]                            b)(4)                      !' Rejected
+0373
+DEV-2024-
+                             9/23/2024          Succinylcholine        [REDACTED-b4]                           [(6) (~)                    !' Rejected
+0468
+
+                              Jazmine N Brown, Investigato r                                                                                   12/20/2024
+OF THIS PAGE                  Samir C Gala, I nvestigat or
+                                                                                                            X
+                                                                                                                -·
+                                                                                                                81;1rit4~Jo\ZMIME N. 8 ACMtf
+
+FORM FDA 483 (09/08)                  PREVIOUS EDmON OBSOlEJE         INSPECTIONAL OBSERVATIONS                                                 PAGE 5 of!0 PAGES
+
+                                                      DEPARTMENT OF HEALTH AND HUMAN SERVICES
+D ISTRICT ADDRESS AND PHONE NUMBER                                                        DATE(S) OF INSPECTION
+
+1 09 Holt on Street                                                                       1 2/2/2024 - 1 2/20/2024*
+                                                                                          FEJ NUMBER
+Winchester, MA 01 890
+                                                                                          301373641 5
+(78 1 )587 - 7500 Fax: (78 1 )587 - 7556
+
+Scott P. Luce, Chief Executive Office r
+
+C ITY. STATE. Z IP CODE. COUNTRY                                         TYPE ESTABLISHMENT INSPECTED
+
+Windsor, CT 06095 - 1 02 4                                               Out sour cing Facility
+
+DEV-2024-
+0532
+                 11/8/2024 IVancomycin             b)(4) I and[( b) 4) I Open
+DEV-2024-
+0548
+                 11/15/2024 IVancomycin            b)(4) I                          Open
+In addition, CAPA-2024-0008 was initiated on March 18,_2024~ for the sterile injectable product line
+Vancomycin, to address the variability of the potency within the compounding process which has not
+been closed. Your procedure, QMS-011, version 13, Corrective and Preventative Action Process, is
+silent with respect to assigning a meaningful timeframe to review, evaluate, and implement an effective
+CAPA.
+
+OBSERVATION 3
+Written procedures are not for the cleaning and maintenance of equipment, including utensils, used in
+the manufacture, processing, packing or holding of a diug product.
+
+Specifically,
+   A. Your facility has not established a procedure for 6)1-11 cleaning of the metal diffusers covering
+       the HEPA filters within the [( 6) (4) I Laminar Air Flow Hoods (LAFH) used to ]lroduce diug                                           I
+       products that are purported to be sterile. Your fom produces approximately (lif!-4 lots of diug
+       products daily across [(6) -(4) I ISO-5 LAFHs located in your clean room suite. For example,
+       on 12/04/2024 vour operator manufactured the following two different diug products in ISO-5
+       LAFH I6Jr4r 1(6) (4 ~) with only a sanitization to the top, bar, walls, and deck of the LAFH,
+       missing the front of the metal diffuser before producing the second diug product manufactured in
+       the same [( 6) (4) I LAFH. Your fnm failed to adequately clean the LAFH to prevent potential
+       cross-contammabon.
+               i.Fentanvl Citrate 2mcg/ml and Bupivacaine HCl in 0.9% Sodium Chloride 250ml bag, Lot
+                [[REDACTED-b4] I, Expiration 01/10/2025.
+              ii.Rocuronium Bromide l0mg/ml 5ml fill 6ml syringe (50mg/5ml), Lot [[REDACTED-b4] I,
+                 Expiration 03/04/2025.
+
+SEE REVERSE                    Jazmine N Bro wn, Investigato r                                                                                   1 2/20/2024
+OF THIS PAGE                   Sami r C Gala, I nvestigat o r
+                                                                                                          X
+                                                                                                              -·
+                                                                                                              81;1rit4~Jo\ZMIME N. 8 ACMtf
+
+FORM FDA 483 (09/08)                  PREVIOUS EDmON OBSOlEJE         INSPECTIONAL OBSERVATIONS                                                   PAGE 6of !0PAGES
+
+                                                    DEPARTMENT OF HEALTH AND HUMAN SERVICES
+
+109 Holton Street                                                                            12/2/2024 - 12/20/2024*
+Winchester, MA 01890                                                                         FEJ NUMBER
+
+(78 1 )587 - 7500 Fax : (78 1 )587 - 7556                                                    3013736415
+
+Scott P. Luce, Chief Executive Officer
+
+CITY. STATE. ZIP CODE. COUNTRY                                              TYPE ESTABLISHMENT INSPECTED
+
+Windsor, CT 06095 - 1024                                                    Outsourcing Facility
+
+      B. Your fnm 's VAL-24-034-FR, Disinfectant Efficacy Study for b 4                         against EM
+         Isolates from the Connecticut Facility Located at 755 Rainbow Road, Windsor, CT 06095, ~ev. l
+         established a [REDACTED-b4] dwell time when cleaning with [[REDACTED-b4]                  Your fnm uses (l:>)1 4~       7.
+         -             to c ean and disinfect all classified areas. Tlie followmg dcliciencies were note~
+         VAL-24-034-FR:
+                i.The fnm 's disinfectant study protocol notes that it was conducted on coupons of materials
+                  (flooring, stainless steel, glass, polypropylene, polyvinylchloride, aluminlllll, ac1ylic,
+                  Reyno bond) only; however, the fmal study repo1t of the disinfectant notes that the study
+                  encompassed stainless steel coupon, polypropylene coupon, one LAFH, an analytical
+                  balance. Totes utilized during production were not included in the study.
+               ii.No evaluation of other organisms, i.e. Bacillus subtilis
+              iii.The application of the sanitizer was not applied in the same manner as that used during
+                  the n01m al cleaning process.
+              iv.Not including the ATCC nlllllbers of the specimens in the protocol
+               v.Not accounting for the longest times when the sanitizer would be exposed to ISO 7
+                  conditions in an open bin and using saturated wipes.
+
+             Accordin to the manufacturers ' instiuctions for [REDACTED-b4] , a minimum contact time of (t>)(4 J
+                            is required to effectively reduce the presence of bacteria, mold and other spore
+             fo1ming organisms. You have no scientific rationale to suppo1t that your 6 4 contact time is
+             sufficient in the destI11ction and removal of microbial contamination in your ISO 5, 7, & 8
+             cleamooms.
+
+OBSERVATION 4
+Equipment used in the manufacture, processing, packing or holding of diug products is not of
+appropriate design to facilitate operations for its intended use and cleaning and maintenance.
+
+SEE REVERSE                  Jazmine N Brown, Investigato r                                                               12/20/2024
+OF THIS PAGE                 Samir C Gala, Investigator
+
+FORM FDA 483 (09/08)                PREVIOUS EDmON OBSOlEJE            INSPECTIONAL OBSERVATIONS                           PAGE 7 of!0 PAGES
+
+109 Holt on Street                                                                         12/2/2024- 12/20/2024*
+Winche s ter, MA 01890                                                                     FEJ NUMBER
+
+(7 81 )58 7- 7500 Fax : (7 81 )58 7- 7556                                                  3013 736415
+
+NAME A NO Tm E OF INDIVIDUAL TO WHOM REPORT ISSUED
+
+Scott P. Luce, Chief Executive Offi c er
+
+SCA Pharma c e utic a ls , LLC                                           755 Rainbow Rd Ste B
+CITY. STATE. ZIP CODE. COUNTRY                                           TYPE ESTABLISHMENT IN SPECTED
+
+Wind sor, CT 06095 - 102 4                                               Out sour c i ng Fac i l ity
+
+Specifically,
+   A. Your fnm fails to rece1iify your ISO-5 Laminar Air Flow Hoods when the metal diffusers, in
+       front of the HEPA filters, are removed, cleaned front and back and then placed back inside the
+       LAFH before resuming n01m al production of diu g products purpo1ied to be sterile. According to
+       your LAFH equipment manual, the metal diffuser should only be taken off by the ce1iifier and
+       your fnm perfo1ms the removal and attachment of the metal diffuser coverings without
+       perfo1ming a risk assessment or scientific rationale for its removal and replacement by your
+       sanitization operators. On 10/22/2024, your fnm removed and cleaned the diffuser on LAFH
+       ~(6} -(4 J and did not rece1iify the LAFH after this operation. Your fnm then compounded
+       Hydi·omorphone HCl 1 mg/mL in 0.9% Sodium Chloride 30 mL fill 35 mL Plungerless Syringe
+       (30 mg/30 mL) Lot [ 6) (-4)       Iin LAFH ~[REDACTED-b4]]on 10/22/2024.
+      B. White totes used in your ISO7 cleanrooms are not smooth and easily cleanable and have handle
+         areas and ridges which are difficult to clean. Your cleaning study, ES-23-026 and validation,
+         VAL-23-074, did not account for these surfaces or the difficult to clean areas. These areas of
+         concern can harbor microorganisms that could contaminate diug product pmpo1ied to be sterile.
+
+OBSERVATION 5
+Batch production and control records do not include complete info1mation relating to the production and
+control of each batch.
+
+Specifically, your fnm failed to adequately calculate the theoretical and actual batch yield steps at each
+phase of the production process for all sterile di11g process. Your fnm's calculated actual batch yield
+steps are not inclusive of all products produced during the manufacturing nm. For example, during the
+production of PhLOCfi}n- i
+                        leJ)hrine HCl 80 mcg/mL in 0.9% Sodium Chloride 10 mL fill Syringe (800 mcg/10
+mL) (KC), Lot: D 4)               I, Expiration: 05/25/2025, t1>H4l units were filled of which 105 units were
+rejected before visual inspection. Your validated theoretical yield is [[REDACTED-b4] I lll your batch
+
+                             J azmine N Brown , Investiga tor                                                                                  12/20/2024
+OF THIS PAGE                 Sami r C Ga l a, I nve s tigato r
+                                                                                                           X
+                                                                                                               -..-·-
+                                                                                                               81;1rit4~ Jo\ZMIME N. 8 ACMtf
+
+FORM FDA 483 (09/08)                PREVIOUS EDmON OBSOlEJE          INSPECTIONAL OBSERVATIONS                                                  PAGE 8 of!0 PAGES
+
+                                                    DEPARTMENT OF HEALTH AND HUMAN SERVICES
+
+109 Holton Street                                                                            12/2/2024 - 12/20/2024*
+Winchester, MA 01890                                                                         FEJ NUMBER
+
+(78 1 )587 - 7500 Fax : (78 1 )587 - 7556                                                    3013736415
+
+Scott P. Luce, Chief Executive Officer
+
+CITY. STATE. ZIP CODE. COUNTRY                                              TYPE ESTABLISHMENT INSPECTED
+
+Windsor, CT 06095 - 1024                                                    Outsourcing Facility
+
+record. Your fom Qroceeded to the next production step when the actual yield failed to meet the
+validated range of[[REDACTED-b4] I.
+
+OBSERVATION 6
+Procedures designed to prevent microbiological contamination of mug products pmpo1ting to be sterile
+are not established and followed.
+
+Specifically, your operators were observed utilizing sterile goggles that are not designed to prevent
+microbial contamination. The sterile goggles have holes on the top and bottom allowing for potential
+paiticulates from operator's skin to have egress. The sterile goggles are a pait of the sterile gowning used
+for operators in your cleamoom and when preparing sterile mu g product in your [[REDACTED-b4] I ISO-5
+Laminar Air Flow Hood. For example, on 07/16/2024, an excursion, EXC-2024-0173, repo1t was
+initiated due to a recove1y of 1 CFU/plate (specification [(6) (4 )         I) identified as Staphylococcus
+epidermis and, separately, Staphylococcus warneri in the ISO-5 environment left, right, and center
+viable surface samples taken during the production of Phenvleohrine HCl 80 mcg/mL in 0.9% Sodium
+Chloride 10 mL fill Syringe (800 mcg/10 mL) (KC) Lot[[REDACTED-b4] I Expiration 01/12/2025.
+
+OBSERVATION 7
+Aseptic processing ai·eas are deficient regarding the system for monitoring environmental conditions.
+
+Specifically,
+
+Section 10.2.1.2 of SOP # LAB-007-W, Environmental and Personal Monitoring ofClassified Areas,
+Revision: 37, states "A minimum of one (1) active viable air sample must be collected(6 ) (4)        I
+during compounding activities." Your film's procedure is deficient in that you do not collect active
+viable air environmental monitoring samples that ai·e representative of the beginning, middle, and end
+manufacturing process. For example, during the~I:>) (4J manufacturing process for sterile mug product
+Oxytocin 30 units added to 0.9% Sodium Chloride 500 mL Bag, Lot[(b (4) I, Expiration
+02/09/2025, only one (1) active viable air sample is collected during production activities. The same
+
+                             Jazmine N Brown, Investigato r                                                                                    12/20/2024
+OF THIS PAGE                 Samir C Gala, Investigator
+                                                                                                             X
+                                                                                                                 -·
+                                                                                                                 81;1rit4~Jo\ZMIME N. 8ACMtf
+
+FORM FDA 483 (09/08)                PREVIOUS EDmON OBSOlEJE            INSPECTIONAL OBSERVATIONS                                                PAGE 9 of!0 PAGES
+
+109 Holton Street                                                                        12/2/2024- 12/20/2024*
+Winchester, MA 01890                                                                     FEJ NUMBER
+
+(781)587 - 7500 Fax : (781)587 - 7556                                                    3013736415
+
+Scott P. Luce, Chief Executive Office r
+
+CITY. STATE. ZIP CODE. COUNTRY                                          TYPE ESTABLISHMENT INSPECTED
+
+Windsor, CT 06095 - 102 4                                               Out sour cing Facility
+
+practice is utilized for the ~l5) (4~ manufacturing Qroduction for Succinylcholine Chloride 20 mg/mL 10
+mL fill Syringe (200 mg/10 mL) Lot: [{b) (4)         I, Expiration: 05-Dec-2024. There is no assurance the
+one active viable air sample is representative of the entire manufacturing process for the production of
+sterile mug products.
+
+*DATES OF INSPECTION
+12/02/2024(Mon), 12/03/2024(Tue), 12/04/2024(Wed), 12/05/2024(Thu), 12/06/2024(Fri),
+12/09/2024(Mon), 12/10/2024(Tue), 12/11/2024(Wed), 12/12/2024(Thu), 12/13/2024(Fri),
+12/16/2024(Mon), 12/17/2024(Tue), 12/19/2024(Thu), 12/20/2024(Fri)
+
+SEE REVERSE                  Jazmine N Brown, Investigator                                                        12/20/2024
+OF THIS PAGE                 Sami r C Gala, I nvestigat o r
+
+FORM FDA 483 (09/08)                PREVIOUS EDmON OBSOlEJE         INSPECTIONAL OBSERVATIONS                     PAGE 10 of!0 PAGES

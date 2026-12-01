@@ -1,0 +1,1705 @@
+{
+  "document_id": "eir_fei3011834594_2020_10_16_juno_therapeutics_inc_147869",
+  "document_path": "",
+  "chunks_processed": 1,
+  "entities": [
+    {
+      "name": "Juno Therapeutics (FEI 3011834594)",
+      "entity_type": "ESTABLISHMENT",
+      "attributes": {
+        "fei": "3011834594",
+        "firm_name_printed": "Juno Therapeutics lnc; Juno Therapeutics, lnc. a Celgene Company; Juno Therapeutics Inc",
+        "site_name": "Juno Manufacturing Plant (JuMP)",
+        "address": "1522 217th Pl SE",
+        "city": "Bothell",
+        "state": "WA",
+        "zip": "98021-7617",
+        "country": "USA",
+        "establishment_type": "CAR-T Cell Therapy Manufacturer"
+      },
+      "confidence": 0.98,
+      "context": "This site, Juno Therapeutics, lnc. a Celgene Company, 1522 217 Pl. SE, Bothell, WA. 98021 (FEI: 3011834594)"
+    },
+    {
+      "name": "Celgene",
+      "entity_type": "FIRM",
+      "attributes": {
+        "firm_name_printed": "Celgene Corporation",
+        "relationship": "acquired Juno Therapeutics in 2018"
+      },
+      "confidence": 0.88,
+      "context": "Juno Therapeutics subsequently was acquired by Celgene Corporation and Bristol-Meyers Squibb Company (BMS), in 2018 and 2019, respectively"
+    },
+    {
+      "name": "Bristol Myers Squibb",
+      "entity_type": "FIRM",
+      "attributes": {
+        "firm_name_printed": "Bristol-Meyers Squibb Company (BMS); Bristol Myers Squibb",
+        "relationship": "acquired Celgene in 2019"
+      },
+      "confidence": 0.88,
+      "context": "In 2018 Celgene acquired Juno Therapeutics, Inc. and in 2019 Bristol Myers Squibb acquired Celgene."
+    },
+    {
+      "name": "FEI3011834594/2020-10-07..2020-10-16",
+      "entity_type": "INSPECTION",
+      "attributes": {
+        "start_date": "2020-10-07",
+        "end_date": "2020-10-16",
+        "issue_date": "2020-10-16",
+        "inspection_days": "2020-10-07..2020-10-09, 2020-10-13..2020-10-16",
+        "district": "OBPO Team Biologics (CBER/OCBQ/DMPQ PLI assignment)",
+        "inspection_type": "pre-license",
+        "bla": "125714/0",
+        "compliance_program": "7345.848",
+        "first_inspection": true,
+        "observation_count": 6,
+        "record_type": "EIR",
+        "record_date": "2020-10-16",
+        "eir_signed_date": "2020-11-20",
+        "closeout_date": "2020-10-16",
+        "response_commitments": "Firm committed to send a written response to FDA within 15 working days",
+        "samples_collected": false,
+        "refusals": false,
+        "discussion_items": "PR-1: Adverse Event SOP SOP-G-500 lacks criteria for post-marketing 15-day Alert Reports and literature/post-marketing study AEs; SOP WP-USA-704 lacks periodic-report AE types | EL-1: QA did not fully review corrective actions for adverse mold trends 2018-2020 (8 deviations, 8 CAPAs; CAPA effectiveness checks inadequate; DEV-2020-02629 to be re-opened, DCC-003807 to revise SOP-000525) | EL-2: disinfectant efficacy not established on JuMP surfaces (SOP-000183; study done at Celgene Summit NJ site; JuMP study anticipated January 2021) | EL-3: SOP-001244 sterility inoculation procedure not followed (wet surface not allowed to dry); DEV-2020-03100 opened | EL-4: WIN-000149 EM sample hold time not supported by hold-time study; DCC-003813 to reduce hold time; firm commits to hold time study | EL-5: expiry of [redacted] sanitizer/material not established (SOP-000129 section 8.2.3) | EL-6: endotoxin assay accessories not suitable for intended use (adsorption, beta-glucan); CAPA-2020-01059 initiated | Other concerns: EM frequency risk assessment RPT-001088 lacks rationale; aseptic gowning only demonstrated; sterile garment package integrity not assured; shared cleaning buckets for ISO and CNC areas; no written procedure for cleaning [redacted] in BSC"
+      },
+      "confidence": 0.96,
+      "context": "The Pre-License Inspection (PLI) of this CAR-T Manufacturer was assigned per eNSpect Assignment #183399 and a CBER/OCBQ/DMPQ PLI Assignment for BLA STN# 125714/0"
+    },
+    {
+      "name": "Prabhu Raju",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "investigator",
+        "title": "Investigator",
+        "name_printed": "Prabhu P Raju",
+        "office": "OBPO, Team Biologics Branch/Division I"
+      },
+      "confidence": 0.97,
+      "context": "Prabhu P Raju, Investigator - OBPO, Team Biologics"
+    },
+    {
+      "name": "Eileen Liu",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "investigator",
+        "title": "Investigator",
+        "name_printed": "Eileen A Liu",
+        "office": "OBPO Team Biologics Branch/Division II"
+      },
+      "confidence": 0.97,
+      "context": "Eileen A Liu, Investigator - OBPO Team Biologics"
+    },
+    {
+      "name": "Snehal Patel",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_official",
+        "title": "Vice President, Site Head Bothell",
+        "name_printed": "Snehal S. Patel",
+        "title_alt": "VP Global Manufacturing Network"
+      },
+      "confidence": 0.97,
+      "context": "The Site Head is Mr. Snehal Patel , Vice President, Site Head, Bothell."
+    },
+    {
+      "name": "Jeffrey Masten",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_staff",
+        "title": "Vice President, Quality Site Head (Bothell)",
+        "name_printed": "Jeffrey L. Masten",
+        "received_fda_482": true
+      },
+      "confidence": 0.93,
+      "context": "The top officials at the site are Mr. Jeffrey L. Masten, Vice President, Head of Site Quality"
+    },
+    {
+      "name": "Brett Johnston",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_staff",
+        "title": "Senior Director, Quality Assurance Operations",
+        "name_printed": "Brett A Johnston"
+      },
+      "confidence": 0.93,
+      "context": "Brett A Johnston - Senior Director, Quality Assurance Operations"
+    },
+    {
+      "name": "Anne Shandy",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_staff",
+        "title": "Director, Quality Systems",
+        "name_printed": "Anne L. Shandy"
+      },
+      "confidence": 0.93,
+      "context": "Anne L. Shandy - Director, Quality Systems"
+    },
+    {
+      "name": "Brian Christin",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_staff",
+        "title": "Director, Product Technical Stewardship, Cell Therapy Global MS&T",
+        "name_printed": "Brian R. Christin"
+      },
+      "confidence": 0.93,
+      "context": "Brian R. Christin Director, Product Technical Stewardship, Cell Therapy Global MS&T"
+    },
+    {
+      "name": "Mary Mallaney",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_staff",
+        "title": "Director, Early CMC Portfolio and Technical Writing",
+        "name_printed": "Mary F. Mallaney"
+      },
+      "confidence": 0.93,
+      "context": "Ms. Mary F. Mallaney, Director, Early CMC Portfolio and Technical Writing"
+    },
+    {
+      "name": "Michael Barlow",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_staff",
+        "title": "Associate Director, Manufacturing Operations",
+        "name_printed": "Michael C. Barlow"
+      },
+      "confidence": 0.93,
+      "context": "Michael C. Barlow Associate Director, Manufacturing Operations"
+    },
+    {
+      "name": "Quyen Huynh",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_staff",
+        "title": "Director, QC",
+        "name_printed": "Quyen L. Huynh"
+      },
+      "confidence": 0.93,
+      "context": "Quyen L. Huynh - Director, QC"
+    },
+    {
+      "name": "Frances Browder",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_staff",
+        "title": "Director, QC Microbiology",
+        "name_printed": "Frances Browder"
+      },
+      "confidence": 0.93,
+      "context": "Frances Browder - Director, QC"
+    },
+    {
+      "name": "Heidi Davis",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_staff",
+        "title": "Sr. Director, Quality",
+        "name_printed": "Heidi A. Davis"
+      },
+      "confidence": 0.93,
+      "context": "Ms. Heidi A. Davis (Sr. Director, Quality)"
+    },
+    {
+      "name": "Alford Terry",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_staff",
+        "title": "Manager, Doc Control",
+        "name_printed": "Alford Terry"
+      },
+      "confidence": 0.93,
+      "context": "Mr. Alford Terry (Manager, Doc Control)"
+    },
+    {
+      "name": "Chris Knecht",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_staff",
+        "title": "Associate Director, Supplier Quality",
+        "name_printed": "Chris D. Knecht"
+      },
+      "confidence": 0.93,
+      "context": "Chris D. Knecht (Associate Director, Supplier Quality)"
+    },
+    {
+      "name": "Thomas Blake",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_staff",
+        "title": "Associate Director, QA",
+        "name_printed": "Thomas M. B lake"
+      },
+      "confidence": 0.93,
+      "context": "Thomas M. B lake (Associate Director, QA)"
+    },
+    {
+      "name": "Matt Morgan",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_staff",
+        "title": "Validation Engineer III",
+        "name_printed": "Matt Morgan"
+      },
+      "confidence": 0.93,
+      "context": "Mr. Matt Morgan, Validation Engineer ITT"
+    },
+    {
+      "name": "Kauser Hussain",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_staff",
+        "title": "Associate Director, QC",
+        "name_printed": "Kauser Hussain"
+      },
+      "confidence": 0.93,
+      "context": "Ms. Kauser Hussain {Associate Director, QC)"
+    },
+    {
+      "name": "Tara Byerly",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_staff",
+        "title": "Manager, QC",
+        "name_printed": "Tara K. Byerly"
+      },
+      "confidence": 0.93,
+      "context": "Ms. Tara K. Byerly (Manager, QC)"
+    },
+    {
+      "name": "Donald Ane",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_staff",
+        "title": "Sr. Manager, Manufacturing",
+        "name_printed": "Donald M. Ane"
+      },
+      "confidence": 0.93,
+      "context": "Mr. Donald M. Ane (Sr. Manager, Manufacturing)"
+    },
+    {
+      "name": "Adam Barrios",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_staff",
+        "title": "Manager, QC",
+        "name_printed": "Adam F. Barrios"
+      },
+      "confidence": 0.93,
+      "context": "Mr. Adam F. Barrios (Manger, QC)"
+    },
+    {
+      "name": "David Chu",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_staff",
+        "title": "Senior Manager, Supply Chain",
+        "name_printed": "David Chu"
+      },
+      "confidence": 0.93,
+      "context": "Mr. David Chu, Senior Manager, Supply C hain"
+    },
+    {
+      "name": "Tom Chui",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_staff",
+        "title": "Warehouse Manager",
+        "name_printed": "Tom Chui"
+      },
+      "confidence": 0.93,
+      "context": "Mr. Tom Chui, Warehouse Manager"
+    },
+    {
+      "name": "David Chew",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_staff",
+        "title": "Warehouse Manager",
+        "name_printed": "David Chew"
+      },
+      "confidence": 0.93,
+      "context": "with Mr. David Chew,"
+    },
+    {
+      "name": "Matthew Whitaker",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_staff",
+        "title": "Manager, Quality Assurance",
+        "name_printed": "Matthew C. Whitaker",
+        "name_printed_alt": "Matthew C. Whittaker"
+      },
+      "confidence": 0.93,
+      "context": "Mr. Matthew C. Whitaker, Manager, Quality Assurance"
+    },
+    {
+      "name": "Ciandra Barber",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_staff",
+        "title": "Sr. Manager, GMP Training",
+        "name_printed": "Ciandra R. Barber"
+      },
+      "confidence": 0.93,
+      "context": "Ms. Ciandra R. Barber (Sr. Manager, GMP Training)"
+    },
+    {
+      "name": "Maria Brown",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_staff",
+        "title": "Vice President Global Cell Therapy Quality",
+        "name_printed": "Maria Brown"
+      },
+      "confidence": 0.9,
+      "context": "Maria Brown Vice President Global Cell Therapy Quality Bristol Myers Squibb"
+    },
+    {
+      "name": "Ann Lee",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_staff",
+        "title": "Senior Vice President and Head of Cell Therapy Development & Operations",
+        "name_printed": "Ann Lee",
+        "employer_site": "Juno Therapeutics, 400 Dexter Ave N, Seattle (FEI 3010932912)"
+      },
+      "confidence": 0.9,
+      "context": "Ann Lee Senior Vice President and Head of Cell Therapy Development & Operations Juno Therapeutics, Inc."
+    },
+    {
+      "name": "Lisocabtagene maraleucel",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "lisocabtagene maraleucel",
+        "code": "JCAR017",
+        "brand": "Breyanzi",
+        "strength": "50-110 x 10^6 CAR-positive viable T cells per dose",
+        "dosage_form": "cell suspension for intravenous infusion",
+        "product_type": "biologic",
+        "bla": "125714/0",
+        "name_printed": "JCAR0l 7\u00ae (liso-cel); lisocabtagene maraleucel"
+      },
+      "confidence": 0.95,
+      "context": "Two clinical products, JCAR0 l 7 (lisocabtagene maraleucel) and"
+    },
+    {
+      "name": "Quality System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "Six systems were covered during this inspection"
+    },
+    {
+      "name": "Production System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "Six systems were covered during this inspection"
+    },
+    {
+      "name": "Laboratory Control System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "Six systems were covered during this inspection"
+    },
+    {
+      "name": "Investigations and OOS",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "There were deficiencies noted with the NOE classification and DEV 20 19-03442"
+    },
+    {
+      "name": "CAPA Effectiveness",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "CAPA effectiveness checks were not conducted for the im lemented corrections"
+    },
+    {
+      "name": "Supplier Control",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "The reliability of CoA from the vendor supplying [REDACTED-b4]"
+    },
+    {
+      "name": "Written Procedures",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "SOP-000512 does not specify when in the manufacturing process"
+    },
+    {
+      "name": "Batch Records",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "but the inspection is not documented concurrently in the applicable section of the [REDACTED-b4] electronic batch record."
+    },
+    {
+      "name": "Aseptic Practice",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "observed the following deficient aseptic practice."
+    },
+    {
+      "name": "Environmental Monitoring",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "showed discrepant enumeration results."
+    },
+    {
+      "name": "Training",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "Training does not appear effective."
+    },
+    {
+      "name": "Laboratory Controls",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "Laboratory controls do not include the establishment of scientificaUy sound and appropriate specifications and test procedures"
+    },
+    {
+      "name": "Release Testing",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "Appearance test is used for DP release."
+    },
+    {
+      "name": "Data Integrity",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "EM viable colony recoveries should be accurately enumerated, adequately verified, and appropriately reported to assure data integrity."
+    },
+    {
+      "name": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "There is a failure to thoroughly review any unexplained discrepancy, the failure of a batch or any of its components to meet any of its specifications, whether or not the batch has been already distributed."
+      },
+      "confidence": 0.95,
+      "context": "t.There is a failure to thoroughly review any unexplained discrepancy, the failure of a batch or any of its components to meet any of its specifications, whether or not the batch has been already distributed."
+    },
+    {
+      "name": "Written records of investigations into unexplained discrepancies do not always include the conclusions and follow-up",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Written records of investigations into unexplained discrepancies, the failure of a batch or any of its components to meet specifications, do not always include the appropriate conclusions and follow-up."
+      },
+      "confidence": 0.9,
+      "context": "2. Written records of investigations into unexplained discrepancies, the failure of a batch or any of its components to meet specifications, do not always include the appropriate conclusions and follow-up."
+    },
+    {
+      "name": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established and followed",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established or followed."
+      },
+      "confidence": 0.9,
+      "context": "4. Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established or followed."
+    },
+    {
+      "name": "Laboratory controls do not include the establishment of scientifically sound and appropriate specifications, standards, sampling plans and test procedures designed to assure that drug products conform to appropriate standards of identity, strength, quality and purity",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Laboratory controls do not include the establishment of scientificaUy sound and appropriate specifications and test procedures designed to assure that drug products conform to appropriate standards of identify, strength, quality and purity."
+      },
+      "confidence": 0.85,
+      "context": "5. Laboratory controls do not include the establishment of scientificaUy sound and appropriate specifications and test procedures designed to assure that drug products conform to appropriate standards of identify, strength, quality and purity."
+    },
+    {
+      "name": "Deviations from written test procedures are not justified to assure compliance with established specifications and standards",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Deviations from written test procedures are not justified to assure compliance with established specifications and standards."
+      },
+      "confidence": 0.95,
+      "context": "6. Deviations from written test procedures are not justified to assure compliance with established specifications and standards."
+    },
+    {
+      "name": "21 CFR 211.192",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.85,
+      "context": "There is a failure to thoroughly review any unexplained discrepancy, the failure of a batch or any of its components to meet any of its specifications"
+    },
+    {
+      "name": "21 CFR 211.113(b)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.83,
+      "context": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established or followed."
+    },
+    {
+      "name": "21 CFR 211.160(b)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.78,
+      "context": "Laboratory controls do not include the establishment of scientificaUy sound and appropriate specifications and test procedures"
+    },
+    {
+      "name": "21 CFR 211.160(a)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.85,
+      "context": "Deviations from written test procedures are not justified to assure compliance with established specifications and standards."
+    },
+    {
+      "name": "Deviation report",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "DEV-2019-03442, DEV-2020-02527, DEV-2020-02599, DEV-2020-02726"
+      },
+      "confidence": 0.88,
+      "context": "DEV-2019-03442 (Critical Classification), created on 10Dec2019"
+    },
+    {
+      "name": "Deviation management procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "SOP-001145"
+      },
+      "confidence": 0.88,
+      "context": "Attachment C (GMP [REDACTED-b4]_________ Investigations) of the Global Deviation SOP, SOP- 001145, dated 07Jun2019"
+    },
+    {
+      "name": "CAPA procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "SOP-001151"
+      },
+      "confidence": 0.88,
+      "context": "A CAPA with Effectiveness Checks, per SOP-001151 , GlobaJ CAPA Management, dated l 7Dec2018, was not opened specifically for DEV-2019-03442"
+    },
+    {
+      "name": "Certificate of analysis",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "note": "vendor CoA for raw material"
+      },
+      "confidence": 0.88,
+      "context": "The Certificate of Analysis showing the negative result is included in Exhibit PRI 8."
+    },
+    {
+      "name": "Clinical impact analysis",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.88,
+      "context": "The cl i.nical impact analysis is included in Exhibit PR 19."
+    },
+    {
+      "name": "OOS investigation",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "missing": true,
+        "note": "no vendor OOS investigation"
+      },
+      "confidence": 0.88,
+      "context": "DEV-2019-03442 did not include an OOS investigation conducted by the [REDACTED-b4] vendor"
+    },
+    {
+      "name": "Change control",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "DCR-2019-10831"
+      },
+      "confidence": 0.88,
+      "context": "The change, DCR-2019- 10831 , from"
+    },
+    {
+      "name": "Microbial contamination response procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "SOP-000236"
+      },
+      "confidence": 0.88,
+      "context": "SOP-000236, Microbial Contamination Response, dated 02Apr2020, requires a deviation be initiated in the event of suspected contamination."
+    },
+    {
+      "name": "Deviation classification strategy",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "Exhibit PR27"
+      },
+      "confidence": 0.88,
+      "context": "Exhibit PR27, Deviation Severity Classification Strategy, page three, states that for NOE deviations a Root Cause Investigation is not conducted"
+    },
+    {
+      "name": "Manufacturing material visual inspection procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "SOP-000512"
+      },
+      "confidence": 0.88,
+      "context": "SOP-000512 does not specify when in the manufacturing process CDS and CD4 intermediate materials, CMAT and AMAT, and their immediate containers are inspected for leaks."
+    },
+    {
+      "name": "Electronic batch record",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.88,
+      "context": "but the inspection is not documented concurrently in the applicable section of the [REDACTED-b4] electronic batch record."
+    },
+    {
+      "name": "Environmental monitoring program",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "SOP-000567"
+      },
+      "confidence": 0.88,
+      "context": "SOP-000567, entitled \"ISO"
+    },
+    {
+      "name": "Training record",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.88,
+      "context": "Records show both had completed training in aseptic operations. However, training did not appear effective due to observed deficient practices."
+    },
+    {
+      "name": "Bacterial endotoxin test method",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "MET-000054"
+      },
+      "confidence": 0.88,
+      "context": "MET-000054, entitled \"Bacterial Endotoxin Test Method\", VS.O is deficient in that it fails to specify the minimum time required"
+    },
+    {
+      "name": "Appearance by visual inspection test method",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "MET-001013"
+      },
+      "confidence": 0.88,
+      "context": "I discussed MET-001013, entitled \"Appearance by Visual Inspection\", V6.0, effective 09/21/2020"
+    },
+    {
+      "name": "LIMS",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.88,
+      "context": "results recorded in LIMS earlier the same day."
+    },
+    {
+      "name": "Microbial enumeration procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "SOP-000229"
+      },
+      "confidence": 0.88,
+      "context": "Microbial enumeration is to count and record Colony Forming Unit (CFU) on EM or bioburden"
+    },
+    {
+      "name": "Cryopreservation room",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "redacted": true
+      },
+      "confidence": 0.8,
+      "context": "On August 29, 2020 in Cryopreservation Room"
+    },
+    {
+      "name": "Pipette",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "kind": "equipment"
+      },
+      "confidence": 0.85,
+      "context": "Pipette _ (b)_(4) _ _ Found to be Out of Process Tolerance During On Demand Calibration."
+    },
+    {
+      "name": "QC laboratory",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "room_names": "Analytical Chemistry Laboratory; Environmental Monitoring Laboratory; Microbiology Laboratory",
+        "redacted": true
+      },
+      "confidence": 0.88,
+      "context": "On 10/13/2020, in the Analytical Chemistry Laboratory, Rm -[REDACTED-b4]\u2022"
+    },
+    {
+      "name": "FEI3011834594/2020-10-16/OBS1",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "1",
+        "record_type": "EIR",
+        "repeat_flag": false,
+        "hedged": false,
+        "headline": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed",
+        "sub_items": "a, b, c, d",
+        "redacted": true,
+        "evidence_summary": "DEV-2019-03442 (critical; contract-lab positive result vs vendor CoA negative for a raw material lot) was inadequate: vendor CoA reliability not established, clinical impact analysis omitted adverse events for JCAR017 patients, no CAPA with effectiveness checks per SOP-001151, and no vendor OOS investigation per SOP-001145 Attachment C.",
+        "firm_verbal_response": "The firm voiced no objection to this FDA483 Inspection Observation. Earlier, Mr. Johnston stated corrections were in the deviation so a CAPA was not initiated."
+      },
+      "confidence": 0.96,
+      "context": "t.There is a failure to thoroughly review any unexplained discrepancy, the failure of a batch or any of its components to meet any of its specifications, whether or not the batch has been already distributed."
+    },
+    {
+      "name": "FEI3011834594/2020-10-16/OBS1: change process per DCR-2019-10831",
+      "entity_type": "CORRECTIVE_ACTION",
+      "attributes": {
+        "status": "completed",
+        "identifier": "DCR-2019-10831, DEV-2019-03089",
+        "retraining_only": false
+      },
+      "confidence": 0.75,
+      "context": "was the correction for this Deviatio~ DEV 2019-03089, and DEV 2019-03442."
+    },
+    {
+      "name": "FEI3011834594/2020-10-16/OBS1: replace material and clean QC/Microbiology locations",
+      "entity_type": "CORRECTIVE_ACTION",
+      "attributes": {
+        "status": "completed",
+        "identifier": "DEV-2019-03442",
+        "retraining_only": false,
+        "note": "corrections listed in DEV-2019-03442 Executive Summary; investigator says they should have been a formal CAPA with effectiveness checks"
+      },
+      "confidence": 0.75,
+      "context": "the summary of the corrections listed, includjng the replacement of-[REDACTED-b4]"
+    },
+    {
+      "name": "FEI3011834594/2020-10-16/OBS2",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "2",
+        "record_type": "EIR",
+        "repeat_flag": false,
+        "hedged": false,
+        "headline": "Written records of investigations into unexplained discrepancies, the failure of a batch or any of its components to meet specifications, do not always include the appropriate conclusions and follow-up",
+        "sub_items": "a, b, c",
+        "redacted": true,
+        "evidence_summary": "Three events (DEV-2020-02527 suspected contamination of CD8 CMAT, DEV-2020-02599 out-of-tolerance QC pipette with JCAR017 lots having invalid results, DEV-2020-02726 operator error with viral vector) were classified Notice of Event only, so no root cause analysis or CAPA with effectiveness checks was performed.",
+        "firm_verbal_response": "The firm voiced no objection to this FDA483 Inspection Observation. During the inspection Mr. Johnston stated the events were classified NOE Only because the root cause was known."
+      },
+      "confidence": 0.95,
+      "context": "2. Written records of investigations into unexplained discrepancies, the failure of a batch or any of its components to meet specifications, do not always include the appropriate conclusions and follow-up."
+    },
+    {
+      "name": "FEI3011834594/2020-10-16/OBS3",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "3",
+        "record_type": "EIR",
+        "repeat_flag": false,
+        "hedged": false,
+        "headline": "The written procedure for Manufacturing Material Visual Inspection, SOP-000512, does not specify when in the manufacturing process CD8 and CD4 intermediate materials, CMAT and AMAT, and their immediate containers are inspected for leaks",
+        "headline_basis": "first_sentence",
+        "sub_items": "a, b",
+        "redacted": true,
+        "evidence_summary": "Intermediate CD8/CD4 Cryopreserved Material (CMAT) and Activated Material (AMAT) are inspected for leaks on receipt but the inspection is not documented concurrently in the electronic batch record.",
+        "firm_verbal_response": "The firm voiced no objection. During the inspection Mr. Johnston said SOP-000512 applies to inspecting for leaks."
+      },
+      "confidence": 0.93,
+      "context": "3. The written procedure for Manufacturing Material Visual Inspection, SOP-000512, dated 20Jun2020, defines the method used to inspect raw, intermediate, and Formulated Drug Product (FDP) materials for foreign particulates and defects"
+    },
+    {
+      "name": "FEI3011834594/2020-10-16/OBS4",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "4",
+        "record_type": "EIR",
+        "repeat_flag": false,
+        "hedged": false,
+        "headline": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established or followed",
+        "sub_items": "a, b",
+        "redacted": true,
+        "evidence_summary": "During aseptic filling of a DP lot on 10/08/2020 an aseptic verifier sanitized his gloves immediately before glove personnel monitoring, and an operator handled multiple wipes after surface monitoring before glove PM, contrary to SOP-000567 sections 15.2 and 13.6.",
+        "firm_verbal_response": "The firm voiced no objection to this FDA-483 item during the close-out of the inspection."
+      },
+      "confidence": 0.95,
+      "context": "4. Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established or followed."
+    },
+    {
+      "name": "FEI3011834594/2020-10-16/OBS4: open DEV-2020-03108 on glove sanitization before PM",
+      "entity_type": "CORRECTIVE_ACTION",
+      "attributes": {
+        "status": "committed",
+        "identifier": "DEV-2020-03108",
+        "sub_item": "4a",
+        "retraining_only": false
+      },
+      "confidence": 0.8,
+      "context": "Management acknowledged this observation. DEV-2020-03108 was initiated to address the observed deficient practice."
+    },
+    {
+      "name": "FEI3011834594/2020-10-16/OBS5",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "5",
+        "record_type": "EIR",
+        "repeat_flag": false,
+        "hedged": false,
+        "headline": "Laboratory controls do not include the establishment of scientifically sound and appropriate specifications and test procedures designed to assure that drug products conform to appropriate standards of identity, strength, quality and purity",
+        "sub_items": "a, b",
+        "redacted": true,
+        "evidence_summary": "(a) Bacterial Endotoxin Test Method MET-000054 V8.0 does not specify the minimum time required to ensure release of endotoxin adhered to containers; (b) on 10/13/2020 an analyst performing DP appearance testing did not follow MET-001013 sections 11.6 and 11.7.1 for reference standards and sample handling.",
+        "firm_verbal_response": "The firm voiced no objection to this FDA-483 item during the close-out of the inspection."
+      },
+      "confidence": 0.94,
+      "context": "5. Laboratory controls do not include the establishment of scientificaUy sound and appropriate specifications and test procedures designed to assure that drug products conform to appropriate standards of identify, strength, quality and purity."
+    },
+    {
+      "name": "FEI3011834594/2020-10-16/OBS5: open CAPA-2020-01059 on endotoxin test method",
+      "entity_type": "CORRECTIVE_ACTION",
+      "attributes": {
+        "status": "committed",
+        "identifier": "CAPA-2020-01059",
+        "sub_item": "5a",
+        "retraining_only": false,
+        "also_addresses": "EIR discussion item EL-6 (endotoxin assay accessories)"
+      },
+      "confidence": 0.8,
+      "context": "Management acknowledged my concern. CAPA-2020-01059 was initiated to address the observed deficiency."
+    },
+    {
+      "name": "FEI3011834594/2020-10-16/OBS5: open DEV-2020-03113 on appearance test not followed",
+      "entity_type": "CORRECTIVE_ACTION",
+      "attributes": {
+        "status": "committed",
+        "identifier": "DEV-2020-03113",
+        "sub_item": "5b",
+        "retraining_only": false
+      },
+      "confidence": 0.8,
+      "context": "Management acknowledged my concerns. DEV-2020-031 13 was initiated to address the observed deficiencies."
+    },
+    {
+      "name": "FEI3011834594/2020-10-16/OBS6",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "6",
+        "record_type": "EIR",
+        "repeat_flag": false,
+        "hedged": false,
+        "headline": "Deviations from written test procedures are not justified to assure compliance with established specifications and standards",
+        "redacted": true,
+        "evidence_summary": "On 10/07/2020 in the Environmental Monitoring Laboratory, EM plates already enumerated, second-verified and recorded in LIMS showed discrepant colony counts on re-examination, confirmed by firm management; training in colony counting was not effective.",
+        "firm_verbal_response": "The firm voiced no objection to this FDA-483 item during the close-out of the inspection."
+      },
+      "confidence": 0.96,
+      "context": "6. Deviations from written test procedures are not justified to assure compliance with established specifications and standards."
+    },
+    {
+      "name": "FEI3011834594/2020-10-16/OBS6: open DEV-2020-02989 on EM enumeration discrepancies",
+      "entity_type": "CORRECTIVE_ACTION",
+      "attributes": {
+        "status": "committed",
+        "identifier": "DEV-2020-02989",
+        "retraining_only": false
+      },
+      "confidence": 0.8,
+      "context": "Firm's management acknowledged my concern. DEV-2020-02989 was opened during the current audit to address the observed deficiency."
+    }
+  ],
+  "relations": [
+    {
+      "relation_type": "OWNS",
+      "source_entity": "Celgene",
+      "target_entity": "Juno Therapeutics (FEI 3011834594)",
+      "confidence": 0.88,
+      "evidence": "This site, Juno Therapeutics, lnc. a Celgene Company, 1522 217 Pl. SE, Bothell, WA. 98021"
+    },
+    {
+      "relation_type": "OWNS",
+      "source_entity": "Bristol Myers Squibb",
+      "target_entity": "Juno Therapeutics (FEI 3011834594)",
+      "confidence": 0.85,
+      "evidence": "In 2018 Celgene acquired Juno Therapeutics, Inc. and in 2019 Bristol Myers Squibb acquired Celgene."
+    },
+    {
+      "relation_type": "HAS_INSPECTION",
+      "source_entity": "Juno Therapeutics (FEI 3011834594)",
+      "target_entity": "FEI3011834594/2020-10-07..2020-10-16",
+      "confidence": 0.97,
+      "evidence": "The current 10/7-16/2020 Pre-License Inspection (PLI) noted the following observations"
+    },
+    {
+      "relation_type": "INSPECTS",
+      "source_entity": "Prabhu Raju",
+      "target_entity": "FEI3011834594/2020-10-07..2020-10-16",
+      "confidence": 0.97,
+      "evidence": "This was a team inspection conducted by Prabhu P. Raju, Investigator, Investigator and Eileen Liu Investigator"
+    },
+    {
+      "relation_type": "INSPECTS",
+      "source_entity": "Eileen Liu",
+      "target_entity": "FEI3011834594/2020-10-07..2020-10-16",
+      "confidence": 0.97,
+      "evidence": "This was a team inspection conducted by Prabhu P. Raju, Investigator, Investigator and Eileen Liu Investigator"
+    },
+    {
+      "relation_type": "RECEIVES_REPORT",
+      "source_entity": "Snehal Patel",
+      "target_entity": "FEI3011834594/2020-10-07..2020-10-16",
+      "confidence": 0.97,
+      "evidence": "At the conclusion of the inspection, a Form FDA-483, Inspectional Observations, was issued to Mr. Snehal Patel, Vice President, Site Head, Bothell."
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "Juno Therapeutics (FEI 3011834594)",
+      "target_entity": "Snehal Patel",
+      "confidence": 0.95,
+      "evidence": "The Site Head is Mr. Snehal Patel , Vice President, Site Head, Bothell."
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "Juno Therapeutics (FEI 3011834594)",
+      "target_entity": "Jeffrey Masten",
+      "confidence": 0.8,
+      "evidence": "The top officials at the site are Mr. Jeffrey L. Masten, Vice President, Head of Site Quality"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "Juno Therapeutics (FEI 3011834594)",
+      "target_entity": "Brett Johnston",
+      "confidence": 0.8,
+      "evidence": "Brett A Johnston - Senior Director, Quality Assurance Operations"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "Juno Therapeutics (FEI 3011834594)",
+      "target_entity": "Anne Shandy",
+      "confidence": 0.8,
+      "evidence": "Anne L. Shandy - Director, Quality Systems"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "Juno Therapeutics (FEI 3011834594)",
+      "target_entity": "Brian Christin",
+      "confidence": 0.8,
+      "evidence": "Brian R. Christin Director, Product Technical Stewardship, Cell Therapy Global MS&T"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "Juno Therapeutics (FEI 3011834594)",
+      "target_entity": "Mary Mallaney",
+      "confidence": 0.8,
+      "evidence": "Ms. Mary F. Mallaney, Director, Early CMC Portfolio and Technical Writing"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "Juno Therapeutics (FEI 3011834594)",
+      "target_entity": "Michael Barlow",
+      "confidence": 0.8,
+      "evidence": "Michael C. Barlow Associate Director, Manufacturing Operations"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "Juno Therapeutics (FEI 3011834594)",
+      "target_entity": "Quyen Huynh",
+      "confidence": 0.8,
+      "evidence": "Quyen L. Huynh - Director, QC"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "Juno Therapeutics (FEI 3011834594)",
+      "target_entity": "Frances Browder",
+      "confidence": 0.8,
+      "evidence": "Frances Browder - Director, QC"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "Juno Therapeutics (FEI 3011834594)",
+      "target_entity": "Heidi Davis",
+      "confidence": 0.8,
+      "evidence": "Ms. Heidi A. Davis (Sr. Director, Quality)"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "Juno Therapeutics (FEI 3011834594)",
+      "target_entity": "Alford Terry",
+      "confidence": 0.8,
+      "evidence": "Mr. Alford Terry (Manager, Doc Control)"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "Juno Therapeutics (FEI 3011834594)",
+      "target_entity": "Chris Knecht",
+      "confidence": 0.8,
+      "evidence": "Chris D. Knecht (Associate Director, Supplier Quality)"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "Juno Therapeutics (FEI 3011834594)",
+      "target_entity": "Thomas Blake",
+      "confidence": 0.8,
+      "evidence": "Thomas M. B lake (Associate Director, QA)"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "Juno Therapeutics (FEI 3011834594)",
+      "target_entity": "Matt Morgan",
+      "confidence": 0.8,
+      "evidence": "Mr. Matt Morgan, Validation Engineer ITT"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "Juno Therapeutics (FEI 3011834594)",
+      "target_entity": "Kauser Hussain",
+      "confidence": 0.8,
+      "evidence": "Ms. Kauser Hussain {Associate Director, QC)"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "Juno Therapeutics (FEI 3011834594)",
+      "target_entity": "Tara Byerly",
+      "confidence": 0.8,
+      "evidence": "Ms. Tara K. Byerly (Manager, QC)"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "Juno Therapeutics (FEI 3011834594)",
+      "target_entity": "Donald Ane",
+      "confidence": 0.8,
+      "evidence": "Mr. Donald M. Ane (Sr. Manager, Manufacturing)"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "Juno Therapeutics (FEI 3011834594)",
+      "target_entity": "Adam Barrios",
+      "confidence": 0.8,
+      "evidence": "Mr. Adam F. Barrios (Manger, QC)"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "Juno Therapeutics (FEI 3011834594)",
+      "target_entity": "David Chu",
+      "confidence": 0.8,
+      "evidence": "Mr. David Chu, Senior Manager, Supply C hain"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "Juno Therapeutics (FEI 3011834594)",
+      "target_entity": "Tom Chui",
+      "confidence": 0.8,
+      "evidence": "Mr. Tom Chui, Warehouse Manager"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "Juno Therapeutics (FEI 3011834594)",
+      "target_entity": "David Chew",
+      "confidence": 0.8,
+      "evidence": "with Mr. David Chew,"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "Juno Therapeutics (FEI 3011834594)",
+      "target_entity": "Matthew Whitaker",
+      "confidence": 0.8,
+      "evidence": "Mr. Matthew C. Whitaker, Manager, Quality Assurance"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "Juno Therapeutics (FEI 3011834594)",
+      "target_entity": "Ciandra Barber",
+      "confidence": 0.8,
+      "evidence": "Ms. Ciandra R. Barber (Sr. Manager, GMP Training)"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "Bristol Myers Squibb",
+      "target_entity": "Maria Brown",
+      "confidence": 0.85,
+      "evidence": "Maria Brown Vice President Global Cell Therapy Quality Bristol Myers Squibb"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "Juno Therapeutics (FEI 3011834594)",
+      "target_entity": "Lisocabtagene maraleucel",
+      "confidence": 0.95,
+      "evidence": "The JuMP faci lity will serve as a commercial launch facility for Juno Therapeutics, Inc (a Celgene Company) for manufacturing J CARO 17 (lisocabtagene maraleucel)"
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed",
+      "target_entity": "21 CFR 211.192",
+      "confidence": 0.85,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy, the failure of a batch or any of its components to meet any of its specifications"
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Written records of investigations into unexplained discrepancies do not always include the conclusions and follow-up",
+      "target_entity": "21 CFR 211.192",
+      "confidence": 0.83,
+      "evidence": "Written records of investigations into unexplained discrepancies, the failure of a batch or any of its components to meet specifications, do not always include the appropriate conclusions and follow-up."
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established and followed",
+      "target_entity": "21 CFR 211.113(b)",
+      "confidence": 0.83,
+      "evidence": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established or followed."
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Laboratory controls do not include the establishment of scientifically sound and appropriate specifications, standards, sampling plans and test procedures designed to assure that drug products conform to appropriate standards of identity, strength, quality and purity",
+      "target_entity": "21 CFR 211.160(b)",
+      "confidence": 0.78,
+      "evidence": "Laboratory controls do not include the establishment of scientificaUy sound and appropriate specifications and test procedures"
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Deviations from written test procedures are not justified to assure compliance with established specifications and standards",
+      "target_entity": "21 CFR 211.160(a)",
+      "confidence": 0.85,
+      "evidence": "Deviations from written test procedures are not justified to assure compliance with established specifications and standards."
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3011834594/2020-10-07..2020-10-16",
+      "target_entity": "FEI3011834594/2020-10-16/OBS1",
+      "confidence": 0.97,
+      "evidence": "t.There is a failure to thoroughly review any unexplained discrepancy, the failure of a batch or any of its components to meet any of its specifications, whether or not the batch has been already distributed."
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3011834594/2020-10-16/OBS1",
+      "target_entity": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed",
+      "confidence": 0.95,
+      "evidence": "t.There is a failure to thoroughly review any unexplained discrepancy, the failure of a batch or any of its components to meet any of its specifications, whether or not the batch has been already distributed."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3011834594/2020-10-16/OBS1",
+      "target_entity": "21 CFR 211.192",
+      "confidence": 0.85,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy, the failure of a batch or any of its components to meet any of its specifications",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3011834594/2020-10-16/OBS1",
+      "target_entity": "Quality System",
+      "confidence": 0.85,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3011834594/2020-10-16/OBS1",
+      "target_entity": "Investigations and OOS",
+      "confidence": 0.9,
+      "evidence": "DEV-2019-03442 Root Cause Analysis, Final Impact AnaJysis, and Corrective Actions were deficient for the following reasons."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3011834594/2020-10-16/OBS1",
+      "target_entity": "CAPA Effectiveness",
+      "confidence": 0.85,
+      "evidence": "CAPA effectiveness checks were not conducted for the im lemented corrections"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3011834594/2020-10-16/OBS1",
+      "target_entity": "Supplier Control",
+      "confidence": 0.7,
+      "evidence": "I explained that reliability of CoA from the vendor, [REDACTED-b4]"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3011834594/2020-10-16/OBS1",
+      "target_entity": "Lisocabtagene maraleucel",
+      "confidence": 0.88,
+      "evidence": "The clinical impact analysis did not include an assessment of adverse events for patients treated with JCAROl7"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS1",
+      "target_entity": "Deviation report",
+      "confidence": 0.9,
+      "evidence": "DEV-2019-03442 (Critical Classification), created on 10Dec2019"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS1",
+      "target_entity": "CAPA procedure",
+      "confidence": 0.9,
+      "evidence": "A CAPA with Effectiveness Checks, per SOP-001151 , GlobaJ CAPA Management, dated l 7Dec2018, was not opened specifically for DEV-2019-03442"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS1",
+      "target_entity": "Deviation management procedure",
+      "confidence": 0.9,
+      "evidence": "Attachment C (GMP [REDACTED-b4]_________ Investigations) of the Global Deviation SOP, SOP- 001145, dated 07Jun2019"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS1",
+      "target_entity": "Certificate of analysis",
+      "confidence": 0.9,
+      "evidence": "a) The reliability of CoA from the vendor supplying [REDACTED-b4]"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS1",
+      "target_entity": "Clinical impact analysis",
+      "confidence": 0.9,
+      "evidence": "The clinical impact analysis did not include an assessment of adverse events for patients treated with JCAROl7"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS1",
+      "target_entity": "OOS investigation",
+      "confidence": 0.9,
+      "evidence": "DEV-2019-03442 did not include an OOS investigation conducted by the [REDACTED-b4] vendor"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS1",
+      "target_entity": "Change control",
+      "confidence": 0.7,
+      "evidence": "The change, DCR-2019- 10831 , from"
+    },
+    {
+      "relation_type": "ADDRESSES",
+      "source_entity": "FEI3011834594/2020-10-16/OBS1: change process per DCR-2019-10831",
+      "target_entity": "FEI3011834594/2020-10-16/OBS1",
+      "confidence": 0.75,
+      "evidence": "was the correction for this Deviatio~ DEV 2019-03089, and DEV 2019-03442."
+    },
+    {
+      "relation_type": "ADDRESSES",
+      "source_entity": "FEI3011834594/2020-10-16/OBS1: replace material and clean QC/Microbiology locations",
+      "target_entity": "FEI3011834594/2020-10-16/OBS1",
+      "confidence": 0.75,
+      "evidence": "the summary of the corrections listed, includjng the replacement of-[REDACTED-b4]"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3011834594/2020-10-07..2020-10-16",
+      "target_entity": "FEI3011834594/2020-10-16/OBS2",
+      "confidence": 0.97,
+      "evidence": "2. Written records of investigations into unexplained discrepancies, the failure of a batch or any of its components to meet specifications, do not always include the appropriate conclusions and follow-up."
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3011834594/2020-10-16/OBS2",
+      "target_entity": "Written records of investigations into unexplained discrepancies do not always include the conclusions and follow-up",
+      "confidence": 0.9,
+      "evidence": "2. Written records of investigations into unexplained discrepancies, the failure of a batch or any of its components to meet specifications, do not always include the appropriate conclusions and follow-up."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3011834594/2020-10-16/OBS2",
+      "target_entity": "21 CFR 211.192",
+      "confidence": 0.83,
+      "evidence": "Written records of investigations into unexplained discrepancies, the failure of a batch or any of its components to meet specifications, do not always include the appropriate conclusions and follow-up.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3011834594/2020-10-16/OBS2",
+      "target_entity": "Quality System",
+      "confidence": 0.83,
+      "evidence": "The following Notice of Events (NOEs) were not classified as Deviations."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3011834594/2020-10-16/OBS2",
+      "target_entity": "Investigations and OOS",
+      "confidence": 0.9,
+      "evidence": "The following Notice of Events (NOEs) were not classified as Deviations."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3011834594/2020-10-16/OBS2",
+      "target_entity": "CAPA Effectiveness",
+      "confidence": 0.75,
+      "evidence": "with Effectiveness Checks for the management counseling corrective action was not implemented."
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3011834594/2020-10-16/OBS2",
+      "target_entity": "Lisocabtagene maraleucel",
+      "confidence": 0.85,
+      "evidence": "JCAR017 lots bad invalid test results"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3011834594/2020-10-16/OBS2",
+      "target_entity": "Cryopreservation room",
+      "confidence": 0.85,
+      "evidence": "On August 29, 2020 in Cryopreservation Room"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3011834594/2020-10-16/OBS2",
+      "target_entity": "Pipette",
+      "confidence": 0.85,
+      "evidence": "Pipette _ (b)_(4) _ _ Found to be Out of Process Tolerance During On Demand Calibration."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS2",
+      "target_entity": "Deviation report",
+      "confidence": 0.88,
+      "evidence": "a) DEV-2020-02527, dated Au 1st 29, 2020, NOE Classification"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS2",
+      "target_entity": "Deviation management procedure",
+      "confidence": 0.88,
+      "evidence": "I reviewed SOP-001145, Global Deviation Management, dated 07Jun20l9, Attachment B, Internal Celgene Deviation Event Decision Tree"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS2",
+      "target_entity": "Microbial contamination response procedure",
+      "confidence": 0.88,
+      "evidence": "SOP-000236, Microbial Contamination Response, dated 02Apr2020, requires a deviation be initiated in the event of suspected contamination."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS2",
+      "target_entity": "CAPA procedure",
+      "confidence": 0.88,
+      "evidence": "SOP-00151 (Global CAPA Management, dated 17Dec2018), with Effectiveness Checks"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS2",
+      "target_entity": "Deviation classification strategy",
+      "confidence": 0.88,
+      "evidence": "Exhibit PR27, Deviation Severity Classification Strategy, page three, states that for NOE deviations a Root Cause Investigation is not conducted"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3011834594/2020-10-07..2020-10-16",
+      "target_entity": "FEI3011834594/2020-10-16/OBS3",
+      "confidence": 0.97,
+      "evidence": "3. The written procedure for Manufacturing Material Visual Inspection, SOP-000512, dated 20Jun2020, defines the method used to inspect raw, intermediate, and Formulated Drug Product (FDP) materials for foreign particulates and defects"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3011834594/2020-10-16/OBS3",
+      "target_entity": "Production System",
+      "confidence": 0.6,
+      "evidence": "but the inspection is not documented concurrently in the applicable section of the [REDACTED-b4] electronic batch record."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3011834594/2020-10-16/OBS3",
+      "target_entity": "Written Procedures",
+      "confidence": 0.75,
+      "evidence": "SOP-000512 does not specify when in the manufacturing process CDS and CD4 intermediate materials, CMAT and AMAT, and their immediate containers are inspected for leaks."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3011834594/2020-10-16/OBS3",
+      "target_entity": "Batch Records",
+      "confidence": 0.7,
+      "evidence": "but the inspection is not documented concurrently in the applicable section of the [REDACTED-b4] electronic batch record."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS3",
+      "target_entity": "Manufacturing material visual inspection procedure",
+      "confidence": 0.93,
+      "evidence": "SOP-000512 does not specify when in the manufacturing process CDS and CD4 intermediate materials, CMAT and AMAT, and their immediate containers are inspected for leaks."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS3",
+      "target_entity": "Electronic batch record",
+      "confidence": 0.9,
+      "evidence": "but the inspection is not documented concurrently in the applicable section of the [REDACTED-b4] electronic batch record."
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3011834594/2020-10-07..2020-10-16",
+      "target_entity": "FEI3011834594/2020-10-16/OBS4",
+      "confidence": 0.97,
+      "evidence": "4. Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established or followed."
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3011834594/2020-10-16/OBS4",
+      "target_entity": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established and followed",
+      "confidence": 0.9,
+      "evidence": "4. Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established or followed."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3011834594/2020-10-16/OBS4",
+      "target_entity": "21 CFR 211.113(b)",
+      "confidence": 0.83,
+      "evidence": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established or followed.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3011834594/2020-10-16/OBS4",
+      "target_entity": "Production System",
+      "confidence": 0.83,
+      "evidence": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established or followed."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3011834594/2020-10-16/OBS4",
+      "target_entity": "Aseptic Practice",
+      "confidence": 0.9,
+      "evidence": "observed the following deficient aseptic practice."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3011834594/2020-10-16/OBS4",
+      "target_entity": "Environmental Monitoring",
+      "confidence": 0.75,
+      "evidence": "Sanitizing gloves just prior to sampling is inappropriate because it can prevent recovery of microorganisms that were present during an aseptic manipulation."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3011834594/2020-10-16/OBS4",
+      "target_entity": "Training",
+      "confidence": 0.65,
+      "evidence": "Records show both had completed training in aseptic operations. However, training did not appear effective due to observed deficient practices."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS4",
+      "target_entity": "Environmental monitoring program",
+      "confidence": 0.88,
+      "evidence": "Specifically, SOP-000567, Vl0.0, section 13.6 state"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS4",
+      "target_entity": "Training record",
+      "confidence": 0.7,
+      "evidence": "Records show both had completed training in aseptic operations. However, training did not appear effective due to observed deficient practices."
+    },
+    {
+      "relation_type": "ADDRESSES",
+      "source_entity": "FEI3011834594/2020-10-16/OBS4: open DEV-2020-03108 on glove sanitization before PM",
+      "target_entity": "FEI3011834594/2020-10-16/OBS4",
+      "confidence": 0.8,
+      "evidence": "DEV-2020-03108 was initiated to address the observed deficient practice."
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3011834594/2020-10-07..2020-10-16",
+      "target_entity": "FEI3011834594/2020-10-16/OBS5",
+      "confidence": 0.97,
+      "evidence": "5. Laboratory controls do not include the establishment of scientificaUy sound and appropriate specifications and test procedures designed to assure that drug products conform to appropriate standards of identify, strength, quality and purity."
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3011834594/2020-10-16/OBS5",
+      "target_entity": "Laboratory controls do not include the establishment of scientifically sound and appropriate specifications, standards, sampling plans and test procedures designed to assure that drug products conform to appropriate standards of identity, strength, quality and purity",
+      "confidence": 0.85,
+      "evidence": "5. Laboratory controls do not include the establishment of scientificaUy sound and appropriate specifications and test procedures designed to assure that drug products conform to appropriate standards of identify, strength, quality and purity."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3011834594/2020-10-16/OBS5",
+      "target_entity": "21 CFR 211.160(b)",
+      "confidence": 0.78,
+      "evidence": "Laboratory controls do not include the establishment of scientificaUy sound and appropriate specifications and test procedures",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3011834594/2020-10-16/OBS5",
+      "target_entity": "Laboratory Control System",
+      "confidence": 0.8,
+      "evidence": "Laboratory controls do not include the establishment of scientificaUy sound and appropriate specifications and test procedures"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3011834594/2020-10-16/OBS5",
+      "target_entity": "Laboratory Controls",
+      "confidence": 0.88,
+      "evidence": "Laboratory controls do not include the establishment of scientificaUy sound and appropriate specifications and test procedures"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3011834594/2020-10-16/OBS5",
+      "target_entity": "Release Testing",
+      "confidence": 0.7,
+      "evidence": "Appearance test is used for DP release."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3011834594/2020-10-16/OBS5",
+      "target_entity": "Training",
+      "confidence": 0.65,
+      "evidence": "Record shows she is qualified in Appearance by Visual Inspection. Training did not appear effective due to observed deficient practice."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS5",
+      "target_entity": "Bacterial endotoxin test method",
+      "confidence": 0.93,
+      "evidence": "MET-000054, entitled \"Bacterial Endotoxin Test Method\", VS.O is deficient in that it fails to specify the minimum time required"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS5",
+      "target_entity": "Appearance by visual inspection test method",
+      "confidence": 0.93,
+      "evidence": "MET-001013, entitled ''Ae_pearance by Visual Ins ection\", V6.0, section 11.6 states"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS5",
+      "target_entity": "Training record",
+      "confidence": 0.7,
+      "evidence": "Record shows she is qualified in Appearance by Visual Inspection."
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3011834594/2020-10-16/OBS5",
+      "target_entity": "QC laboratory",
+      "confidence": 0.85,
+      "evidence": "On 10/13/2020, we observed -[REDACTED-b4] DP lots -[REDACTED-b4] and color ass,essments in the Analytical Chemistry Rm"
+    },
+    {
+      "relation_type": "ADDRESSES",
+      "source_entity": "FEI3011834594/2020-10-16/OBS5: open CAPA-2020-01059 on endotoxin test method",
+      "target_entity": "FEI3011834594/2020-10-16/OBS5",
+      "confidence": 0.8,
+      "evidence": "Management acknowledged my concern. CAPA-2020-01059 was initiated to address the observed deficiency."
+    },
+    {
+      "relation_type": "ADDRESSES",
+      "source_entity": "FEI3011834594/2020-10-16/OBS5: open DEV-2020-03113 on appearance test not followed",
+      "target_entity": "FEI3011834594/2020-10-16/OBS5",
+      "confidence": 0.8,
+      "evidence": "DEV-2020-031 13 was initiated to address the observed deficiencies."
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3011834594/2020-10-07..2020-10-16",
+      "target_entity": "FEI3011834594/2020-10-16/OBS6",
+      "confidence": 0.97,
+      "evidence": "6. Deviations from written test procedures are not justified to assure compliance with established specifications and standards."
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3011834594/2020-10-16/OBS6",
+      "target_entity": "Deviations from written test procedures are not justified to assure compliance with established specifications and standards",
+      "confidence": 0.95,
+      "evidence": "6. Deviations from written test procedures are not justified to assure compliance with established specifications and standards."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3011834594/2020-10-16/OBS6",
+      "target_entity": "21 CFR 211.160(a)",
+      "confidence": 0.85,
+      "evidence": "Deviations from written test procedures are not justified to assure compliance with established specifications and standards.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3011834594/2020-10-16/OBS6",
+      "target_entity": "Laboratory Control System",
+      "confidence": 0.85,
+      "evidence": "Deviations from written test procedures are not justified to assure compliance with established specifications and standards."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3011834594/2020-10-16/OBS6",
+      "target_entity": "Laboratory Controls",
+      "confidence": 0.85,
+      "evidence": "Deviations from written test procedures are not justified to assure compliance with established specifications and standards."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3011834594/2020-10-16/OBS6",
+      "target_entity": "Data Integrity",
+      "confidence": 0.75,
+      "evidence": "EM viable colony recoveries should be accurately enumerated, adequately verified, and appropriately reported to assure data integrity."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3011834594/2020-10-16/OBS6",
+      "target_entity": "Environmental Monitoring",
+      "confidence": 0.75,
+      "evidence": "We observed -[REDACTED-b4] of the inspected EM plates showed discrepant enumeration results."
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3011834594/2020-10-16/OBS6",
+      "target_entity": "QC laboratory",
+      "confidence": 0.88,
+      "evidence": "On 10/07/2020 in the Environmental Monitoring Laboratory Rm [REDACTED-b4], we randomly selected and inspected EM plates"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS6",
+      "target_entity": "LIMS",
+      "confidence": 0.85,
+      "evidence": "results recorded in LIMS earlier the same day."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS6",
+      "target_entity": "Environmental monitoring program",
+      "confidence": 0.75,
+      "evidence": "and inspected EM plates that had been enumerated, counts verified by a second verifier"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS6",
+      "target_entity": "Microbial enumeration procedure",
+      "confidence": 0.7,
+      "evidence": "I found CFUs were not accurately enumerated by either the original analyst"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3011834594/2020-10-16/OBS6",
+      "target_entity": "Training record",
+      "confidence": 0.7,
+      "evidence": "Training records show both had completed training in colony counting."
+    },
+    {
+      "relation_type": "ADDRESSES",
+      "source_entity": "FEI3011834594/2020-10-16/OBS6: open DEV-2020-02989 on EM enumeration discrepancies",
+      "target_entity": "FEI3011834594/2020-10-16/OBS6",
+      "confidence": 0.8,
+      "evidence": "DEV-2020-02989 was opened during the current audit to address the observed deficiency."
+    }
+  ],
+  "cost_usd": 0,
+  "model_used": "claude-subagent",
+  "domain_name": "fda-483",
+  "chunk_size": 0,
+  "extracted_at": "2026-12-01T22:20:04.640270+00:00",
+  "error": null
+}

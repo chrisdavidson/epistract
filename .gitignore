@@ -57,3 +57,10 @@ archive/
 # OKF export bundles (`epistract export --format okf`) written next to test
 # corpus graphs. Regenerable from the committed graph in seconds.
 tests/corpora/**/okf/
+
+# fda-483 corpora: graphs are not tracked. tests/test_fda_483_domain.py rebuilds
+# them from the committed extractions; run `core/run_sift.py build` + `view` to view.
+tests/corpora/10_fda_483/output/graph.html
+tests/corpora/10_fda_483/output/graph_data.json
+tests/corpora/11_fda_483_chains/output/graph.html
+tests/corpora/11_fda_483_chains/output/graph_data.json

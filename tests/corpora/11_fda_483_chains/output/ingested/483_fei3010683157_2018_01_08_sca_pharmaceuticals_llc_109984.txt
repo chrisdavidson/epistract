@@ -1,0 +1,335 @@
+SOURCE: FDA OII FOIA Electronic Reading Room | RECORD TYPE: 483 | FEI: 3010683157
+FIRM: SCA Pharmaceuticals, LLC | LOCATION: Arkansas, United States | RECORD DATE: 2018-01-08 | PUBLISHED: 2024-01-18
+ESTABLISHMENT TYPE: Outsourcing Facility | MEDIA ID: 109984 | URL: https://www.fda.gov/media/109984/download
+NOTE: Form 483 observations are an investigator's inspectional observations, not a final FDA determination.
+----
+
+D EPAln." IENT OF HEALTH AND H lJMAN SERVICES
+                                                                                 FOOD AND DRUG ADM l 'llSTRATION
+ DISTRICT ADORES$ ANO PHONE NUMBER                                                                                  DATE(S) OF I NSPECTION
+
+4040 North Central Expressway , Suite 300                                                                          9/25/2017 - 9/29/2017
+ Dallas , TX 75204                                                                                                  FEI NUM6ER
+
+(214)253 - 5200 Fax: (21 4)253 - 5314                                                                              3010683157
+
+NAME ANO TfTLE OF INOlVIOUAL TO WHOM REPORT ISSUE D
+
+James M. Boyer , Chief Execu tive Officer
+ FIRMW\ME                                                                                       STREET ADDRESS
+
+SCA Pharmaceu tica l s , LLC                                                                   8821 Knoedl Ct
+ CITY. STA TE, ZIP CODE. COUNTRY                                                                TYPE ESTABllSl-t"AENT I NSPECTED
+
+Little Rock , AR 72205-4600                                                                    Outsourc i ng Facility
+
+This document li sts observations made by the fDA rcprescntative(s) during the inspection of your faci lity. They are inspec1ional
+observations. and do not represent a final Agency determination regording your compliance. If you have un o~jection regarding an
+observation. or have implemented, or plan to implement. corrective action in response 10 an observation. you may di scuss the o~jection or
+action wi th the FDA representative(s) during the inspection or submit this information to FDA al the address above. If you have any
+questions. please contact FDA at the phone number and address above.
+
+DURING AN INSPECTION OF YOUR FIRM WE OBSERVED:
+OBSERVATION 1
+
+Aseptic processing areas are deficient regarding the system for monitoring environmenta l conditions.
+
+Specifically,
+a) You failed to demonstrate contro l of your env ironment by exceeding action levels in the
+   laminar flow hoods environment (ISO 5) located in rooms H4 > (ISO 7) and '!bH4 >' (ISO 7).
+
+Since January 2017, you have had 22 action levels in the ISO 5 environment of which 7 are air
+    samples as seen in the chart below.
+   Room ~ LFHs
+       Date                     Sample Location                                                Oraanism
+       1/14/2017            [REDACTED-b4]1cFu 14Jan17
+                                         1
+
+Aeromicrobium fastidisoum
+      3/7/2017                           1CFU·07Mar17                                          Staphvlococcus epidermidis
+      6/16/2017                          1CFU-16JUN17                                          C/adosporium halotolerans
+      3/14/2017                          CFU-14MAR17                                           Paenibaci/lus urinalis
+
+'( o>,f~-4CFUJo) (4)                     l-4CFU ~><•>          ;   Bacillus nealsonii, Bacillus subtilis, Bacillus niacini,
+                             /•><•1 3CFU                                                       Bacillus ieoaali
+
+EMPLOYE.E(S) SIGNA TURE                                                                                                                 DATE ISSUED
+
+SEE REVERSE                         Nirruny Mathews , I nvestigator                                                                                                         9/29/2017
+OF THIS PAGE                        Claire M Minden , Invest igator                                                                     CIM'OMUM:-..,
+                                                                                                                                        f.nw'lotQno.
+                                                                                                                                        Slenoo If. C! th•,. hlifllt•n · $
+                                                                                                                                    x   °"11•~        (); ?t-:01113.-0;1)
+
+l'ORM l' O/\ -183 (IJll/!lll)                PtffVIOlL' I Dll ION 111\SOU : IF             tNSPECTIONA L OBSE RVATIONS                                                        l't\Gc I 0 1' 6 PAGES
+
+DEPARTMENT OF HF.At.TH AND HllMA.N SER\'ICES
+                                                                         rooo At\ I) DRUG ADM INISTRATION
+OIS1RJCT AOORESS ANO PHONE NUMBER                                                                          OATECS) OF INSPECTION
+
+4040 North Central Expressway , Suite 300                                                                  9/25/2017-9/29/2017
+                                                                                                           FEINU M8ER
+(214)253-5200 Fa x : (2 14) 253-53 14                                                                      3010683 157
+
+'1AME AND TITLE OF INul\llDUAL TO WHOM REPORT ISSUED
+
+FIRMNAME                                                                                 STREET ADDRESS
+
+SCA Pharmaceut i cals , LLC                                                              8821 Knoedl Ct
+CITY STATE. ZIP COOE. COUNTRY                                                            TYPE ESTABtlSHllENT INSPECTED
+
+Little Rock, AR 72205-4600                                                               Outsourcing Facility
+
+Micrococcus Juteus,
+                                                                                        Staphylococcus hominis,
+                                                                                        Bacillus marisf/avi, Staphylococcus hominis,
+    8121 /201 7 1[REDACTED-b4] j6CFU(b} (4) l-8CFU-21AUG17                                    Bacil/usaustralimaris/pumiluslsafensislzhanazhouensis
+     2/24/2017 i(b) (4}1-3CFU-24Feb1 7                                                  Staphylococcus equorum
+     9/612017 :Cb) (4)l-1CFU-06SEP17                                                    Cladosporium cladosporioides/herbarumlphaenocomae
+    8/16/2017 i(o) (4n -1cFU-16AUG17                                                    Bacillus oshimensis
+
+6/7/2017        (D) (4)·3CFU-07JUN17                                               Bacillus oceanisedimini, Bacillus halosaccharovorans
+     412812017                     3CFU-28APR1 7                                        Bacillus cereus
+     5/15/2017                     5CFU-15MAY17                                         Bacillus sp
+     5/11/2017                     9CFU-11MAY17                                         Brevibacillus brevis, Bacillus cereus
+     5/24/2017                     3CFU-24MAY17                                         Bacillus cereus
+     7/6/2017                      15CFU­06JUL17-AM                                     Staohvlococcus eoidermidis
+    4/17/201 7                     -3CFU-1 7APR1 7                                      Virgibacillus halophilu, Paenibacillus provencensis
+     5/24/2017                     1.43CFU-24MAY17                                      Bacillus cereus
+     6/2/2017        [REDACTED-b4]1-1CFU­02JUN17                                              Bacillus ha/osaccharovorans
+     5/5/2017        [b) (4) -05MAY17                                                   Chaetomium alobosum
+     6/2012017 [REDACTED-b4] ,-4CFU-20JU N17                                                  Bacillus sop
+     2/6/2017        [REDACTED-b4]          J-6CFU 06Feb17                                    Staphylococcus epidermidis, Bacillus infantis
+    4/2712017        (o) (4) -1CFU-27APR17                                              Chaetomium globosum
+
+Since January 2017, you have had 30 action leve ls in the ISO 5 environment of which 11 are air
+    samples as seen in the chart below.
+    Room ~bH4> LFHs
+    Date                 Sample Location                                           Oraanism
+     7/14/2017           ~b)(4 )         l -1CFU-14JUL17                           Oceanobacillus kimchii
+
+EMPLOYEE(S) SIGt-IATU RE                                                                                                        OATE ISSUED
+
+SEE REVERSE                 Ni mmy Mathews , Investigator                                                                                                   9/29/2017
+OF THIS PAGE                Cla i re M Mi nden , I nvest i gator                                                               c1a.~ 1,1 ~11
+                                                                                                                               ~·,..0~911!Q'
+
+x   &GAC'dD• Clw•M MniSl!n· S
+                                                                                                                               O•!e S.QMd 0029·2017!)IO13
+
+r o 11M nM •SJ (09I08J               PIUV11\1K Hl41'1~>Nc>U:{l)f F l I              INSP~;(TIO.NA L OBSERVATIONS                                              P.\GE 2 OF <• PAGES
+
+DEPARTMENT OF HEALTH AN O HUMAN Sf:R VICF.S
+                                                                                     FOOD AND DRUG Al)M INISTRATION
+ DISTRIC T ADDRESS ANO PHONE NUMBER                                                                                    DATE(S} OF INSPECTION
+
+4040 North Central Expre ssway , Suite 300                                                                            9/25/2017-9/29/2017
+                                                                                                                       FEINUMBER
+ (214)253-5200 Fax : (214)253 - 5314                                                                                   3010683157
+
+NAME ANO HTLE Of INDIVIDUAL TO WHOM REPORT ISSUED
+
+James M. Boye r, Ch ief Executive Officer
+ FIRM NAME                                                                                          STREET ADDRESS
+
+SCA Pharmaceuticals , LLC                                                                          8821 Knoedl Ct
+CITY. STATE. ZIP   cooe. COUNTRY                                                                    TYPE ESTASLISHMENT I NSPECTED
+
+Little Rock , AR 72205- 4600                                                                        Outsourcing Facil ity
+
+1/13/2017 l[REDACTED-b4]                     ~-1CFU 13Jan17                                   Microbacterium 1>hvllos1>haerae
+     7/6/2017             [ b) (4) ·1CFU-06JUL17                                              Micrococcus /uteus
+     3/4/2017            ( 5 )(4 ) 1CFU-04Mar17                                               Chaetomium g/obosum
+     4/5/2017                        1CFU·05APR17                                             Psychrobacillus osvchrodurans
+     7/8/2017                        1CFU-08JUL17                                             Micrococcus Juteus
+     8/15/2017                       1CFU-15AUG17                                             Micrococcus luteus
+     3/20/2017                       1CFU·20MAR17                                             Massi/ia SIJ
+     4/19/2017       1CFU-19APR17                                                             Penicillium corv/01Jhilum
+                      1
+     3/15/2017 [REDACTED-b4]1CFU-15MAR17                                                            Asoorgillus sp
+     6/21/2017                         ~CFU-21JUN17                                           Bacil/ussDD
+     9/1/2017                          4C FU-01Sep17                                          Staphylococcus epidermidis, Staphylococcus capitis
+     2/15/2017           (o) (4~·1CFU·15Feb17                                                 Sfre1Jlomvces althioficus
+     1/19/2017                       1CFU (bl <4~19Jan17                                      Planomicrobium okeanokoites
+     8/8/2017            [REDACTED-b4]-1CFU-08AUG17                                                Aspergi/lus glaucis/niveoglaucus/pseudoglaucus/ruber
+     7/26/2017                        -1CFU-26JUL17                                           Cladosporium tenuissimum
+     1/13/2017                         5CFU13Jan17                                            Bacillus thuringiensis
+     6/23/2017 :co '(4}                   -1 CFU 23JUN1 7                                     Panicillium corvlophilum
+     5/23/2017 [[REDACTED-b4]1-1CFU-23MAY17                                                         As1>eraillus amstelodamiI cristatus
+     5/24/2017 :[REDACTED-b4] -3CFU-24MAY17                                                         Bacillus circulans, Lysinibacillus massiliensis
+     8/28/2017 [REDACTED-b4] 1CFU-28AUG1 7                                                         Penicilliumaurantiacum
+     2/1/2017            ~b)C4)             l-1CFU 01Feb1 7                                   Penicillium chrvsooenum I flaviQenum
+     9/5/2017            :Co '(4} -2CFU-05Sep17                                               Cladosporium sp., Bacillus lichenformis
+                                                                                              Pithomyces sacchari, Micrococcus /uteus,
+     9/6/2017            l[REDACTED-b4] -5CFU-06Sep17                                               Staphylococcus capitis
+
+EMPl.OYEE(S) SIGNATURE                                                                                                                            DATE ISSUED
+
+SEE REVERSE                   Nirruny Mathews , I nves t igator                                                                                                                 9 /29/20 17
+OF THIS PAGE                  Claire M Minden , I nves t igato r                                                                          Cbif<1 .Uti.G11~11
+
+x   · ~Ye ~'Qll!<:f
+                                                                                                                                           S.ll"•d' Br c ..... I.II Mord....s
+                                                                                                                                           ln1•61;<1e.-00 29-::p(j1J 13'401'
+
+t"ORM FDA 483 (O'J/0$)                1 11<1 ~\lfl~ J:-i l·t>ll ll>N <.>IN>l J ~n.            INSPECTI ONA L OBSERVATIONS                                                         PAGE 1 O~ 6 YA(.)ES
+
+l>~:Pi\lnMENT OF HEALTH AN O l lliMAN s •: RVl \ES
+                                                                            FOOD AN D l)Rl:G ADM INISTRA rION
+OISTRICT ADDRESS At-I) PHONE NUMBER                                                                             OATE(S) OF INSPECTION
+
+4040 North Central Expressway , Suite 300                                                                       9/25/2017-9/29/2017
+                                                                                                                FEI NUMBER
+(214)253-5200 Fax : (214) 253 - 5314                                                                            3010683157
+
+NAME AND TITLE O F INCtVIOUA.L TO WHOM REPORT ISSUEO
+
+FIRM NA~.tE                                                                                 STREET ADDRESS
+
+SCA Pharmaceutica ls , LLC                                                                  8821 Knoedl Ct
+CITY. S TA.TE . ZIP cooe. COUNTRY                                                           TYPE E.STABLIS~i! ENT I NSPECTEO
+
+Little Rock , AR 72205-4 600                                                                Outsourci ng Facili ty
+
+7/11/2017 r<b><4>                        -1CFU-11JUL17                           Penicillium phoeniceum
+     2/2/2017            f[REDACTED-b4]           J-3CFU 03Feb17                            Micromonosoora aurantiaca, Paenibacillus barenaoltzii
+     3/20/2017 [[REDACTED-b4] ..-1CFU-20MAR17                                               Cladosporium cladosporioides I herbarum I phaenocomae
+     4/11/2017 r[REDACTED-b4] l-7CFU-11APR1 7                                               Staphylococcus pasteuri
+     7/11/2017 f[REDACTED-b4]                   '·1CFU-11JUL17                              Penicilliumcitrinum
+                                                                                      Cladosporium
+     8/16/2017 f(bH 4)                    :-1CFU-16AUG17                              c/adosporiodes/herbarum/phaenocomae
+
+b) The HEPA filter [(l:j) (4)~) adjacent to the door in room lbH4 >' (classified as ISO 7) has not been leak
+     tested since September 20 15.
+
+OBSERVATIO N 2
+There is a failure to thoroughly review any unexp lained discrepancy whether or not the batch has been
+already distributed.
+
+Spec ifically, you continued to release product when you met or exceeded your action limit.
+
+OBSERVATION 3
+C loth ing of personnel engaged in the processing of drug products is not appropriate for the duties they
+perform.
+
+Specifically, on September 25, 2017 we observed one ind ividual with exposed skin of the neck between
+the mask and hood during aseptic operations in the cleanroom .
+
+OBSERVA TJON 4
+Procedures designed to prevent microbiological contamination of drug products purporting to be steri le
+do not include validation of the steri l ization process.
+
+EMPLOY&.{S) S ICl'IATUAE                                                                                                                 OATE ISSVED
+
+SEE REVERSE                    Nirruny Mathews , I nves tigaLor                                                                                                         9/29/2017
+OF THIS PAGE                   Claire M Minden , I nvestigator                                                                      ~ll>l•M M~
+                                                                                                                                    ~tt':lu•o.i
+
+X   $1g!i«Jftt. (1a•• M -M111!l:~ •ti
+                                                                                                                                    0*5~nw Oi· N-1017 13 4() ,3
+
+FORM l'IM 48J (09108)                   l 'Hf\'JIW'"l lUIH• 'tNOn'IOIJ II              l r>;S PE:CTIO/'iA L OBSERVATI ONS                                                 PAUt::: 4 OF 6 1•AGES
+
+DEl'ARTMEtW OF llEALTll AND llUMAN SEIWICES
+                                                                                   FOOD AND DRUG ADM INISTRATION
+ DISTRICT AOORe.ss ANO Pl10NE NUMBER                                                                               DAl E(S) OF INSPECTION
+
+4040 North Central Expressway, Suite 300                                                                           9/25/2017 - 9/29/2017
+ Dallas , TX 7520 4                                                                                                FEJ NUM6ER
+
+(214)253 - 5200 Fax : (2 14) 253-53 14                                                                            3010683157
+
+NAME AND nnE OF INOIVlDVAl TO WHOM REPORT ISSUED
+
+FIRM NAME                                                                                       STREET ADDRESS
+
+SCA Pharmaceu ticals , LLC                                                                      882 1 Knoedl Ct
+ Cit Y, S1ATt. <tP CODE, COUNTRY                                                                 TV?E ESTABLISHMENT IN'S PECfEO
+
+Little Rock , AR 72205 -4 600                                                                   Outsourci ng Facili t y
+
+Specifically, certification of the ISO 7 and ISO 5 environment does not occur under dynamic conditions.
+
+OBSERVATION 5
+Aseptic processing areas are deficient regarding systems for maintaining any equipment used to control
+the aseptic conditions.
+
+Specifically, on September 26, 20 17, the wheels of carts and chairs were not cleaned during our
+observation of the cleaning process in clean room (b)(4l(ISO 7) classified environment.
+
+In addition , we observed the following:
+    • Employees did not always clean back to front, left to right.
+    • Gowns of employees touched previous cleaned areas of equipment.
+    • Employees did not always change wipes after each wipe .
+OBSERVATION 6
+The labels of your outsourcing facility's drug products are deficient.
+
+Specifically, the labels of some of your outsourcing facility's drug products do not include
+             information required by section 503B(a)( I O)(A).
+             • The dosage form is not on your drug product labels. Examples of labels that do not contain
+                 the required information include:
+                 0   Ketamine 50 mg/5 mL in 0.9% Sodium Ch loride Single Dose Syringe
+                 0   Ropivicaine 0.2% in 0.9% Sodium Chloride Single Dose CADD Cassette
+                 0   Norepinephrine 16 mg in 0.9% Sodium Ch loride 250 mL Bag
+                 0   Rocuronium 50 mg/5mL Single Dose Syringe
+             • The statement, "This is a compounded drug'' is not on some of your drug product labels .
+                 Examples of labels that do not contain the required information include:
+                 0   Lidocaine PF I 00 mg/5mL Single Dose Syringe
+
+EMPLOYEE(S) SIGNAtuRE                                                                                                              OATe 1ssueo
+
+SEE REVERSE                  Ninuny Mathews , Investigator                                                                                                      9/29/2017
+OF THIS PAGE                 Cl a i re M Minden , Investigator                                                                         CU111• M Mmoen
+                                                                                                                                       !111on1g'mr
+                                                                                                                                       S1S1'194lyCIJ>~M M~ ·S
+
+x   ~S19"•0 093'°11 U.40U
+
+rnRM H>A 48J (09108)                   rtU' Vlt >l.PS l~OITllN (>HS< lf.l: r l'.            INSPECTIONAL OBSERV:\TIONS                                            11;\GE S OF b PAGES
+
+DEPARTMENT OF HEALT H A;\D HUMAN SERVICES
+                                                                                         FOOD ANO DRUG ADM INISTRATI ON
+DISTRICT AOORESS ANO PHONE NUMBER                                                                                        OATE(S> OF !NSPECTIOt-t
+
+4040 North Centra l Expr essway , Suite 300                                                                              9/25/2017-9/29 / 2017
+                                                                                                                         FEI NUt.16ER
+                                                                                                                         3010683157
+(214)253 - 5200 Fax: (2 14) 253-53J 4
+NAME. ANO TI TLE OF INOIVI OUAL TO WHOU REPORT ISSUED
+
+James M. Boyer , Chi ef Executive Officer
+FIRM NA.ME                                                                                              STREET ADORESS
+
+SCA Pharmace uticals , LLC                                                                              882 1 Knoedl Ct
+CITY, STATE, ZIP CODE. COUNTRY                                                                          TYPE ESTABLISHMENT JNSPECTEO
+
+Little Rock , AR 72205-4600                                                                             Outsourcing Facility
+
+0   Ephedri ne 50 mg/ IOmL in 0.9% Sodium Ch loride Single Dose Syringe
+                     0   A tropine I .2 mg/3 mL Single Dose Syringe
+              •      The statement, ·•Office Use Only" is not on some of your drug product labels. Examples of
+                     labels that do not contain the required in formation include:
+                     0   Lidocaine PF I 00 mg/ 5mL Single Dose Syringe
+                     0   Ephedrine   50 mg/ lOm L in 0.9% Sodium Chloride Single Dose Syringe
+                     0   Atropi ne 1.2 mg/3 mL Single Dose Syringe
+              •      A list of active and inactive ingredients, identified by establ ished name and the quantity or
+                     proportion of each ingred ient is not on your drug product labels. Examples of labels that do
+                     not contain the required information include:
+                     0   Norepinephrine 16 mg in 0.9% Sodium Ch loride 250 mL Bag
+                     0   Oxytoc in. 30 units in 0.9% Sodium Ch loride 500 mL Bag
+                     0   Ephedrine 50 mg/ IOmL in 0.9% Sodium Chloride Single Dose Syri nge.
+
+x    N 1tnmy MMheW9
+          hweS'Jgitt<:w
+          S•O•lOO Sy ~0()19(12{14
+          Oa1e-S19Md 09.29.201113 d.1 o.i
+
+El•PLOYCE(SI SIONAT~'llE                                                                                                                       OATEISSUEO
+
+SEE REVERSE                      Nimmy Mathews , In vest iga tor                                                                                                                9/29/2017
+OF THIS PAGE                     Claire M Minden , Investigator                                                                                c..,.o ,,.,..'""e"
+                                                                                                                                               -"'l'•.. tcl~I
+                                                                                                                                               .siuntd er O-J11~ M N>m~ ·~
+                                                                                                                                           x   O#lo S:O'\•d W ·29·20171J ~ 13
+
+•'O RM l'IJA 48J (0?108)                    s•m v11 .11:-. rni 11\ ,'4 i )11-i:o1 r n·             INSPHTIO NA I. OBSERVATI ONS                                                   P.~GE 6 OF 6 PAGES

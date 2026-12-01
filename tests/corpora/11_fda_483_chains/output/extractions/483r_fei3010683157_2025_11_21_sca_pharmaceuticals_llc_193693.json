@@ -1,0 +1,1360 @@
+{
+  "document_id": "483r_fei3010683157_2025_11_21_sca_pharmaceuticals_llc_193693",
+  "document_path": "",
+  "chunks_processed": 1,
+  "entities": [
+    {
+      "name": "SCA Pharmaceuticals (FEI 3010683157)",
+      "entity_type": "ESTABLISHMENT",
+      "attributes": {
+        "fei": "3010683157",
+        "firm_name_printed": "SCA Pharmaceuticals, LLC; SCA Pharma, LLC",
+        "city": "Little Rock",
+        "state": "AR",
+        "country": "USA",
+        "establishment_type": "Producer of Sterile Drug Products"
+      },
+      "confidence": 0.97,
+      "context": "RE: Inspection of SCA Pharmaceuticals, LLC Little Rock, AR Facility (October 20th \u2013 October"
+    },
+    {
+      "name": "FEI3010683157/2025-10-20..2025-10-30",
+      "entity_type": "INSPECTION",
+      "attributes": {
+        "start_date": "2025-10-20",
+        "end_date": "2025-10-30",
+        "issue_date": "2025-10-30",
+        "record_type": "483 Response",
+        "record_date": "2025-11-21",
+        "response_date": "2025-11-21",
+        "observation_count": 4,
+        "response_commitments": "Progress report on actions still underway no later than 2025-12-31, with quarterly updates to follow; request that FDA publish the response unredacted"
+      },
+      "confidence": 0.95,
+      "context": "identified by FDA in the Form 483 issued to SCA's Little Rock, Arkansas facility on October"
+    },
+    {
+      "name": "Scott Luce",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "response_signatory",
+        "title": "CEO",
+        "name_printed": "Scott Luce"
+      },
+      "confidence": 0.97,
+      "context": "Scott Luce, CEO"
+    },
+    {
+      "name": "FEI3010683157/2025-10-30/OBS1",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "1",
+        "record_type": "483 Response",
+        "repeat_flag": false,
+        "hedged": false,
+        "redacted": false,
+        "headline": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established",
+        "evidence_summary": "Video footage of aseptic filling of Lot 1125035913 showed sterile technicians entering the ISO 5 LFH to remove filled syringes and place/remove air sampling equipment; the technician was not sampled for viable microorganisms during or after these activities. The firm states secondary operators are monitored via PEM (glove sleeve, chest, hood) and commits to add fingertip sampling.",
+        "firm_position": "disputes that procedures are not established (cites SOP COM-061-LR, SOP LAB-007-LR, risk assessments) but commits fingertip sampling for secondary operators"
+      },
+      "confidence": 0.95,
+      "context": "OBSERVATION 1 FDA OBSERVATION:"
+    },
+    {
+      "name": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established."
+      },
+      "confidence": 0.93,
+      "context": "Procedures designed to prevent microbiological contamination of drug products purporting to be\n            sterile are not established."
+    },
+    {
+      "name": "21 CFR 211.113(b)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.85,
+      "context": "Procedures designed to prevent microbiological contamination of drug products purporting to be\n            sterile are not established."
+    },
+    {
+      "name": "Production System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "Procedures designed to prevent microbiological contamination of drug products purporting to be\n            sterile are not established."
+    },
+    {
+      "name": "Environmental Monitoring",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "the sterile technician performing"
+    },
+    {
+      "name": "Aseptic Practice",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "performing multiple critical tasks including:"
+    },
+    {
+      "name": "Written Procedures",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "your firm failed to establish adequate procedures to monitor personnel"
+    },
+    {
+      "name": "ISO 5 laminar airflow workstation",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "kind": "equipment",
+        "name_printed": "ISO 5 LFH"
+      },
+      "confidence": 0.85,
+      "context": "1125035913 demonstrates sterile technicians entering the ISO 5 LFH environment between"
+    },
+    {
+      "name": "Active air sampler",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "kind": "equipment",
+        "name_printed": "air sampling equipment"
+      },
+      "confidence": 0.85,
+      "context": "Placing and removing the air sampling equipment."
+    },
+    {
+      "name": "Lot 1125035913",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.95,
+      "context": "Video footage (AR01251010251125035913_Beginning.mp4) from the aseptic filling of Lot"
+    },
+    {
+      "name": "Production video recording",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "AR01251010251125035913_Beginning.mp4"
+      },
+      "confidence": 0.85,
+      "context": "Video footage (AR01251010251125035913_Beginning.mp4) from the aseptic filling of Lot"
+    },
+    {
+      "name": "Environmental monitoring program",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "SOP LAB-007-LR, VD LAB-007-7-LR, VD LAB-007-8-LR"
+      },
+      "confidence": 0.85,
+      "context": "SOP LAB-007-LR, Section 10.6 (ISO 5 Personnel Sampling) and Section 10.7 (ISO 7 Personnel"
+    },
+    {
+      "name": "Cleanroom personnel roles and responsibilities SOP",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "SOP COM-061-LR"
+      },
+      "confidence": 0.85,
+      "context": "As proceduralized in SOP COM-"
+    },
+    {
+      "name": "Risk assessment",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "RA 25-008, RA 22-003, RA 23-006, RA-24-006, RA-25-011"
+      },
+      "confidence": 0.85,
+      "context": "RA 25-008, Risk Assessment for ISO 7 Personnel Exit Monitoring Impact on Final Products"
+    },
+    {
+      "name": "Contamination control strategy",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "PP-24-002-G"
+      },
+      "confidence": 0.85,
+      "context": "PP-24-002-G, Contamination Control Strategy (Reference Exhibit O1-3)"
+    },
+    {
+      "name": "Media fill",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "SOP VAL-009-LR, VAL-25-013-FR"
+      },
+      "confidence": 0.85,
+      "context": "Aseptic Process Simulations (Media Fills): Secondary operator activities are explicitly included"
+    },
+    {
+      "name": "Environmental monitoring trend analysis procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "SOP LAB-030"
+      },
+      "confidence": 0.85,
+      "context": "Committee (EMAC) meets weekly to discuss environmental data per SOP LAB-030, Trend"
+    },
+    {
+      "name": "FEI3010683157/2025-10-30/OBS1: implement fingertip sampling for secondary operators",
+      "entity_type": "CORRECTIVE_ACTION",
+      "attributes": {
+        "status": "committed",
+        "due_date": "2026-01-31",
+        "identifier": "MOC-2025-0112",
+        "retraining_only": false,
+        "includes_retrospective_review": false
+      },
+      "confidence": 0.9,
+      "context": "MOC-2025-0112 to implement fingertip sampling for secondary operators by January 31, 2026."
+    },
+    {
+      "name": "FEI3010683157/2025-10-30/OBS2",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "2",
+        "record_type": "483 Response",
+        "repeat_flag": false,
+        "hedged": false,
+        "redacted": false,
+        "headline": "Aseptic processing areas are deficient regarding air supply filtered through high-efficiency particulate air filters under positive pressure",
+        "evidence_summary": "The firm had not performed airflow visualization (smoke) studies inside each LFH used in aseptic production; dynamic smoke studies were performed in only three LFHs. The firm responds that all five LFHs were studied dynamically in 2021 and a 2025 bracketing requalification covered three representative hoods.",
+        "firm_position": "disputes in full; no corrective action offered"
+      },
+      "confidence": 0.95,
+      "context": "OBSERVATION 2 FDA OBSERVATION:"
+    },
+    {
+      "name": "Aseptic processing areas are deficient regarding air supply filtered through high-efficiency particulate air filters under positive pressure",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Aseptic processing areas are deficient regarding air supply that is filtered through high-efficiency particulate air filters under positive pressure."
+      },
+      "confidence": 0.93,
+      "context": "Aseptic processing areas are deficient regarding air supply that is filtered through high-efficiency\n            particulate air filters under positive pressure."
+    },
+    {
+      "name": "21 CFR 211.42(c)(10)(iii)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.85,
+      "context": "Aseptic processing areas are deficient regarding air supply that is filtered through high-efficiency\n            particulate air filters under positive pressure."
+    },
+    {
+      "name": "Facilities and Equipment System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "Aseptic processing areas are deficient regarding air supply that is filtered through high-efficiency\n            particulate air filters under positive pressure."
+    },
+    {
+      "name": "Smoke Studies and Airflow",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "airflow visualization studies"
+    },
+    {
+      "name": "HVAC and Pressure Differentials",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "high-efficiency particulate air filters under positive pressure"
+    },
+    {
+      "name": "Smoke study",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "VAL-21-029-FR, VAL-25-044-FR, SOP VAL-014"
+      },
+      "confidence": 0.85,
+      "context": "smoke studies inside three LFH, under dynamic conditions, used during aseptic production."
+    },
+    {
+      "name": "HEPA filter certification specification",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "SOP FAC-003-LR"
+      },
+      "confidence": 0.85,
+      "context": "Specifications for HEPA Filter Certification (Reference Exhibit O2-1), which FDA recognizes as"
+    },
+    {
+      "name": "FEI3010683157/2025-10-30/OBS3",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "3",
+        "record_type": "483 Response",
+        "repeat_flag": false,
+        "hedged": false,
+        "redacted": false,
+        "headline": "There is a failure to thoroughly review any unexplained discrepancy whether or not the batch has been already distributed",
+        "evidence_summary": "Microbial excursions in ISO 5 areas during aseptic production (EXC-2025-0045, EXC-2025-0080, EXC-2025-0111; root cause improper sanitization of materials) were not adequately investigated before partial lots were distributed; the firm rejected only the second portion of each batch without showing the first portion was unaffected. 1,690, 1,200 and 740 syringes were distributed from three lots.",
+        "firm_position": "maintains investigations were thorough and dispositions justified; commits investigation-documentation enhancements"
+      },
+      "confidence": 0.95,
+      "context": "OBSERVATION 3 FDA OBSERVATION:"
+    },
+    {
+      "name": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "There is a failure to thoroughly review any unexplained discrepancy whether or not the batch has been already distributed."
+      },
+      "confidence": 0.93,
+      "context": "There is a failure to thoroughly review any unexplained discrepancy whether or not the batch\n            has been already distributed."
+    },
+    {
+      "name": "21 CFR 211.192",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "stated",
+        "part": "211"
+      },
+      "confidence": 0.9,
+      "context": "disposition decisions as outlined in 21 CFR 211.192 (Production Record Review) and FDA's"
+    },
+    {
+      "name": "Quality System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "There is a failure to thoroughly review any unexplained discrepancy whether or not the batch\n            has been already distributed."
+    },
+    {
+      "name": "Investigations and OOS",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "did not adequately investigate microbial excursions"
+    },
+    {
+      "name": "ISO 5 classified area",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "ISO 5 classified areas during aseptic production before distributing partial lots."
+    },
+    {
+      "name": "Ketamine Hydrochloride 10 mg/mL in 0.9% Sodium Chloride 5 mL fill syringe",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "ketamine hydrochloride",
+        "strength": "10 mg/mL (50 mg/5 mL)",
+        "dosage_form": "syringe",
+        "product_type": "drug",
+        "name_printed": "Ketamine HCl 10 mg/mL in 0.9% Sodium Chloride 5 mL fill Syringe (50 mg/5 mL)"
+      },
+      "confidence": 0.92,
+      "context": "Your firm approved and distributed 1,690 syringes of Ketamine HCl 10 mg/mL in 0.9% Sodium"
+    },
+    {
+      "name": "Phenylephrine Hydrochloride 100 mcg/mL in 0.9% Sodium Chloride 10 mL fill syringe",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "phenylephrine hydrochloride",
+        "strength": "100 mcg/mL (1,000 mcg/10 mL)",
+        "dosage_form": "syringe",
+        "product_type": "drug",
+        "name_printed": "Phenylephrine HCl 100 mcg/mL in 0.9% Sodium Chloride 10 mL fill Syringe (1,000 mcg/10 mL)"
+      },
+      "confidence": 0.92,
+      "context": "1,200 syringes of Phenylephrine HCl 100 mcg/mL in 0.9% Sodium"
+    },
+    {
+      "name": "Ketamine Hydrochloride 10 mg/mL in 0.9% Sodium Chloride 5 mL fill 6 mL syringe",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "ketamine hydrochloride",
+        "strength": "10 mg/mL (50 mg/5 mL)",
+        "dosage_form": "syringe",
+        "product_type": "drug",
+        "name_printed": "Ketamine HCl 10 mg/mL in 0.9% Sodium Chloride 5 mL fill 6 mL Syringe (50 mg/5 mL)"
+      },
+      "confidence": 0.92,
+      "context": "740 syringes of Ketamine HCl 10 mg/mL in 0.9% Sodium"
+    },
+    {
+      "name": "Lot 1125035065",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.95,
+      "context": "Chloride 5 mL fill Syringe (50 mg/5 mL), lot 1125035065, BUD 07/03/2025, associated with"
+    },
+    {
+      "name": "Lot 1125035375",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.95,
+      "context": "Chloride 10 mL fill Syringe (1,000 mcg/10 mL), Lot 1125035375, BUD 11/07/2025, associated"
+    },
+    {
+      "name": "Lot 1125035526",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.95,
+      "context": "Chloride 5 mL fill 6 mL Syringe (50 mg/5 mL), Lot 1125035526, BUD 1/10/2026 associated with"
+    },
+    {
+      "name": "Excursion investigation",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "EXC-2025-0045, EXC-2025-0080, EXC-2025-0111"
+      },
+      "confidence": 0.85,
+      "context": "EXC-2025-0045"
+    },
+    {
+      "name": "Event reporting and disposition procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "SOP QMS-039, Form QMS-039-1"
+      },
+      "confidence": 0.85,
+      "context": "is detailed in SOP QMS-039, Event Reporting and Disposition (provided to FDA during the"
+    },
+    {
+      "name": "Environmental monitoring excursion handling procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "SOP LAB-001"
+      },
+      "confidence": 0.85,
+      "context": "inspection, Request 8a) and SOP LAB-001, Handling Environmental and Personnel Monitoring"
+    },
+    {
+      "name": "Batch record review and product disposition procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "SOP QA-009-LR"
+      },
+      "confidence": 0.85,
+      "context": "are described in SOP QA-009-LR, Batch Record Review and Product Disposition (reference"
+    },
+    {
+      "name": "Rejected products procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "SOP QA-015-LR"
+      },
+      "confidence": 0.85,
+      "context": "Exhibit 01-6) and SOP QA-015-LR, Rejected Products Procedure (reference Exhibit 03-10)."
+    },
+    {
+      "name": "FEI3010683157/2025-10-30/OBS3: add explicit root-cause scope evaluation and documentation to investigation procedures",
+      "entity_type": "CORRECTIVE_ACTION",
+      "attributes": {
+        "status": "committed",
+        "due_date": "2026-03-31",
+        "identifier": "DAR-25-667, SOP LAB-001",
+        "retraining_only": false,
+        "includes_retrospective_review": false
+      },
+      "confidence": 0.9,
+      "context": "Change control DAR-25-667 was initiated to\n            implement the following enhancements by March 31, 2026:"
+    },
+    {
+      "name": "FEI3010683157/2025-10-30/OBS3: require 5-Why analysis for investigations of personnel execution deficiencies",
+      "entity_type": "CORRECTIVE_ACTION",
+      "attributes": {
+        "status": "committed",
+        "due_date": "2026-03-31",
+        "identifier": "DAR-25-667",
+        "retraining_only": false,
+        "includes_retrospective_review": false
+      },
+      "confidence": 0.9,
+      "context": "Investigations involving potential deficiencies in personnel\n            execution will be required to employ 5-Why analysis in addition to 6M methodology"
+    },
+    {
+      "name": "FEI3010683157/2025-10-30/OBS4",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "4",
+        "record_type": "483 Response",
+        "repeat_flag": false,
+        "hedged": false,
+        "redacted": false,
+        "headline": "Laboratory controls do not include the establishment of scientifically sound and appropriate specifications designed to assure that drug product containers conform to appropriate standards of identity, strength, quality and purity",
+        "sub_items": "A, B",
+        "evidence_summary": "SOP ILP-001-LR defect classification (A) classifies all particulates as major without distinguishing extrinsic and intrinsic particles, and (B) classifies foreign material (including cardboard) trapped between syringe stopper ribs as a minor defect; such units of two distributed lots were classified minor. The firm says intrinsic/extrinsic identification occurs during investigation and that stopper-rib material poses no sterility risk.",
+        "firm_position": "4A and 4B both contested ('respectfully maintains'); procedural clarifications and a risk assessment committed for 4A only"
+      },
+      "confidence": 0.95,
+      "context": "OBSERVATION 4 FDA OBSERVATION:"
+    },
+    {
+      "name": "Laboratory controls do not include the establishment of scientifically sound and appropriate specifications designed to assure that drug product containers conform to appropriate standards of identity, strength, quality and purity",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Laboratory controls do not include the establishment of scientifically sound and appropriate specifications designed to assure that drug product containers conform to appropriate standards of identity, strength, quality and purity."
+      },
+      "confidence": 0.93,
+      "context": "Laboratory controls do not include the establishment of scientifically sound and appropriate\n            specifications designed to assure that drug product containers conform to appropriate standards\n            of identity, strength, quality and purity."
+    },
+    {
+      "name": "21 CFR 211.160(b)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.75,
+      "context": "Laboratory controls do not include the establishment of scientifically sound and appropriate\n            specifications designed to assure that drug product containers conform to appropriate standards\n            of identity, strength, quality and purity."
+    },
+    {
+      "name": "Laboratory Control System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "Laboratory controls do not include the establishment of scientifically sound and appropriate\n            specifications designed to assure that drug product containers conform to appropriate standards\n            of identity, strength, quality and purity."
+    },
+    {
+      "name": "Laboratory Controls",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "specifications"
+    },
+    {
+      "name": "Component Testing",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "component control and assembly processes"
+    },
+    {
+      "name": "Contamination Control",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "prevent contamination of product contact surfaces"
+    },
+    {
+      "name": "Rocuronium Bromide 10 mg/mL 5 mL syringe",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "rocuronium bromide",
+        "strength": "10 mg/mL",
+        "dosage_form": "prefilled syringe (5 mL)",
+        "product_type": "drug",
+        "name_printed": "Rocuronium Bromide 10mg/mL 5mL"
+      },
+      "confidence": 0.92,
+      "context": "Rocuronium Bromide 10mg/mL 5mL, Lot 1125035241, BUD 08/10/2025; 1420 syringes"
+    },
+    {
+      "name": "Succinylcholine Chloride 20 mg/mL 5 mL syringe",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "succinylcholine chloride",
+        "strength": "20 mg/mL",
+        "dosage_form": "prefilled syringe (5 mL)",
+        "product_type": "drug",
+        "name_printed": "Succinylcholine Chloride 20 mg/mL 5 mL"
+      },
+      "confidence": 0.92,
+      "context": "Succinylcholine Chloride 20 mg/mL 5 mL, Lot 1125035825, BUD 12/16/2025; 1400 syringes"
+    },
+    {
+      "name": "Lot 1125035241",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.95,
+      "context": "Rocuronium Bromide 10mg/mL 5mL, Lot 1125035241, BUD 08/10/2025; 1420 syringes"
+    },
+    {
+      "name": "Lot 1125035825",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.95,
+      "context": "Succinylcholine Chloride 20 mg/mL 5 mL, Lot 1125035825, BUD 12/16/2025; 1400 syringes"
+    },
+    {
+      "name": "Visual inspection procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "SOP ILP-001-LR"
+      },
+      "confidence": 0.85,
+      "context": "SOP-ILP-001-LR Product Inspection and Defect Classification defines critical defects as those"
+    },
+    {
+      "name": "Defect catalog",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "VD-ILP-001-1"
+      },
+      "confidence": 0.85,
+      "context": "VD-ILP-001-1, Defect Catalog (visual reference guide with photographs of various defect"
+    },
+    {
+      "name": "Visual inspection form",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "Form ILP-001-8-LR, Form ILP-001-9-LR, Form ILP-001-4-LR, Form ILP-001-5-LR"
+      },
+      "confidence": 0.85,
+      "context": "Form ILP-001-8-LR, Syringe 100% Inspection Form (Reference Exhibit O4-1)"
+    },
+    {
+      "name": "Defect categorization and classification procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "SOP QA-029-W"
+      },
+      "confidence": 0.85,
+      "context": "SCA defines intrinsic and extrinsic particulates in SOP QA-029-W, Defect Categorization and"
+    },
+    {
+      "name": "Container closure integrity study",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "ES-25-020-FR"
+      },
+      "confidence": 0.85,
+      "context": "documented in Engineering Study ES-25-020-FR, Final Report for the Evaluation of The Effect"
+    },
+    {
+      "name": "Incoming material release procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "SOP WHS-002-LR"
+      },
+      "confidence": 0.85,
+      "context": "governed by SOP WHS-002-LR, Releasing Incoming Raw Materials (Reference Exhibit O4-5)."
+    },
+    {
+      "name": "Supplier complaint procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "SOP QMS-024"
+      },
+      "confidence": 0.85,
+      "context": "trends and engages our supplier quality system, governed by SOP QMS-024, Supplier"
+    },
+    {
+      "name": "FEI3010683157/2025-10-30/OBS4: revise SOP ILP-001-LR to document stepwise particle identification and criticality determination",
+      "entity_type": "CORRECTIVE_ACTION",
+      "attributes": {
+        "status": "committed",
+        "due_date": "2026-03-31",
+        "sub_item": "4A",
+        "identifier": "DAR-25-640, SOP ILP-001-LR",
+        "retraining_only": false,
+        "includes_retrospective_review": false
+      },
+      "confidence": 0.9,
+      "context": "Change control DAR-25-640 was initiated to enhance SOP ILP-001-LR, Product Inspection and\n            Defect Classification and related procedures by March 31, 2026 to:"
+    },
+    {
+      "name": "FEI3010683157/2025-10-30/OBS4: complete particulates in final product container risk assessment RA-25-011",
+      "entity_type": "CORRECTIVE_ACTION",
+      "attributes": {
+        "status": "committed",
+        "due_date": "2025-12-31",
+        "sub_item": "4A",
+        "identifier": "Task-25-706, RA-25-011",
+        "retraining_only": false,
+        "includes_retrospective_review": false
+      },
+      "confidence": 0.9,
+      "context": "RA-25-011 will be\n            completed by 31Dec25."
+    },
+    {
+      "name": "FEI3010683157/2025-10-30/OBS4: drive syringe supplier CAPAs and trend foreign material between stopper ribs",
+      "entity_type": "CORRECTIVE_ACTION",
+      "attributes": {
+        "status": "committed",
+        "sub_item": "4B",
+        "identifier": "SOP QMS-024",
+        "retraining_only": false,
+        "includes_retrospective_review": false
+      },
+      "confidence": 0.8,
+      "context": "SCA will\n            continue to reject 100% of units exhibiting foreign material between stopper ribs, maintain\n            rigorous trend analysis of this defect type, and work collaboratively with component suppliers to"
+    }
+  ],
+  "relations": [
+    {
+      "relation_type": "HAS_INSPECTION",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "FEI3010683157/2025-10-20..2025-10-30",
+      "confidence": 0.97,
+      "evidence": "RE: Inspection of SCA Pharmaceuticals, LLC Little Rock, AR Facility (October 20th \u2013 October"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Scott Luce",
+      "confidence": 0.9,
+      "evidence": "Scott Luce, CEO"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3010683157/2025-10-20..2025-10-30",
+      "target_entity": "FEI3010683157/2025-10-30/OBS1",
+      "confidence": 0.95,
+      "evidence": "OBSERVATION 1 FDA OBSERVATION:"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3010683157/2025-10-30/OBS1",
+      "target_entity": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established",
+      "confidence": 0.95,
+      "evidence": "Procedures designed to prevent microbiological contamination of drug products purporting to be\n            sterile are not established."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3010683157/2025-10-30/OBS1",
+      "target_entity": "21 CFR 211.113(b)",
+      "confidence": 0.85,
+      "evidence": "Procedures designed to prevent microbiological contamination of drug products purporting to be\n            sterile are not established.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile are not established",
+      "target_entity": "21 CFR 211.113(b)",
+      "confidence": 0.85,
+      "evidence": "Procedures designed to prevent microbiological contamination of drug products purporting to be\n            sterile are not established.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3010683157/2025-10-30/OBS1",
+      "target_entity": "Production System",
+      "confidence": 0.85,
+      "evidence": "Procedures designed to prevent microbiological contamination of drug products purporting to be\n            sterile are not established."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2025-10-30/OBS1",
+      "target_entity": "Environmental Monitoring",
+      "confidence": 0.8,
+      "evidence": "these operations was not sampled for recovery of viable microorganisms during or after these"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2025-10-30/OBS1",
+      "target_entity": "Aseptic Practice",
+      "confidence": 0.65,
+      "evidence": "Despite direct contact with the critical aseptic environment, the sterile technician performing"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2025-10-30/OBS1",
+      "target_entity": "Written Procedures",
+      "confidence": 0.65,
+      "evidence": "Specifically, your firm failed to establish adequate procedures to monitor personnel who directly"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3010683157/2025-10-30/OBS1",
+      "target_entity": "ISO 5 laminar airflow workstation",
+      "confidence": 0.93,
+      "evidence": "1125035913 demonstrates sterile technicians entering the ISO 5 LFH environment between"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3010683157/2025-10-30/OBS1",
+      "target_entity": "Active air sampler",
+      "confidence": 0.75,
+      "evidence": "Placing and removing the air sampling equipment."
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3010683157/2025-10-30/OBS1",
+      "target_entity": "Lot 1125035913",
+      "confidence": 0.93,
+      "evidence": "Video footage (AR01251010251125035913_Beginning.mp4) from the aseptic filling of Lot"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2025-10-30/OBS1",
+      "target_entity": "Production video recording",
+      "confidence": 0.9,
+      "evidence": "Video footage (AR01251010251125035913_Beginning.mp4) from the aseptic filling of Lot"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2025-10-30/OBS1",
+      "target_entity": "Environmental monitoring program",
+      "confidence": 0.75,
+      "evidence": "SOP LAB-007-LR, Section 10.6 (ISO 5 Personnel Sampling) and Section 10.7 (ISO 7 Personnel"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2025-10-30/OBS1",
+      "target_entity": "Cleanroom personnel roles and responsibilities SOP",
+      "confidence": 0.75,
+      "evidence": "Responsibilities of Cleanroom Personnel Section 10.3, Roles and"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2025-10-30/OBS1",
+      "target_entity": "Risk assessment",
+      "confidence": 0.7,
+      "evidence": "RA 25-008, Risk Assessment for ISO 7 Personnel Exit Monitoring Impact on Final Products"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2025-10-30/OBS1",
+      "target_entity": "Contamination control strategy",
+      "confidence": 0.7,
+      "evidence": "PP-24-002-G, Contamination Control Strategy (Reference Exhibit O1-3)"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2025-10-30/OBS1",
+      "target_entity": "Media fill",
+      "confidence": 0.65,
+      "evidence": "Aseptic Process Simulations (Media Fills): Secondary operator activities are explicitly included"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2025-10-30/OBS1",
+      "target_entity": "Environmental monitoring trend analysis procedure",
+      "confidence": 0.65,
+      "evidence": "Committee (EMAC) meets weekly to discuss environmental data per SOP LAB-030, Trend"
+    },
+    {
+      "relation_type": "ADDRESSES",
+      "source_entity": "FEI3010683157/2025-10-30/OBS1: implement fingertip sampling for secondary operators",
+      "target_entity": "FEI3010683157/2025-10-30/OBS1",
+      "confidence": 0.9,
+      "evidence": "MOC-2025-0112 to implement fingertip sampling for secondary operators by January 31, 2026."
+    },
+    {
+      "relation_type": "DISPUTES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "FEI3010683157/2025-10-30/OBS1",
+      "confidence": 0.7,
+      "evidence": "SCA has established comprehensive procedures to prevent microbiological contamination",
+      "attributes": {
+        "scope": "partial",
+        "note": "Firm asserts procedures are established and its monitoring is 'comprehensive and scientifically justified', yet commits a voluntary enhancement (fingertip sampling)"
+      }
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3010683157/2025-10-20..2025-10-30",
+      "target_entity": "FEI3010683157/2025-10-30/OBS2",
+      "confidence": 0.95,
+      "evidence": "OBSERVATION 2 FDA OBSERVATION:"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3010683157/2025-10-30/OBS2",
+      "target_entity": "Aseptic processing areas are deficient regarding air supply filtered through high-efficiency particulate air filters under positive pressure",
+      "confidence": 0.95,
+      "evidence": "Aseptic processing areas are deficient regarding air supply that is filtered through high-efficiency\n            particulate air filters under positive pressure."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3010683157/2025-10-30/OBS2",
+      "target_entity": "21 CFR 211.42(c)(10)(iii)",
+      "confidence": 0.85,
+      "evidence": "Aseptic processing areas are deficient regarding air supply that is filtered through high-efficiency\n            particulate air filters under positive pressure.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Aseptic processing areas are deficient regarding air supply filtered through high-efficiency particulate air filters under positive pressure",
+      "target_entity": "21 CFR 211.42(c)(10)(iii)",
+      "confidence": 0.85,
+      "evidence": "Aseptic processing areas are deficient regarding air supply that is filtered through high-efficiency\n            particulate air filters under positive pressure.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3010683157/2025-10-30/OBS2",
+      "target_entity": "Facilities and Equipment System",
+      "confidence": 0.85,
+      "evidence": "Aseptic processing areas are deficient regarding air supply that is filtered through high-efficiency\n            particulate air filters under positive pressure."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2025-10-30/OBS2",
+      "target_entity": "Smoke Studies and Airflow",
+      "confidence": 0.85,
+      "evidence": "Your firm has not performed airflow visualization studies inside each of the LFH that are used"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2025-10-30/OBS2",
+      "target_entity": "HVAC and Pressure Differentials",
+      "confidence": 0.7,
+      "evidence": "Aseptic processing areas are deficient regarding air supply that is filtered through high-efficiency\n            particulate air filters under positive pressure."
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3010683157/2025-10-30/OBS2",
+      "target_entity": "ISO 5 laminar airflow workstation",
+      "confidence": 0.92,
+      "evidence": "Your firm has not performed airflow visualization studies inside each of the LFH that are used"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2025-10-30/OBS2",
+      "target_entity": "Smoke study",
+      "confidence": 0.9,
+      "evidence": "Your firm has not performed airflow visualization studies inside each of the LFH that are used"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2025-10-30/OBS2",
+      "target_entity": "HEPA filter certification specification",
+      "confidence": 0.7,
+      "evidence": "Specifications for HEPA Filter Certification (Reference Exhibit O2-1), which FDA recognizes as"
+    },
+    {
+      "relation_type": "DISPUTES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "FEI3010683157/2025-10-30/OBS2",
+      "confidence": 0.85,
+      "evidence": "SCA has conducted airflow visualization studies inside each LFH used during aseptic",
+      "attributes": {
+        "scope": "full"
+      }
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3010683157/2025-10-20..2025-10-30",
+      "target_entity": "FEI3010683157/2025-10-30/OBS3",
+      "confidence": 0.95,
+      "evidence": "OBSERVATION 3 FDA OBSERVATION:"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3010683157/2025-10-30/OBS3",
+      "target_entity": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed",
+      "confidence": 0.95,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy whether or not the batch\n            has been already distributed."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3010683157/2025-10-30/OBS3",
+      "target_entity": "21 CFR 211.192",
+      "confidence": 0.9,
+      "evidence": "disposition decisions as outlined in 21 CFR 211.192 (Production Record Review) and FDA's",
+      "attributes": {
+        "basis": "stated"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed",
+      "target_entity": "21 CFR 211.192",
+      "confidence": 0.85,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy whether or not the batch\n            has been already distributed.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3010683157/2025-10-30/OBS3",
+      "target_entity": "Quality System",
+      "confidence": 0.85,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy whether or not the batch\n            has been already distributed."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2025-10-30/OBS3",
+      "target_entity": "Investigations and OOS",
+      "confidence": 0.85,
+      "evidence": "Specifically, your firm did not adequately investigate microbial excursions recovered from your"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2025-10-30/OBS3",
+      "target_entity": "Environmental Monitoring",
+      "confidence": 0.65,
+      "evidence": "Specifically, your firm did not adequately investigate microbial excursions recovered from your"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3010683157/2025-10-30/OBS3",
+      "target_entity": "ISO 5 classified area",
+      "confidence": 0.85,
+      "evidence": "ISO 5 classified areas during aseptic production before distributing partial lots."
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Ketamine Hydrochloride 10 mg/mL in 0.9% Sodium Chloride 5 mL fill syringe",
+      "confidence": 0.9,
+      "evidence": "Your firm approved and distributed 1,690 syringes of Ketamine HCl 10 mg/mL in 0.9% Sodium"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Phenylephrine Hydrochloride 100 mcg/mL in 0.9% Sodium Chloride 10 mL fill syringe",
+      "confidence": 0.9,
+      "evidence": "1,200 syringes of Phenylephrine HCl 100 mcg/mL in 0.9% Sodium"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Ketamine Hydrochloride 10 mg/mL in 0.9% Sodium Chloride 5 mL fill 6 mL syringe",
+      "confidence": 0.9,
+      "evidence": "740 syringes of Ketamine HCl 10 mg/mL in 0.9% Sodium"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2025-10-30/OBS3",
+      "target_entity": "Ketamine Hydrochloride 10 mg/mL in 0.9% Sodium Chloride 5 mL fill syringe",
+      "confidence": 0.93,
+      "evidence": "Your firm approved and distributed 1,690 syringes of Ketamine HCl 10 mg/mL in 0.9% Sodium"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2025-10-30/OBS3",
+      "target_entity": "Phenylephrine Hydrochloride 100 mcg/mL in 0.9% Sodium Chloride 10 mL fill syringe",
+      "confidence": 0.93,
+      "evidence": "1,200 syringes of Phenylephrine HCl 100 mcg/mL in 0.9% Sodium"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2025-10-30/OBS3",
+      "target_entity": "Ketamine Hydrochloride 10 mg/mL in 0.9% Sodium Chloride 5 mL fill 6 mL syringe",
+      "confidence": 0.93,
+      "evidence": "740 syringes of Ketamine HCl 10 mg/mL in 0.9% Sodium"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3010683157/2025-10-30/OBS3",
+      "target_entity": "Lot 1125035065",
+      "confidence": 0.93,
+      "evidence": "Chloride 5 mL fill Syringe (50 mg/5 mL), lot 1125035065, BUD 07/03/2025, associated with"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1125035065",
+      "target_entity": "Ketamine Hydrochloride 10 mg/mL in 0.9% Sodium Chloride 5 mL fill syringe",
+      "confidence": 0.93,
+      "evidence": "Chloride 5 mL fill Syringe (50 mg/5 mL), lot 1125035065, BUD 07/03/2025, associated with"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3010683157/2025-10-30/OBS3",
+      "target_entity": "Lot 1125035375",
+      "confidence": 0.93,
+      "evidence": "Chloride 10 mL fill Syringe (1,000 mcg/10 mL), Lot 1125035375, BUD 11/07/2025, associated"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1125035375",
+      "target_entity": "Phenylephrine Hydrochloride 100 mcg/mL in 0.9% Sodium Chloride 10 mL fill syringe",
+      "confidence": 0.93,
+      "evidence": "Chloride 10 mL fill Syringe (1,000 mcg/10 mL), Lot 1125035375, BUD 11/07/2025, associated"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3010683157/2025-10-30/OBS3",
+      "target_entity": "Lot 1125035526",
+      "confidence": 0.93,
+      "evidence": "Chloride 5 mL fill 6 mL Syringe (50 mg/5 mL), Lot 1125035526, BUD 1/10/2026 associated with"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1125035526",
+      "target_entity": "Ketamine Hydrochloride 10 mg/mL in 0.9% Sodium Chloride 5 mL fill 6 mL syringe",
+      "confidence": 0.93,
+      "evidence": "Chloride 5 mL fill 6 mL Syringe (50 mg/5 mL), Lot 1125035526, BUD 1/10/2026 associated with"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2025-10-30/OBS3",
+      "target_entity": "Excursion investigation",
+      "confidence": 0.9,
+      "evidence": "Specifically, your firm did not adequately investigate microbial excursions recovered from your"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2025-10-30/OBS3",
+      "target_entity": "Event reporting and disposition procedure",
+      "confidence": 0.75,
+      "evidence": "is detailed in SOP QMS-039, Event Reporting and Disposition (provided to FDA during the"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2025-10-30/OBS3",
+      "target_entity": "Environmental monitoring excursion handling procedure",
+      "confidence": 0.75,
+      "evidence": "inspection, Request 8a) and SOP LAB-001, Handling Environmental and Personnel Monitoring"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2025-10-30/OBS3",
+      "target_entity": "Environmental monitoring program",
+      "confidence": 0.65,
+      "evidence": "SCA's environmental monitoring program is proceduralized in SOP LAB-007-LR, Environmental"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2025-10-30/OBS3",
+      "target_entity": "Batch record review and product disposition procedure",
+      "confidence": 0.7,
+      "evidence": "are described in SOP QA-009-LR, Batch Record Review and Product Disposition (reference"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2025-10-30/OBS3",
+      "target_entity": "Rejected products procedure",
+      "confidence": 0.65,
+      "evidence": "Exhibit 01-6) and SOP QA-015-LR, Rejected Products Procedure (reference Exhibit 03-10)."
+    },
+    {
+      "relation_type": "ADDRESSES",
+      "source_entity": "FEI3010683157/2025-10-30/OBS3: add explicit root-cause scope evaluation and documentation to investigation procedures",
+      "target_entity": "FEI3010683157/2025-10-30/OBS3",
+      "confidence": 0.9,
+      "evidence": "Change control DAR-25-667 was initiated to\n            implement the following enhancements by March 31, 2026:"
+    },
+    {
+      "relation_type": "ADDRESSES",
+      "source_entity": "FEI3010683157/2025-10-30/OBS3: require 5-Why analysis for investigations of personnel execution deficiencies",
+      "target_entity": "FEI3010683157/2025-10-30/OBS3",
+      "confidence": 0.9,
+      "evidence": "Investigations involving potential deficiencies in personnel\n            execution will be required to employ 5-Why analysis in addition to 6M methodology"
+    },
+    {
+      "relation_type": "DISPUTES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "FEI3010683157/2025-10-30/OBS3",
+      "confidence": 0.85,
+      "evidence": "respectfully maintains that our investigations were thorough and that disposition decisions were",
+      "attributes": {
+        "scope": "partial"
+      }
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3010683157/2025-10-20..2025-10-30",
+      "target_entity": "FEI3010683157/2025-10-30/OBS4",
+      "confidence": 0.95,
+      "evidence": "OBSERVATION 4 FDA OBSERVATION:"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3010683157/2025-10-30/OBS4",
+      "target_entity": "Laboratory controls do not include the establishment of scientifically sound and appropriate specifications designed to assure that drug product containers conform to appropriate standards of identity, strength, quality and purity",
+      "confidence": 0.95,
+      "evidence": "Laboratory controls do not include the establishment of scientifically sound and appropriate\n            specifications designed to assure that drug product containers conform to appropriate standards\n            of identity, strength, quality and purity."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3010683157/2025-10-30/OBS4",
+      "target_entity": "21 CFR 211.160(b)",
+      "confidence": 0.75,
+      "evidence": "Laboratory controls do not include the establishment of scientifically sound and appropriate\n            specifications designed to assure that drug product containers conform to appropriate standards\n            of identity, strength, quality and purity.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Laboratory controls do not include the establishment of scientifically sound and appropriate specifications designed to assure that drug product containers conform to appropriate standards of identity, strength, quality and purity",
+      "target_entity": "21 CFR 211.160(b)",
+      "confidence": 0.75,
+      "evidence": "Laboratory controls do not include the establishment of scientifically sound and appropriate\n            specifications designed to assure that drug product containers conform to appropriate standards\n            of identity, strength, quality and purity.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3010683157/2025-10-30/OBS4",
+      "target_entity": "Laboratory Control System",
+      "confidence": 0.75,
+      "evidence": "Laboratory controls do not include the establishment of scientifically sound and appropriate\n            specifications designed to assure that drug product containers conform to appropriate standards\n            of identity, strength, quality and purity."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2025-10-30/OBS4",
+      "target_entity": "Laboratory Controls",
+      "confidence": 0.8,
+      "evidence": "Laboratory controls do not include the establishment of scientifically sound and appropriate\n            specifications designed to assure that drug product containers conform to appropriate standards\n            of identity, strength, quality and purity."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2025-10-30/OBS4",
+      "target_entity": "Component Testing",
+      "confidence": 0.65,
+      "evidence": "cardboard particulates between the stopper ribs demonstrates that your component control and"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2025-10-30/OBS4",
+      "target_entity": "Contamination Control",
+      "confidence": 0.6,
+      "evidence": "assembly processes are not adequately designed or maintained to prevent contamination of"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Rocuronium Bromide 10 mg/mL 5 mL syringe",
+      "confidence": 0.9,
+      "evidence": "Rocuronium Bromide 10mg/mL 5mL, Lot 1125035241, BUD 08/10/2025; 1420 syringes"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Succinylcholine Chloride 20 mg/mL 5 mL syringe",
+      "confidence": 0.9,
+      "evidence": "Succinylcholine Chloride 20 mg/mL 5 mL, Lot 1125035825, BUD 12/16/2025; 1400 syringes"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2025-10-30/OBS4",
+      "target_entity": "Rocuronium Bromide 10 mg/mL 5 mL syringe",
+      "confidence": 0.93,
+      "evidence": "Rocuronium Bromide 10mg/mL 5mL, Lot 1125035241, BUD 08/10/2025; 1420 syringes"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2025-10-30/OBS4",
+      "target_entity": "Succinylcholine Chloride 20 mg/mL 5 mL syringe",
+      "confidence": 0.93,
+      "evidence": "Succinylcholine Chloride 20 mg/mL 5 mL, Lot 1125035825, BUD 12/16/2025; 1400 syringes"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3010683157/2025-10-30/OBS4",
+      "target_entity": "Lot 1125035241",
+      "confidence": 0.93,
+      "evidence": "Rocuronium Bromide 10mg/mL 5mL, Lot 1125035241, BUD 08/10/2025; 1420 syringes"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1125035241",
+      "target_entity": "Rocuronium Bromide 10 mg/mL 5 mL syringe",
+      "confidence": 0.93,
+      "evidence": "Rocuronium Bromide 10mg/mL 5mL, Lot 1125035241, BUD 08/10/2025; 1420 syringes"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3010683157/2025-10-30/OBS4",
+      "target_entity": "Lot 1125035825",
+      "confidence": 0.93,
+      "evidence": "Succinylcholine Chloride 20 mg/mL 5 mL, Lot 1125035825, BUD 12/16/2025; 1400 syringes"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1125035825",
+      "target_entity": "Succinylcholine Chloride 20 mg/mL 5 mL syringe",
+      "confidence": 0.93,
+      "evidence": "Succinylcholine Chloride 20 mg/mL 5 mL, Lot 1125035825, BUD 12/16/2025; 1400 syringes"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2025-10-30/OBS4",
+      "target_entity": "Visual inspection procedure",
+      "confidence": 0.92,
+      "evidence": "SOP-ILP-001-LR Product Inspection and Defect Classification defines critical defects as those"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2025-10-30/OBS4",
+      "target_entity": "Defect catalog",
+      "confidence": 0.7,
+      "evidence": "VD-ILP-001-1, Defect Catalog (visual reference guide with photographs of various defect"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2025-10-30/OBS4",
+      "target_entity": "Visual inspection form",
+      "confidence": 0.65,
+      "evidence": "Form ILP-001-8-LR, Syringe 100% Inspection Form (Reference Exhibit O4-1)"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2025-10-30/OBS4",
+      "target_entity": "Defect categorization and classification procedure",
+      "confidence": 0.7,
+      "evidence": "SCA defines intrinsic and extrinsic particulates in SOP QA-029-W, Defect Categorization and"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2025-10-30/OBS4",
+      "target_entity": "Risk assessment",
+      "confidence": 0.7,
+      "evidence": "Assessment RA-25-011, Particulates in Final Product Container Risk Assessment."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2025-10-30/OBS4",
+      "target_entity": "Container closure integrity study",
+      "confidence": 0.75,
+      "evidence": "documented in Engineering Study ES-25-020-FR, Final Report for the Evaluation of The Effect"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2025-10-30/OBS4",
+      "target_entity": "Incoming material release procedure",
+      "confidence": 0.65,
+      "evidence": "governed by SOP WHS-002-LR, Releasing Incoming Raw Materials (Reference Exhibit O4-5)."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2025-10-30/OBS4",
+      "target_entity": "Supplier complaint procedure",
+      "confidence": 0.65,
+      "evidence": "trends and engages our supplier quality system, governed by SOP QMS-024, Supplier"
+    },
+    {
+      "relation_type": "ADDRESSES",
+      "source_entity": "FEI3010683157/2025-10-30/OBS4: revise SOP ILP-001-LR to document stepwise particle identification and criticality determination",
+      "target_entity": "FEI3010683157/2025-10-30/OBS4",
+      "confidence": 0.9,
+      "evidence": "Change control DAR-25-640 was initiated to enhance SOP ILP-001-LR, Product Inspection and\n            Defect Classification and related procedures by March 31, 2026 to:"
+    },
+    {
+      "relation_type": "ADDRESSES",
+      "source_entity": "FEI3010683157/2025-10-30/OBS4: complete particulates in final product container risk assessment RA-25-011",
+      "target_entity": "FEI3010683157/2025-10-30/OBS4",
+      "confidence": 0.9,
+      "evidence": "RA-25-011 will be\n            completed by 31Dec25."
+    },
+    {
+      "relation_type": "ADDRESSES",
+      "source_entity": "FEI3010683157/2025-10-30/OBS4: drive syringe supplier CAPAs and trend foreign material between stopper ribs",
+      "target_entity": "FEI3010683157/2025-10-30/OBS4",
+      "confidence": 0.8,
+      "evidence": "SCA will\n            continue to reject 100% of units exhibiting foreign material between stopper ribs, maintain\n            rigorous trend analysis of this defect type, and work collaboratively with component suppliers to"
+    },
+    {
+      "relation_type": "DISPUTES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "FEI3010683157/2025-10-30/OBS4",
+      "confidence": 0.85,
+      "evidence": "SCA respectfully maintains that classification of foreign material between stopper ribs as a",
+      "attributes": {
+        "scope": "partial",
+        "sub_items_disputed": "A, B",
+        "note": "4A: 'respectfully maintains that our process includes appropriate identification of particles as intrinsic or extrinsic' with documentation fixes; 4B: classification maintained, no change committed"
+      }
+    }
+  ],
+  "cost_usd": 0,
+  "model_used": "claude-subagent",
+  "domain_name": "fda-483",
+  "chunk_size": 0,
+  "extracted_at": "2026-12-01T22:18:45.132011+00:00",
+  "error": null
+}

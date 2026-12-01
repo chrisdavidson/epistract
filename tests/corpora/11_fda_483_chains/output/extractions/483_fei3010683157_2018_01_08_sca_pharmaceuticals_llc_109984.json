@@ -1,0 +1,1056 @@
+{
+  "document_id": "483_fei3010683157_2018_01_08_sca_pharmaceuticals_llc_109984",
+  "document_path": "",
+  "chunks_processed": 1,
+  "entities": [
+    {
+      "name": "SCA Pharmaceuticals (FEI 3010683157)",
+      "entity_type": "ESTABLISHMENT",
+      "attributes": {
+        "fei": "3010683157",
+        "firm_name_printed": "SCA Pharmaceuticals, LLC",
+        "address": "8821 Knoedl Ct",
+        "city": "Little Rock",
+        "state": "AR",
+        "zip": "72205-4600",
+        "country": "USA",
+        "establishment_type": "Outsourcing Facility"
+      },
+      "confidence": 0.98,
+      "context": "SCA Pharmaceu tica l s , LLC                                                                   8821 Knoedl Ct"
+    },
+    {
+      "name": "FEI3010683157/2017-09-25..2017-09-29",
+      "entity_type": "INSPECTION",
+      "attributes": {
+        "start_date": "2017-09-25",
+        "end_date": "2017-09-29",
+        "issue_date": "2017-09-29",
+        "district": "Dallas, TX",
+        "observation_count": 6,
+        "record_type": "483",
+        "record_date": "2018-01-08"
+      },
+      "confidence": 0.97,
+      "context": "4040 North Central Expressway , Suite 300                                                                          9/25/2017 - 9/29/2017"
+    },
+    {
+      "name": "James Boyer",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_official",
+        "title": "Chief Executive Officer",
+        "name_printed": "James M. Boyer"
+      },
+      "confidence": 0.95,
+      "context": "James M. Boyer , Chief Execu tive Officer"
+    },
+    {
+      "name": "Nimmy Mathews",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "investigator",
+        "title": "Investigator",
+        "name_printed": "Nimmy Mathews (OCR: Nirruny Mathews)"
+      },
+      "confidence": 0.95,
+      "context": "SEE REVERSE                  Ninuny Mathews , Investigator"
+    },
+    {
+      "name": "Claire Minden",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "investigator",
+        "title": "Investigator",
+        "name_printed": "Claire M Minden"
+      },
+      "confidence": 0.95,
+      "context": "OF THIS PAGE                 Cl a i re M Minden , Investigator"
+    },
+    {
+      "name": "FEI3010683157/2017-09-29/OBS1",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "1",
+        "headline": "Aseptic processing areas are deficient regarding the system for monitoring environmental conditions",
+        "evidence_summary": "Environmental control was not demonstrated: since January 2017 there were 22 and 30 action-level excursions (bacteria and molds) in the ISO 5 laminar flow hood environments of two ISO 7 rooms; a HEPA filter near the door of an ISO 7 room has not been leak tested since September 2015.",
+        "sub_items": "a, b",
+        "record_type": "483",
+        "redacted": true,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "Aseptic processing areas are deficient regarding the system for monitoring environmenta l conditions."
+    },
+    {
+      "name": "Aseptic processing areas are deficient regarding the system for monitoring environmental conditions",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Aseptic processing areas are deficient regarding the system for monitoring environmenta l conditions."
+      },
+      "confidence": 0.95,
+      "context": "Aseptic processing areas are deficient regarding the system for monitoring environmenta l conditions."
+    },
+    {
+      "name": "21 CFR 211.42(c)(10)(iv)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.87,
+      "context": "Aseptic processing areas are deficient regarding the system for monitoring environmenta l conditions."
+    },
+    {
+      "name": "Facilities and Equipment System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.87,
+      "context": "Aseptic processing areas are deficient regarding the system for monitoring environmenta l conditions."
+    },
+    {
+      "name": "Environmental Monitoring",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.92,
+      "context": "a) You failed to demonstrate contro l of your env ironment by exceeding action levels in the"
+    },
+    {
+      "name": "HVAC and Pressure Differentials",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.75,
+      "context": "b) The HEPA filter [(l:j) (4)~) adjacent to the door in room lbH4 >' (classified as ISO 7) has not been leak"
+    },
+    {
+      "name": "ISO 5 laminar airflow workstation",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {},
+      "confidence": 0.92,
+      "context": "laminar flow hoods environment (ISO 5) located in rooms H4 > (ISO 7) and '!bH4 >' (ISO 7)."
+    },
+    {
+      "name": "ISO 7 cleanroom",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {},
+      "confidence": 0.88,
+      "context": "laminar flow hoods environment (ISO 5) located in rooms H4 > (ISO 7) and '!bH4 >' (ISO 7)."
+    },
+    {
+      "name": "HEPA filter",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "kind": "equipment"
+      },
+      "confidence": 0.92,
+      "context": "b) The HEPA filter [(l:j) (4)~) adjacent to the door in room lbH4 >' (classified as ISO 7) has not been leak"
+    },
+    {
+      "name": "Environmental monitoring program",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "Since January 2017, you have had 22 action levels in the ISO 5 environment of which 7 are air"
+    },
+    {
+      "name": "FEI3010683157/2017-09-29/OBS2",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "2",
+        "headline": "There is a failure to thoroughly review any unexplained discrepancy whether or not the batch has been already distributed",
+        "evidence_summary": "The firm continued to release product when results met or exceeded its action limit.",
+        "record_type": "483",
+        "redacted": false,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "There is a failure to thoroughly review any unexp lained discrepancy whether or not the batch has been"
+    },
+    {
+      "name": "There is a failure to thoroughly review any unexplained discrepancy whether or not the batch has been already distributed",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "There is a failure to thoroughly review any unexp lained discrepancy whether or not the batch has been already distributed."
+      },
+      "confidence": 0.95,
+      "context": "There is a failure to thoroughly review any unexp lained discrepancy whether or not the batch has been"
+    },
+    {
+      "name": "21 CFR 211.192",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.78,
+      "context": "There is a failure to thoroughly review any unexp lained discrepancy whether or not the batch has been"
+    },
+    {
+      "name": "Quality System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.78,
+      "context": "There is a failure to thoroughly review any unexp lained discrepancy whether or not the batch has been"
+    },
+    {
+      "name": "Investigations and OOS",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "Spec ifically, you continued to release product when you met or exceeded your action limit."
+    },
+    {
+      "name": "FEI3010683157/2017-09-29/OBS3",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "3",
+        "headline": "Clothing of personnel engaged in the processing of drug products is not appropriate for the duties they perform",
+        "evidence_summary": "On 9/25/2017 an individual had exposed neck skin between mask and hood during aseptic operations in the cleanroom.",
+        "record_type": "483",
+        "redacted": false,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "C loth ing of personnel engaged in the processing of drug products is not appropriate for the duties they"
+    },
+    {
+      "name": "Clothing of personnel engaged in the manufacture, processing, packing and holding of drug products is not appropriate for the duties they perform",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Clothing of personnel engaged in the processing of drug products is not appropriate for the duties they perform."
+      },
+      "confidence": 0.95,
+      "context": "C loth ing of personnel engaged in the processing of drug products is not appropriate for the duties they"
+    },
+    {
+      "name": "21 CFR 211.28(a)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.85,
+      "context": "C loth ing of personnel engaged in the processing of drug products is not appropriate for the duties they"
+    },
+    {
+      "name": "Production System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "C loth ing of personnel engaged in the processing of drug products is not appropriate for the duties they"
+    },
+    {
+      "name": "Aseptic Practice",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.88,
+      "context": "Specifically, on September 25, 2017 we observed one ind ividual with exposed skin of the neck between"
+    },
+    {
+      "name": "FEI3010683157/2017-09-29/OBS4",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "4",
+        "headline": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile do not include validation of the sterilization process",
+        "evidence_summary": "Certification of the ISO 7 and ISO 5 environments is not performed under dynamic conditions.",
+        "record_type": "483",
+        "redacted": false,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "Procedures designed to prevent microbiological contamination of drug products purporting to be steri le"
+    },
+    {
+      "name": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile did not include adequate validation of the aseptic and sterilization process",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Procedures designed to prevent microbiological contamination of drug products purporting to be steri le do not include validation of the steri l ization process."
+      },
+      "confidence": 0.95,
+      "context": "Procedures designed to prevent microbiological contamination of drug products purporting to be steri le"
+    },
+    {
+      "name": "21 CFR 211.113(b)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.8,
+      "context": "Procedures designed to prevent microbiological contamination of drug products purporting to be steri le"
+    },
+    {
+      "name": "Media Fills and Process Simulation",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.5,
+      "context": "Procedures designed to prevent microbiological contamination of drug products purporting to be steri le"
+    },
+    {
+      "name": "Cleanroom certification",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "Specifically, certification of the ISO 7 and ISO 5 environment does not occur under dynamic conditions."
+    },
+    {
+      "name": "FEI3010683157/2017-09-29/OBS5",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "5",
+        "headline": "Aseptic processing areas are deficient regarding systems for maintaining any equipment used to control the aseptic conditions",
+        "evidence_summary": "On 9/26/2017 cart and chair wheels were not cleaned during cleanroom cleaning; employees did not clean back-to-front/left-to-right, gowns touched cleaned equipment, and wipes were not changed after each wipe.",
+        "record_type": "483",
+        "redacted": true,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "Aseptic processing areas are deficient regarding systems for maintaining any equipment used to control"
+    },
+    {
+      "name": "Aseptic processing areas are deficient regarding systems for maintaining any equipment used to control the aseptic conditions",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Aseptic processing areas are deficient regarding systems for maintaining any equipment used to control the aseptic conditions."
+      },
+      "confidence": 0.95,
+      "context": "Aseptic processing areas are deficient regarding systems for maintaining any equipment used to control"
+    },
+    {
+      "name": "21 CFR 211.42(c)(10)(vi)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.85,
+      "context": "Aseptic processing areas are deficient regarding systems for maintaining any equipment used to control"
+    },
+    {
+      "name": "Cleaning and Disinfection",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.88,
+      "context": "Specifically, on September 26, 20 17, the wheels of carts and chairs were not cleaned during our"
+    },
+    {
+      "name": "Cart",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "kind": "equipment"
+      },
+      "confidence": 0.9,
+      "context": "Specifically, on September 26, 20 17, the wheels of carts and chairs were not cleaned during our"
+    },
+    {
+      "name": "Chair",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "kind": "equipment"
+      },
+      "confidence": 0.85,
+      "context": "Specifically, on September 26, 20 17, the wheels of carts and chairs were not cleaned during our"
+    },
+    {
+      "name": "FEI3010683157/2017-09-29/OBS6",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "6",
+        "headline": "The labels of your outsourcing facility's drug products are deficient",
+        "evidence_summary": "Labels omit information required by 503B(a)(10)(A): dosage form, the 'This is a compounded drug' statement, 'Office Use Only', and the list of active and inactive ingredients with quantities.",
+        "record_type": "483",
+        "redacted": false,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "The labels of your outsourcing facility's drug products are deficient."
+    },
+    {
+      "name": "The labels of your outsourcing facility's drug products are deficient",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "The labels of your outsourcing facility's drug products are deficient."
+      },
+      "confidence": 0.95,
+      "context": "The labels of your outsourcing facility's drug products are deficient."
+    },
+    {
+      "name": "FD&C Act 503B(a)(10)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "FD&C Act"
+      },
+      "confidence": 0.87,
+      "context": "The labels of your outsourcing facility's drug products are deficient."
+    },
+    {
+      "name": "Packaging and Labeling System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.87,
+      "context": "The labels of your outsourcing facility's drug products are deficient."
+    },
+    {
+      "name": "FD&C Act 503B(a)(10)(A)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "stated",
+        "part": "FD&C Act"
+      },
+      "confidence": 0.92,
+      "context": "information required by section 503B(a)( I O)(A)."
+    },
+    {
+      "name": "Labeling Control",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.93,
+      "context": "\u2022 The dosage form is not on your drug product labels. Examples of labels that do not contain"
+    },
+    {
+      "name": "Drug product label",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "Specifically, the labels of some of your outsourcing facility's drug products do not include"
+    },
+    {
+      "name": "Ketamine 50 mg/5 mL in 0.9% Sodium Chloride single-dose syringe",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "ketamine",
+        "strength": "50 mg/5 mL",
+        "dosage_form": "single-dose syringe",
+        "product_type": "drug"
+      },
+      "confidence": 0.9,
+      "context": "0   Ketamine 50 mg/5 mL in 0.9% Sodium Ch loride Single Dose Syringe"
+    },
+    {
+      "name": "Ropivacaine 0.2% in 0.9% Sodium Chloride single-dose CADD cassette",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "ropivacaine",
+        "strength": "0.2%",
+        "dosage_form": "single-dose CADD cassette",
+        "name_printed": "Ropivicaine 0.2% in 0.9% Sodium Chloride Single Dose CADD Cassette",
+        "product_type": "drug"
+      },
+      "confidence": 0.9,
+      "context": "0   Ropivicaine 0.2% in 0.9% Sodium Chloride Single Dose CADD Cassette"
+    },
+    {
+      "name": "Norepinephrine 16 mg in 0.9% Sodium Chloride 250 mL bag",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "norepinephrine",
+        "strength": "16 mg/250 mL",
+        "dosage_form": "250 mL bag",
+        "product_type": "drug"
+      },
+      "confidence": 0.9,
+      "context": "0   Norepinephrine 16 mg in 0.9% Sodium Ch loride 250 mL Bag"
+    },
+    {
+      "name": "Rocuronium 50 mg/5 mL single-dose syringe",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "rocuronium",
+        "strength": "50 mg/5 mL",
+        "dosage_form": "single-dose syringe",
+        "product_type": "drug"
+      },
+      "confidence": 0.9,
+      "context": "0   Rocuronium 50 mg/5mL Single Dose Syringe"
+    },
+    {
+      "name": "Lidocaine PF 100 mg/5 mL single-dose syringe",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "lidocaine",
+        "strength": "100 mg/5 mL",
+        "dosage_form": "single-dose syringe",
+        "product_type": "drug"
+      },
+      "confidence": 0.9,
+      "context": "0   Lidocaine PF I 00 mg/5mL Single Dose Syringe"
+    },
+    {
+      "name": "Ephedrine 50 mg/10 mL in 0.9% Sodium Chloride single-dose syringe",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "ephedrine",
+        "strength": "50 mg/10 mL",
+        "dosage_form": "single-dose syringe",
+        "product_type": "drug"
+      },
+      "confidence": 0.9,
+      "context": "0   Ephedrine 50 mg/ lOm L in 0.9% Sodium Chloride Single Dose Syringe"
+    },
+    {
+      "name": "Atropine 1.2 mg/3 mL single-dose syringe",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "atropine",
+        "strength": "1.2 mg/3 mL",
+        "dosage_form": "single-dose syringe",
+        "product_type": "drug"
+      },
+      "confidence": 0.9,
+      "context": "0   Atropi ne 1.2 mg/3 mL Single Dose Syringe"
+    },
+    {
+      "name": "Oxytocin 30 units in 0.9% Sodium Chloride 500 mL bag",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "oxytocin",
+        "strength": "30 units/500 mL",
+        "dosage_form": "500 mL bag",
+        "product_type": "drug"
+      },
+      "confidence": 0.9,
+      "context": "0   Oxytoc in. 30 units in 0.9% Sodium Ch loride 500 mL Bag"
+    }
+  ],
+  "relations": [
+    {
+      "relation_type": "HAS_INSPECTION",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "FEI3010683157/2017-09-25..2017-09-29",
+      "confidence": 0.98,
+      "evidence": "4040 North Central Expressway , Suite 300                                                                          9/25/2017 - 9/29/2017"
+    },
+    {
+      "relation_type": "RECEIVES_REPORT",
+      "source_entity": "James Boyer",
+      "target_entity": "FEI3010683157/2017-09-25..2017-09-29",
+      "confidence": 0.95,
+      "evidence": "James M. Boyer , Chief Execu tive Officer"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "James Boyer",
+      "confidence": 0.93,
+      "evidence": "James M. Boyer , Chief Execu tive Officer"
+    },
+    {
+      "relation_type": "INSPECTS",
+      "source_entity": "Nimmy Mathews",
+      "target_entity": "FEI3010683157/2017-09-25..2017-09-29",
+      "confidence": 0.95,
+      "evidence": "SEE REVERSE                  Ninuny Mathews , Investigator"
+    },
+    {
+      "relation_type": "INSPECTS",
+      "source_entity": "Claire Minden",
+      "target_entity": "FEI3010683157/2017-09-25..2017-09-29",
+      "confidence": 0.95,
+      "evidence": "OF THIS PAGE                 Cl a i re M Minden , Investigator"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3010683157/2017-09-25..2017-09-29",
+      "target_entity": "FEI3010683157/2017-09-29/OBS1",
+      "confidence": 0.98,
+      "evidence": "Aseptic processing areas are deficient regarding the system for monitoring environmenta l conditions."
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3010683157/2017-09-29/OBS1",
+      "target_entity": "Aseptic processing areas are deficient regarding the system for monitoring environmental conditions",
+      "confidence": 0.95,
+      "evidence": "Aseptic processing areas are deficient regarding the system for monitoring environmenta l conditions."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3010683157/2017-09-29/OBS1",
+      "target_entity": "21 CFR 211.42(c)(10)(iv)",
+      "confidence": 0.87,
+      "evidence": "Aseptic processing areas are deficient regarding the system for monitoring environmenta l conditions.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Aseptic processing areas are deficient regarding the system for monitoring environmental conditions",
+      "target_entity": "21 CFR 211.42(c)(10)(iv)",
+      "confidence": 0.87,
+      "evidence": "Aseptic processing areas are deficient regarding the system for monitoring environmenta l conditions."
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3010683157/2017-09-29/OBS1",
+      "target_entity": "Facilities and Equipment System",
+      "confidence": 0.87,
+      "evidence": "Aseptic processing areas are deficient regarding the system for monitoring environmenta l conditions."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2017-09-29/OBS1",
+      "target_entity": "Environmental Monitoring",
+      "confidence": 0.92,
+      "evidence": "a) You failed to demonstrate contro l of your env ironment by exceeding action levels in the"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2017-09-29/OBS1",
+      "target_entity": "HVAC and Pressure Differentials",
+      "confidence": 0.75,
+      "evidence": "b) The HEPA filter [(l:j) (4)~) adjacent to the door in room lbH4 >' (classified as ISO 7) has not been leak"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3010683157/2017-09-29/OBS1",
+      "target_entity": "ISO 5 laminar airflow workstation",
+      "confidence": 0.92,
+      "evidence": "laminar flow hoods environment (ISO 5) located in rooms H4 > (ISO 7) and '!bH4 >' (ISO 7)."
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3010683157/2017-09-29/OBS1",
+      "target_entity": "ISO 7 cleanroom",
+      "confidence": 0.88,
+      "evidence": "laminar flow hoods environment (ISO 5) located in rooms H4 > (ISO 7) and '!bH4 >' (ISO 7)."
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3010683157/2017-09-29/OBS1",
+      "target_entity": "HEPA filter",
+      "confidence": 0.92,
+      "evidence": "b) The HEPA filter [(l:j) (4)~) adjacent to the door in room lbH4 >' (classified as ISO 7) has not been leak"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2017-09-29/OBS1",
+      "target_entity": "Environmental monitoring program",
+      "confidence": 0.8,
+      "evidence": "Since January 2017, you have had 22 action levels in the ISO 5 environment of which 7 are air"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3010683157/2017-09-25..2017-09-29",
+      "target_entity": "FEI3010683157/2017-09-29/OBS2",
+      "confidence": 0.98,
+      "evidence": "There is a failure to thoroughly review any unexp lained discrepancy whether or not the batch has been"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3010683157/2017-09-29/OBS2",
+      "target_entity": "There is a failure to thoroughly review any unexplained discrepancy whether or not the batch has been already distributed",
+      "confidence": 0.95,
+      "evidence": "There is a failure to thoroughly review any unexp lained discrepancy whether or not the batch has been"
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3010683157/2017-09-29/OBS2",
+      "target_entity": "21 CFR 211.192",
+      "confidence": 0.78,
+      "evidence": "There is a failure to thoroughly review any unexp lained discrepancy whether or not the batch has been",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "There is a failure to thoroughly review any unexplained discrepancy whether or not the batch has been already distributed",
+      "target_entity": "21 CFR 211.192",
+      "confidence": 0.78,
+      "evidence": "There is a failure to thoroughly review any unexp lained discrepancy whether or not the batch has been"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3010683157/2017-09-29/OBS2",
+      "target_entity": "Quality System",
+      "confidence": 0.78,
+      "evidence": "There is a failure to thoroughly review any unexp lained discrepancy whether or not the batch has been"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2017-09-29/OBS2",
+      "target_entity": "Investigations and OOS",
+      "confidence": 0.85,
+      "evidence": "Spec ifically, you continued to release product when you met or exceeded your action limit."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2017-09-29/OBS2",
+      "target_entity": "Environmental Monitoring",
+      "confidence": 0.55,
+      "evidence": "Spec ifically, you continued to release product when you met or exceeded your action limit."
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3010683157/2017-09-25..2017-09-29",
+      "target_entity": "FEI3010683157/2017-09-29/OBS3",
+      "confidence": 0.98,
+      "evidence": "C loth ing of personnel engaged in the processing of drug products is not appropriate for the duties they"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3010683157/2017-09-29/OBS3",
+      "target_entity": "Clothing of personnel engaged in the manufacture, processing, packing and holding of drug products is not appropriate for the duties they perform",
+      "confidence": 0.95,
+      "evidence": "C loth ing of personnel engaged in the processing of drug products is not appropriate for the duties they"
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3010683157/2017-09-29/OBS3",
+      "target_entity": "21 CFR 211.28(a)",
+      "confidence": 0.85,
+      "evidence": "C loth ing of personnel engaged in the processing of drug products is not appropriate for the duties they",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Clothing of personnel engaged in the manufacture, processing, packing and holding of drug products is not appropriate for the duties they perform",
+      "target_entity": "21 CFR 211.28(a)",
+      "confidence": 0.85,
+      "evidence": "C loth ing of personnel engaged in the processing of drug products is not appropriate for the duties they"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3010683157/2017-09-29/OBS3",
+      "target_entity": "Production System",
+      "confidence": 0.85,
+      "evidence": "C loth ing of personnel engaged in the processing of drug products is not appropriate for the duties they"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2017-09-29/OBS3",
+      "target_entity": "Aseptic Practice",
+      "confidence": 0.88,
+      "evidence": "Specifically, on September 25, 2017 we observed one ind ividual with exposed skin of the neck between"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3010683157/2017-09-25..2017-09-29",
+      "target_entity": "FEI3010683157/2017-09-29/OBS4",
+      "confidence": 0.98,
+      "evidence": "Procedures designed to prevent microbiological contamination of drug products purporting to be steri le"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3010683157/2017-09-29/OBS4",
+      "target_entity": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile did not include adequate validation of the aseptic and sterilization process",
+      "confidence": 0.95,
+      "evidence": "Procedures designed to prevent microbiological contamination of drug products purporting to be steri le"
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3010683157/2017-09-29/OBS4",
+      "target_entity": "21 CFR 211.113(b)",
+      "confidence": 0.8,
+      "evidence": "Procedures designed to prevent microbiological contamination of drug products purporting to be steri le",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile did not include adequate validation of the aseptic and sterilization process",
+      "target_entity": "21 CFR 211.113(b)",
+      "confidence": 0.8,
+      "evidence": "Procedures designed to prevent microbiological contamination of drug products purporting to be steri le"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3010683157/2017-09-29/OBS4",
+      "target_entity": "Production System",
+      "confidence": 0.8,
+      "evidence": "Procedures designed to prevent microbiological contamination of drug products purporting to be steri le"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2017-09-29/OBS4",
+      "target_entity": "HVAC and Pressure Differentials",
+      "confidence": 0.65,
+      "evidence": "Specifically, certification of the ISO 7 and ISO 5 environment does not occur under dynamic conditions."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2017-09-29/OBS4",
+      "target_entity": "Media Fills and Process Simulation",
+      "confidence": 0.5,
+      "evidence": "Procedures designed to prevent microbiological contamination of drug products purporting to be steri le"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3010683157/2017-09-29/OBS4",
+      "target_entity": "ISO 7 cleanroom",
+      "confidence": 0.8,
+      "evidence": "Specifically, certification of the ISO 7 and ISO 5 environment does not occur under dynamic conditions."
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3010683157/2017-09-29/OBS4",
+      "target_entity": "ISO 5 laminar airflow workstation",
+      "confidence": 0.6,
+      "evidence": "Specifically, certification of the ISO 7 and ISO 5 environment does not occur under dynamic conditions."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2017-09-29/OBS4",
+      "target_entity": "Cleanroom certification",
+      "confidence": 0.8,
+      "evidence": "Specifically, certification of the ISO 7 and ISO 5 environment does not occur under dynamic conditions."
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3010683157/2017-09-25..2017-09-29",
+      "target_entity": "FEI3010683157/2017-09-29/OBS5",
+      "confidence": 0.98,
+      "evidence": "Aseptic processing areas are deficient regarding systems for maintaining any equipment used to control"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3010683157/2017-09-29/OBS5",
+      "target_entity": "Aseptic processing areas are deficient regarding systems for maintaining any equipment used to control the aseptic conditions",
+      "confidence": 0.95,
+      "evidence": "Aseptic processing areas are deficient regarding systems for maintaining any equipment used to control"
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3010683157/2017-09-29/OBS5",
+      "target_entity": "21 CFR 211.42(c)(10)(vi)",
+      "confidence": 0.85,
+      "evidence": "Aseptic processing areas are deficient regarding systems for maintaining any equipment used to control",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Aseptic processing areas are deficient regarding systems for maintaining any equipment used to control the aseptic conditions",
+      "target_entity": "21 CFR 211.42(c)(10)(vi)",
+      "confidence": 0.85,
+      "evidence": "Aseptic processing areas are deficient regarding systems for maintaining any equipment used to control"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3010683157/2017-09-29/OBS5",
+      "target_entity": "Facilities and Equipment System",
+      "confidence": 0.85,
+      "evidence": "Aseptic processing areas are deficient regarding systems for maintaining any equipment used to control"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2017-09-29/OBS5",
+      "target_entity": "Cleaning and Disinfection",
+      "confidence": 0.88,
+      "evidence": "Specifically, on September 26, 20 17, the wheels of carts and chairs were not cleaned during our"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2017-09-29/OBS5",
+      "target_entity": "Aseptic Practice",
+      "confidence": 0.65,
+      "evidence": "\u2022 Gowns of employees touched previous cleaned areas of equipment."
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3010683157/2017-09-29/OBS5",
+      "target_entity": "ISO 7 cleanroom",
+      "confidence": 0.88,
+      "evidence": "observation of the cleaning process in clean room (b)(4l(ISO 7) classified environment."
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3010683157/2017-09-29/OBS5",
+      "target_entity": "Cart",
+      "confidence": 0.9,
+      "evidence": "Specifically, on September 26, 20 17, the wheels of carts and chairs were not cleaned during our"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3010683157/2017-09-29/OBS5",
+      "target_entity": "Chair",
+      "confidence": 0.85,
+      "evidence": "Specifically, on September 26, 20 17, the wheels of carts and chairs were not cleaned during our"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3010683157/2017-09-25..2017-09-29",
+      "target_entity": "FEI3010683157/2017-09-29/OBS6",
+      "confidence": 0.98,
+      "evidence": "The labels of your outsourcing facility's drug products are deficient."
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3010683157/2017-09-29/OBS6",
+      "target_entity": "The labels of your outsourcing facility's drug products are deficient",
+      "confidence": 0.95,
+      "evidence": "The labels of your outsourcing facility's drug products are deficient."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3010683157/2017-09-29/OBS6",
+      "target_entity": "FD&C Act 503B(a)(10)",
+      "confidence": 0.87,
+      "evidence": "The labels of your outsourcing facility's drug products are deficient.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "The labels of your outsourcing facility's drug products are deficient",
+      "target_entity": "FD&C Act 503B(a)(10)",
+      "confidence": 0.87,
+      "evidence": "The labels of your outsourcing facility's drug products are deficient."
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3010683157/2017-09-29/OBS6",
+      "target_entity": "Packaging and Labeling System",
+      "confidence": 0.87,
+      "evidence": "The labels of your outsourcing facility's drug products are deficient."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3010683157/2017-09-29/OBS6",
+      "target_entity": "FD&C Act 503B(a)(10)(A)",
+      "confidence": 0.92,
+      "evidence": "information required by section 503B(a)( I O)(A).",
+      "attributes": {
+        "basis": "stated"
+      }
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2017-09-29/OBS6",
+      "target_entity": "Labeling Control",
+      "confidence": 0.93,
+      "evidence": "\u2022 The dosage form is not on your drug product labels. Examples of labels that do not contain"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2017-09-29/OBS6",
+      "target_entity": "Drug product label",
+      "confidence": 0.8,
+      "evidence": "Specifically, the labels of some of your outsourcing facility's drug products do not include"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2017-09-29/OBS6",
+      "target_entity": "Ketamine 50 mg/5 mL in 0.9% Sodium Chloride single-dose syringe",
+      "confidence": 0.9,
+      "evidence": "0   Ketamine 50 mg/5 mL in 0.9% Sodium Ch loride Single Dose Syringe"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Ketamine 50 mg/5 mL in 0.9% Sodium Chloride single-dose syringe",
+      "confidence": 0.9,
+      "evidence": "0   Ketamine 50 mg/5 mL in 0.9% Sodium Ch loride Single Dose Syringe"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2017-09-29/OBS6",
+      "target_entity": "Ropivacaine 0.2% in 0.9% Sodium Chloride single-dose CADD cassette",
+      "confidence": 0.9,
+      "evidence": "0   Ropivicaine 0.2% in 0.9% Sodium Chloride Single Dose CADD Cassette"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Ropivacaine 0.2% in 0.9% Sodium Chloride single-dose CADD cassette",
+      "confidence": 0.9,
+      "evidence": "0   Ropivicaine 0.2% in 0.9% Sodium Chloride Single Dose CADD Cassette"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2017-09-29/OBS6",
+      "target_entity": "Norepinephrine 16 mg in 0.9% Sodium Chloride 250 mL bag",
+      "confidence": 0.9,
+      "evidence": "0   Norepinephrine 16 mg in 0.9% Sodium Ch loride 250 mL Bag"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Norepinephrine 16 mg in 0.9% Sodium Chloride 250 mL bag",
+      "confidence": 0.9,
+      "evidence": "0   Norepinephrine 16 mg in 0.9% Sodium Ch loride 250 mL Bag"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2017-09-29/OBS6",
+      "target_entity": "Rocuronium 50 mg/5 mL single-dose syringe",
+      "confidence": 0.9,
+      "evidence": "0   Rocuronium 50 mg/5mL Single Dose Syringe"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Rocuronium 50 mg/5 mL single-dose syringe",
+      "confidence": 0.9,
+      "evidence": "0   Rocuronium 50 mg/5mL Single Dose Syringe"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2017-09-29/OBS6",
+      "target_entity": "Lidocaine PF 100 mg/5 mL single-dose syringe",
+      "confidence": 0.9,
+      "evidence": "0   Lidocaine PF I 00 mg/5mL Single Dose Syringe"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Lidocaine PF 100 mg/5 mL single-dose syringe",
+      "confidence": 0.9,
+      "evidence": "0   Lidocaine PF I 00 mg/5mL Single Dose Syringe"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2017-09-29/OBS6",
+      "target_entity": "Ephedrine 50 mg/10 mL in 0.9% Sodium Chloride single-dose syringe",
+      "confidence": 0.9,
+      "evidence": "0   Ephedrine 50 mg/ lOm L in 0.9% Sodium Chloride Single Dose Syringe"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Ephedrine 50 mg/10 mL in 0.9% Sodium Chloride single-dose syringe",
+      "confidence": 0.9,
+      "evidence": "0   Ephedrine 50 mg/ lOm L in 0.9% Sodium Chloride Single Dose Syringe"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2017-09-29/OBS6",
+      "target_entity": "Atropine 1.2 mg/3 mL single-dose syringe",
+      "confidence": 0.9,
+      "evidence": "0   Atropi ne 1.2 mg/3 mL Single Dose Syringe"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Atropine 1.2 mg/3 mL single-dose syringe",
+      "confidence": 0.9,
+      "evidence": "0   Atropi ne 1.2 mg/3 mL Single Dose Syringe"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2017-09-29/OBS6",
+      "target_entity": "Oxytocin 30 units in 0.9% Sodium Chloride 500 mL bag",
+      "confidence": 0.9,
+      "evidence": "0   Oxytoc in. 30 units in 0.9% Sodium Ch loride 500 mL Bag"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Oxytocin 30 units in 0.9% Sodium Chloride 500 mL bag",
+      "confidence": 0.9,
+      "evidence": "0   Oxytoc in. 30 units in 0.9% Sodium Ch loride 500 mL Bag"
+    }
+  ],
+  "cost_usd": 0,
+  "model_used": "claude-subagent",
+  "domain_name": "fda-483",
+  "chunk_size": 0,
+  "extracted_at": "2026-12-01T22:21:20.349335+00:00",
+  "error": null
+}

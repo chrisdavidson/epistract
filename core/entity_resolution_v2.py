@@ -93,6 +93,28 @@ def _block_key(entity: dict) -> str:
     return (entity.get("entity_type") or "").upper()
 
 
+def domain_skip_types(domain_name: str | None) -> frozenset[str]:
+    """Entity types a domain excludes from resolution, plus DOCUMENT.
+
+    Read from ``entity_resolution.skip_types`` in the domain's domain.yaml.
+    Domains whose entity names are structured keys (e.g. fda-483's
+    ``FEI<fei>/<date>/OBS<n>``) need this: such keys differ by one character
+    yet name different things, and lexical similarity would auto-merge them.
+    Unknown or unreadable domains, or no key, give just {"DOCUMENT"}.
+    """
+    base = {"DOCUMENT"}
+    if not domain_name:
+        return frozenset(base)
+    from .domain_resolver import load_domain_schema
+
+    schema = load_domain_schema(domain_name) or {}
+    cfg = schema.get("entity_resolution")
+    listed = cfg.get("skip_types") if isinstance(cfg, dict) else None
+    if isinstance(listed, list):
+        base |= {str(t).upper() for t in listed if isinstance(t, str) and t}
+    return frozenset(base)
+
+
 def resolve_entities(
     entities: list[dict],
     embed_fn=None,

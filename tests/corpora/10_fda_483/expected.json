@@ -1,0 +1,34 @@
+{
+  "domain": "fda-483",
+  "note": "Gold structure for the 4 cleaned 483s (hand-checked against the PDFs' observation blocks) plus regression floors for a rebuild from the checked-in extractions. Not yet a recall gold set: per-observation CFR and product labels are still to do (build plan §5).",
+  "documents": {
+    "483_fei3015144909_2026_09_08_staq_pharma_inc_196834": {
+      "fei": "3015144909", "firm": "STAQ Pharma, Inc.", "issue_date": "2026-09-08",
+      "inspection": ["2026-08-24", "2026-09-08"], "observations": 3,
+      "lots": ["Lot 26166677A", "Lot 26102671A"]
+    },
+    "483_fei10000115571_2024_07_26_baxter_pharmaceutical_solutions_llc_195577": {
+      "fei": "10000115571", "firm": "Baxter Pharmaceutical Solutions LLC", "issue_date": "2024-07-26",
+      "observations": 1, "note": "page truncated mid-observation; printed FEI OCRs as 1000115571"
+    },
+    "483_fei1416980_2025_11_25_baxter_healthcare_corporation_195554": {
+      "fei": "1416980", "firm": "Baxter Healthcare Corporation", "issue_date": "2025-11-25",
+      "observations": 5
+    },
+    "483_fei3002806419_2024_08_27_baxter_oncology_gmbh_189489": {
+      "fei": "3002806419", "firm": "Baxter Oncology GmbH", "issue_date": "2024-08-27",
+      "inspection": ["2024-08-19", "2024-08-27"], "observations": 6,
+      "note": "OCR splits the Observation 6 marker across two lines; heavy redaction noise"
+    }
+  },
+  "floors": {
+    "nodes": 110,
+    "edges": 280,
+    "observations": 15,
+    "establishments": 4,
+    "inspections": 4,
+    "cross_site_patterns": 3,
+    "max_fallback_ratio": 0.10,
+    "validation_errors": 0
+  }
+}

@@ -1,0 +1,182 @@
+SOURCE: FDA OII FOIA Electronic Reading Room | RECORD TYPE: 483 | FEI: 3002806419
+FIRM: Baxter Oncology GmbH | LOCATION: Germany | RECORD DATE: 2024-08-27 | PUBLISHED: 2025-11-05
+ESTABLISHMENT TYPE: Drug Manufacturer | MEDIA ID: 189489 | URL: https://www.fda.gov/media/189489/download
+NOTE: Form 483 observations are an investigator's inspectional observations, not a final FDA determination.
+----
+
+DEPARTMENT OF HEALTH AND HUMAN SERVICES
+                                                                FOOD AND DRUG ADMINISTRATION
+
+DISTRICT OFRCE AOORESS ANO PHONE NUMBER                                                                 OATE(S} OF INSPECTION
+ Division ofPharmaceutical Manufacturing ~ment                                                          08/19/2024- 08/27/2024
+  10903 New Hampshire Avenue; White Oak Building 51,
+ Room 2269, Silver Spring, MD 20993                                                                     FEINUMBER
+ Email: OPMABLA1nspection483Respomes@fda.hhs.gov
+ IndustJy Information: www.fda.gov/ocfmdustry                                                           3002806419
+NAME AND TITLE OF INDVIDUALTOYJHOM REPORT IS ISSUED
+
+TO: Mr. Remi Helmig. Seni<r Plant Director, Plant Management
+RRM NAME                                                                      STREET AOORESS"""
+ Baxter Oncology GmbH                                                          Kansthsse 2 d/Z'f /1.o"-(
+CITY, STATE ANO ZP CODE                                                       TYPE OF ESTABLISHMENT INSPECTED
+ Halle Westfalen, North-Rhine- Westphalia 33790                               Drug Product Manufacturer
+THIS DOCUMENT LISTS OBSERVATIONS MADE BY THE FDA REPRESENTATIVE(S} DURING THE INSPECTION OF YOUR FACILITY.•THEY ARE INSPECTIONAL
+OBSERVATIONS; ANO DO NOT REPRESENT A ANAL AGENCY DETERMINATION REGARDNG YOUR COMPLIANCE. IF YOU HAVE AN OBJECTION REGARDNG AN
+OBSERVATION, OR HAVE IMPLEMENTED, OR PLAN TO IMPLEMENT CORRECTIVE ACTION IN RESPONSE TO AN OBSERVATION, YOU MAY ascuss THE
+OBJECTION OR ACTION WITH THE FDA REPRESENTATIVE(S} DURING THE INSPECTION OR SUBMIT THIS INFORMATION TO FDA AT THE ADDRESS ABOVE. IF
+YOU HAVE ANY QUESTIONS, PLEASE CONTACT FDA AT THE PHONE NUMBER ANOADDRESS ABOVE.
+DURING AN INSPECTION OF YOUR FIRM ~ ~              OBSERVED:
+
+Observation 1: J:~ilure to establish process, procedural controls and testing ~signed to assure that the drug
+products you ma1iufacture have the identity, strength, quality and purity that it purports or is represented to
+possess. Specifically,
+
+a. You failed to conduct aseptic process simuJatio~li\challenge represe°:fe-H-¥> • our manufacturing
+                                                 4
+g rocess. Your manufacturing process for the (b) <>   1lling line include ---....- sed as a product vial
+t bf(..f       n the          roduct fillin            rocess    .s. commercial roduct b>l4>              In ase tic rocess simulation, you
+(b) C4>                                                                                                                 _ _ _ _ _ You further
+fail       (b) <4 >                                                                                                      the fill line.
+
+• ' A fl c1ent
+A procedur~s~e       • -~ ~l>f(
+                          ~
+:m~
+  ·th onIy (bH >
+   4
+                4                             • m
+                                            ctive • t he aseptic         • 1at1on.
+                                                              • process s1mu  • Spec1.fl1caIIyr. tR.ro
+                                                                                                     4
+<> >           _ _ "Validation Instruction Validation of Ase tic Process edia Fills" Sectio < >f }
+[REDACTED-b4]                           J b) (..f)
+
+4
+The aseptic process simulation deficienc extends to dru                          roduct fill line l fiH >                   roducts for U.S.
+distribution l fi>l<f)
+
+b. There is no re uirement to include the vials held in thet6>C<f)                                                              p to fif{.iJ
+sterile hold in the _ _ _ _ septic process simulation program.               --------------                                          ----
+                                               4
+ A procedure is deficient as tfi>l >                "Risk Assessment Validation Concept Process (Media Fills)"
+                                     4
+ identifies vials processed a er (b) <>           are within a [ fi)l..f      with the impact on sterility of the
+    4
+{6>l >           sterile hold) excluded from the aseptic process simulation based on system control mechanisms.
+
+EMPLO~E(S} SIGNATUR~        /                       EMPLOYEE(S} NAME ANO TITLE (Print or Type}             DATE ISSUED
+       SEE
+     REVERSE
+                         CJ_~ .Pl...                                        Wayne Seifert, Senior Consumer Safety Offica­
+
+~ ~-
+     CF THIS
+                                                                            Sudipan Karmaker, Sr. Phann Quality Assessor
+      PAGE                                                                  Bingchen Du, Phannaceutical Scientist                 08/27/2024
+
+FORM FDA 483 (9108) PREVIOUS EDITION OBSOLETE                             INSPECl'IONAL OBSERVATIONS                                     Page 1 of3
+
+DISTRICT OFFICE ADDRESS ANO PHONE NUMBER                                                     OATE(S) OF INSPECTION
+ Division ofPhannaceutical Manufacturing Assessment                                          08/) 9/2024 - 08/27/2024
+ Room 2269, Silver Spring, MD 20993                                                          FEI NUMBER
+ Email: OPMABLAlnspection483Responses@fda.hhs.gov
+                                                                                              30028064)9
+ Industry Information: www.fda.gov/oc/industry
+NAME AND TITLE OF INOMDUAL TO 'MiOM REPORT IS ISSUED
+
+FlRM NAME                                                            STREET ADDRESS
+
+Baxter Oncology GmbH                                                Kanke2 ~,.i,-.'f
+
+c. You were unable to manufacture without the fo       ---...- product dr9_pJets and dri ing from the
+(fif(..f      producttfif(..f) Batchtfif<..f on the_ _ _ _ _ tiling line l>H4 >            Your drug product
+ filling process has not een optimized, a sterility assurance concern.   ------
+
+d. You failed to provide evidence for the (fi) (.if) drug product that residual (b) (.if) om the lij <4>    1lling
+line sanitization does not have a product degradation effect, supportive of long-term drug product stability.
+
+Observation 2: Calibrations to a specification in support ol6>(..f)                 rug product manufacture are not available.
+Specifically,
+
+a. You fail to calibrate the drug productlfi)l..f)                         (asset fifC.if)            track speed at any frequency.
+                                                                           ~f(.if
+                                                                                    -----                     (bf(..f
+   b. _y ou fail to calibrate the drug product ~f(.if) asse
+'(fi)l            t any frequency.             -------
+
+Th~ fif('I
+                       ---
+Observation 3: Thelfi)l ..f)       rug substance (DS) storage requirement is unclear. Specifically,
+
+S was observed labeled with two storage conditions, 2 - s·c and fif('I C. Furthermore, the fiH..f)
+ bf<4> S label specifies l6>l 4J    On 19 August 2024, the DS was observed stored within the 2 - 8°C walk-in
+(b)<4> ot under restricttve<b) <4 >        nditions.
+
+Observation 4: A validation in support ofl6>l 4 >           rug product manufacture is deficient. SpecificaHy,
+
+sed in sterilization oflfiH4>                         tiling line equipment and
+components fails to have a validation and routine revalidation for the a"-1r_v_e_n.,..t.,.t1""'1te
+                                                                                                _r_s~terilization, physical and
+biological assessment.
+
+Observation 5: Standard operating procedures (SOP) supporting manufacture o        rug product are deficient
+or are not followed. Specifically,                                          ------
+                                           ·              I6)l -t1                                           l6)l -t1
+a. During assembly of the stoppering system to the                            filling line (RABS) on
+                 EMPLOYEE(S) SIGNAl\JR~                         EMPLOYEE(S) NAME AND TillE (Prirt or Type)
+                                                                                                             ------ operator
+                                                                                                                        DATE ISSUED
+      SEE
+                   t.J~ ..et~                                    Wayne Seifert, Senior Consumer Safety Officer
+     PAGE         ~~.                                            Bingchen Du, Phannaceuti,cal Scientist                 08/27/2024
+
+FORM FDA 483 (9/08)                                           INSPECTIONAL OBSERVATIONS                                      Page2of3
+
+DISTRICT OFFICE ADDRESS AND PHONE NUMBER                                                    DATE(S) OF INSPECTION
+Division ofPhannaceutical Manufacturing Assessment                                          08/19/2024 - 08/27/2024
+ l 0903 New Hampshire Avenue; White Oak Building 51,
+Email: OPMABLA1nspection483Responses@fda.hhs.gov
+                                                                                            3002806419
+Industry lnfonnation: www.fda.gov/oc/industry
+NAME ANO TITLE OF INDIVIDUAL TO VVHOM REPORT IS ISSUED
+
+FIRM NAME                                                         STREET ADDRESS
+                                                                         •        1,1\,
+Baxter Oncology GmbH                                               Kanstrasse 2 •f/a?/1-f
+
+arms were observed below their waist level in Grade B space. Standard Operating Procedure (fi) (:if)
+                                                                                         ----------
+"Verfahrensanweisung Aseptische Herstellung in der Pharmaproduction", Effective 18 August 2024, fails to
+describe the good clean room behavior, having arms maintained at waist level.
+
+b. You ualified and validated the fi)l:.J)                                       ester for audit trail. According to ~6)
+(b) (:if)        "Audit Trail Review Baxter Oncology", Effective date 16 August 2024, Section 6, Audit Trail
+Review specifies that audit trail review is part of the routine data review/a roval rocess. The audit trail
+associated with data should be reviewed with tfi) (:if)          d befor {ti) <4>            f the record. You fail to
+               4
+review the b) < >                     ester audit trail at any frequency.
+
+c. Per t>H4 >            "Access Control to Halle Site", GMP manufacturing space access control is integrated
+into the employee ID via Tisoware PLUS, with the system failing to track when a revocation of access rights is
+performed based on personnel qualification status.
+
+• 6: Fac1·1·1t1es
+Observat1on                     •
+                      • an d equipment •m support of tfif<:.J>               g product manufacture are not adequately
+maintained. Specifically,                            ---
+
+• [REDACTED-b4]               lfi)-(.iJ) d     •         1 .       d     ·1· .         (fi)(.iJ)  d     • ed ·1·
+a. Observed 10...--....,~:--'"" ~J.'                eqmpment c eanmg an sten 1zat1on are ~-- as etenorat ce1 mg
+and wall inte ace sea ant. Area~: ~~! ~             bserved with a light fixture lens in a deteriorated state. {bf(.iJ
+tanks fi) <4 >     (b) <4> liters) and             bTT4 Iiters) were observed with th (6) <4 >             be -an d,_s_p_ra_y_ __.
+device in a detenorated state. You fail to have a rouge management procedure.
+
+b. Trolleys located in the GMP warehouse and used in the intermediate storage of labels and usedlfif(<f)
+were observed in an unkept state.                                                               _ _ _ _...
+
+EMPLOYEE(S) SIGNATURE                         EMPLOYEE($) NAME ANO TITLE (Print or Type)           DATE ISSUED
+      SEE                  ~.Rt~~                               Wayne Seifert, Senior Consumer Safety Officer
+     PAGE                                       .               Sudipan Karmaker, Sr. Pharm Quality Assessor
+                                                                Bingchen Du. Pharmaceutical Scientist               08/27/2024
+
+FORM FDA 483 (9108)                                           INSPECTIONAL OBSERVATIONS                                  Page3of3

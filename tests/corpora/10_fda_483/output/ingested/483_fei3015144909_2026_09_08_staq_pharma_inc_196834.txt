@@ -1,0 +1,111 @@
+SOURCE: FDA OII FOIA Electronic Reading Room | RECORD TYPE: 483 | FEI: 3015144909
+FIRM: STAQ Pharma Inc | LOCATION: Colorado | RECORD DATE: 2026-09-08 | PUBLISHED: 2026-11-13
+ESTABLISHMENT TYPE: Producer of Sterile Drug Products | MEDIA ID: 196834 | URL: https://www.fda.gov/media/196834/download
+NOTE: Form 483 observations are an investigator's inspectional observations, not a final FDA determination.
+----
+
+DEPARTMENT OF HEALTH AND HUMAl"'l SERVICES
+                                                                FOOD AND DRUG ADMINISTRATION
+DISTRICT ADDRESS AND PHONE NUMBER                                                              DATE(S) OF INSPECTION
+
+109 Holton Street                                                                              8/24/2026 - 9/8/2026*
+Winchester, MA 01890                                                                           FEINUMBER
+
+(7 81)58 7-75 00 Fax: (7 8 1)5 87-7556                                                         3015144909
+
+NAME AND i l lLE OF INDIVIDUAL TO WHOM REPORT ISSUED
+
+Mark Spiecker, President
+FIRM NAME                                                                     STREET ADDRESS
+
+STAQ Pharma, Inc.                                                             14135 E 42 nd Ave Ste 50
+CITY, STATE. ZIP CODE. COUNTRY                                                TYPE ESTABLISHMENT INSPECTED
+
+Denver , CO 80239 -5 214                                                      Producer of Sterile Drug Products
+
+This document lists observations made by the FDA representative(s) dmi.ng the inspection of your facility. They are inspectional
+observations, and do not represent a final Agency determination regarding yom compliance. Ifyou have an objection regarding an
+observation, or have in1plemented, or plan to implement, corrective action in response to an observation, you may discuss the objection or
+action \;,,,-ith the FDA representative(s) during the inspection or submit this infonnation to FDA at the address above. If you have any
+questions, please contact FDA at the phone ntunber and address above .
+
+DURING AN INSPECTION OF YOUR FIRM I OBSERVED:
+OBSERVATION 1
+Buildings used in the manufacturing, processing, packing and holding of a mug product are not
+maintained in a good state of repair.
+
+Specifically, your firm does not maintain your facility adequately to prevent water intrusion into
+the mezzanine space directly above ISO-7 spaces utilized to produce injectable drug products
+purported to be sterile. On August 27, 2026 , I observed standing water on top of non­
+impervious [(6J (4)        ~ -. flooring within the mezzanine immediately above ISO-7
+Production ~oom -.. Room (f> < , which contains an ISO-5 [REDACTED-b4]               I Laminar Airflow
+Workstation, {bl 4 Series. Subsequent inspection revealed notable staining on the back side of
+five (5) cleanroom tiles. This condition was present during the production of Fentanyl
+Hydrochloride 160 mcg/ml 50 ml Syringes, Lot 26166677A.
+
+OBSERVATION 2
+Procedures designed to prevent microbiological contamination of di1.1g products purp01iing to be sterile
+am not.
+
+Specifically, on Se~tember 1, 202? , Sterile Filling Technician ~      was observed in ISO-7
+Production Room ~ (Room {b <41 producing Fentanyl 1O mcg ml 100ml IV Bags, Lot
+26102671A, at an ISO-5 [REDACTED-b4]          ___J_ Laminar Air Flow Workstation. While exchanging
+an environmental monitoring (Efv1} ac ive air sample plate, 1 l was observed extending her
+arms fully into the hood, up to her shoulders. The EM active air sample plate is positioned on a
+
+EM PLOYEE(S) SIGNATURE                                                                       DATE ISSUED
+
+SEE REVERSE                  John P Mistler,                Investigat o r                                               9/8/2026
+OF THIS PAGE
+
+FORM FDA 483 (09/08)                 PREVIOUS EDIDON OBSDUITE            INSPECTIONAL OBSERVATIONS                        PAGE I of2 PAGES
+
+DEPARTMENT OF HEALTH AND HUMAl"'l SERVICES
+                                                                   FOOD AND DRUG ADMINISTRATION
+DISTRICT ADDRESS AND PHONE NUMBER                                                                       DATE(S) OF INSPECTION
+
+109 Hol t on Street                                                                                     8/24/2026 - 9/8/2026*
+Wi n che s ter, MA 01890                                                                                FEINUMBER
+
+(7 81)58 7-7 500 Fax : (7 8 1 )58 7-7 556                                                               301 5144909
+
+NAME AND i l lLE OF INDIVIDUAL TO WHOM REPORT ISSUED
+
+Mark Spi e c ker, Presi dent
+FIRM NAME                                                                             STREET ADDRESS
+
+STAQ Ph arma, Inc .                                                                   1 4135 E 42 nd Ave Ste 50
+CI TY, STATE. ZIP CODE. COUNTRY                                                       TYPE ESTABLISHMENT INSPECT ED
+
+De nver, CO 80239 -5 214                                                              Produ c er of Steri l e Drug Product s
+
+stand located above the (15 (21- IV Bag Filling and Closing Machine, greater than 12 inches
+from the deck of the hood, posing a risk of microbiological contamination. Additionally, the
+firm's personnel monitoring program includes (6) (~) sampling; however, at an action level of
+   Colony Forming Units (CFUs), posing a nsk o environmental assurance and potentially
+missing sources of microbial contamination.
+
+OBSERVATION 3
+Equipment and utensils are not cleaned and maintained at appropriate intervals to prevent malfimctions
+and contamination that would alter the safety, identity, strength, quality or purity of the drug product.
+
+Specifically, (6) ~) ,__,                       located in IS0-7 Production Room
+                                                       1
+                                                                                                   (Roo
+Production ~ - Roo                           4 exhibited visible discoloration, appearin browrns to blackish
+in color, on _.....,......,.....-,---'!         om       _ ,___,_,.,.,...... is utilized to hold a              bin for in-
+process pro uc o be pace in pnor o exI mg the room. In Roo                                                     ironmental
+monitoring e •                        used during the production of drug products is pla                --..-- of
+Cleaning of .........~__.__......,... of       ) occurs [REDACTED-b4] however, your firm ha                           e
+discoloration                         nti      o c eanroom environment and product.
+
+*DATES OF INSPECTION
+8/24/2026(Mon), 8/25/2026(Tue), 8/26/2026(Wed), 8/27/2026(Thu), 8/31 /2026(Mon), 9/01/2026(Tue),
+9/02/2026(Wed) 9/03/2026(Thu), 9/04/2026(Fri), 9/08/2026(Tue)
+
+EM PLOYEE(S) SIGNATURE                                                                             DATE ISSUED
+
+SEE REVERSE                   John P Mi s t le r,               I nv es ti g at o r                                             9/8/2026
+OF THIS PAGE
+
+FORM FDA 483 (09/08)                 PREVIOUS EDIDON OBSOUITE                  INSPECTIONAL OBSERVATIONS                         PAGE 2 of2 PAGES

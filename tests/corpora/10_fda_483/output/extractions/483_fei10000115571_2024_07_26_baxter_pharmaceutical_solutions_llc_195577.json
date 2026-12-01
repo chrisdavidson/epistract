@@ -1,0 +1,203 @@
+{
+  "document_id": "483_fei10000115571_2024_07_26_baxter_pharmaceutical_solutions_llc_195577",
+  "document_path": "",
+  "chunks_processed": 1,
+  "entities": [
+    {
+      "name": "Baxter Pharmaceutical Solutions (FEI 10000115571)",
+      "entity_type": "ESTABLISHMENT",
+      "attributes": {
+        "fei": "10000115571",
+        "address": "927 S. Curry Pike",
+        "city": "Bloomington",
+        "state": "IN",
+        "zip": "47403",
+        "country": "USA",
+        "establishment_type": "Biological Drug Product Manufacturer",
+        "firm_name_printed": "Baxter Pharmaceutical Solutions, LLC"
+      },
+      "confidence": 0.95,
+      "context": "Baxter Pharmaceutical Solutions. LLC. 927 S. Curry Pike"
+    },
+    {
+      "name": "FEI10000115571/2024-07-22..2024-07-26",
+      "entity_type": "INSPECTION",
+      "attributes": {
+        "start_date": "2024-07-22",
+        "end_date": "2024-07-26",
+        "issue_date": "2024-07-26",
+        "district": "CBER/OCBQ/Division of Manufacturing and Product Quality, Silver Spring, MD",
+        "observation_count": 1,
+        "record_type": "483"
+      },
+      "confidence": 0.93,
+      "context": "CBER/OCBQ/Division of Manufacturing and Product Quality Julv 22 - 26.2024"
+    },
+    {
+      "name": "Patrick Adams",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_official",
+        "title": "Site Director"
+      },
+      "confidence": 0.95,
+      "context": "T10: Patrick Adams, Site Director"
+    },
+    {
+      "name": "Xiuju Lu",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "investigator",
+        "title": "Chemist"
+      },
+      "confidence": 0.93,
+      "context": "Fact Xiuju Lu, Chemist Tuly 26, 2024"
+    },
+    {
+      "name": "FEI10000115571/2024-07-26/OBS1",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "1",
+        "headline": "Established procedures for manufacturing were not followed",
+        "evidence_summary": "An instrument (redacted) that was overdue for calibration was released and used instead of being restricted as required by SOP 01-01-043-7 Operator Verification of Calibration Dates for Calibrated Instruments; the observation text is truncated at the page end.",
+        "record_type": "483",
+        "redacted": true,
+        "truncated": true
+      },
+      "confidence": 0.9,
+      "context": "OBSERVATION 1.\n\nEstablished procedures for manufacturing were not followed."
+    },
+    {
+      "name": "Established procedures for manufacturing were not followed",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Established procedures for manufacturing were not followed."
+      },
+      "confidence": 0.93,
+      "context": "Established procedures for manufacturing were not followed. Specifically,"
+    },
+    {
+      "name": "Production System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.6,
+      "context": "Established procedures for manufacturing were not followed."
+    },
+    {
+      "name": "Written Procedures",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "instead of restricting the use of the instrument as prescribed in SOP 01-01-043-7 Operator Verification of"
+    },
+    {
+      "name": "Equipment Qualification",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.7,
+      "context": "as overdue for calibration"
+    },
+    {
+      "name": "SOP",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "01-01-043-7",
+        "title": "Operator Verification of Calibration Dates for Calibrated Instruments"
+      },
+      "confidence": 0.93,
+      "context": "as prescribed in SOP 01-01-043-7 Operator Verification of\nCalibration Dates for Calibrated Instruments"
+    },
+    {
+      "name": "Calibration program",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.7,
+      "context": "as overdue for calibration"
+    }
+  ],
+  "relations": [
+    {
+      "relation_type": "HAS_INSPECTION",
+      "source_entity": "Baxter Pharmaceutical Solutions (FEI 10000115571)",
+      "target_entity": "FEI10000115571/2024-07-22..2024-07-26",
+      "confidence": 0.95,
+      "evidence": "CBER/OCBQ/Division of Manufacturing and Product Quality Julv 22 - 26.2024"
+    },
+    {
+      "relation_type": "INSPECTS",
+      "source_entity": "Xiuju Lu",
+      "target_entity": "FEI10000115571/2024-07-22..2024-07-26",
+      "confidence": 0.93,
+      "evidence": "Fact Xiuju Lu, Chemist Tuly 26, 2024"
+    },
+    {
+      "relation_type": "RECEIVES_REPORT",
+      "source_entity": "Patrick Adams",
+      "target_entity": "FEI10000115571/2024-07-22..2024-07-26",
+      "confidence": 0.95,
+      "evidence": "T10: Patrick Adams, Site Director"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "Baxter Pharmaceutical Solutions (FEI 10000115571)",
+      "target_entity": "Patrick Adams",
+      "confidence": 0.9,
+      "evidence": "T10: Patrick Adams, Site Director"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI10000115571/2024-07-22..2024-07-26",
+      "target_entity": "FEI10000115571/2024-07-26/OBS1",
+      "confidence": 0.97,
+      "evidence": "DURING AN INSPECTION OF YOUR FIRM (i) (WE) OBSERVED:\n\nOBSERVATION 1."
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI10000115571/2024-07-26/OBS1",
+      "target_entity": "Established procedures for manufacturing were not followed",
+      "confidence": 0.93,
+      "evidence": "Established procedures for manufacturing were not followed. Specifically,"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI10000115571/2024-07-26/OBS1",
+      "target_entity": "Production System",
+      "confidence": 0.6,
+      "evidence": "Established procedures for manufacturing were not followed."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI10000115571/2024-07-26/OBS1",
+      "target_entity": "Written Procedures",
+      "confidence": 0.8,
+      "evidence": "instead of restricting the use of the instrument as prescribed in SOP 01-01-043-7 Operator Verification of"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI10000115571/2024-07-26/OBS1",
+      "target_entity": "Equipment Qualification",
+      "confidence": 0.7,
+      "evidence": "as overdue for calibration"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI10000115571/2024-07-26/OBS1",
+      "target_entity": "SOP",
+      "confidence": 0.93,
+      "evidence": "instead of restricting the use of the instrument as prescribed in SOP 01-01-043-7 Operator Verification of\nCalibration Dates for Calibrated Instruments"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI10000115571/2024-07-26/OBS1",
+      "target_entity": "Calibration program",
+      "confidence": 0.7,
+      "evidence": "as overdue for calibration"
+    }
+  ],
+  "cost_usd": 0.0,
+  "model_used": "claude-opus-5-5",
+  "domain_name": "fda-483",
+  "chunk_size": 10000,
+  "extracted_at": "2026-12-01T18:09:50.190795+00:00",
+  "error": null
+}

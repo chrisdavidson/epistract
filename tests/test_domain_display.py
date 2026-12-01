@@ -23,6 +23,7 @@ DOMAIN_NAMES = [
     "pharmacovigilance",
     "fda-product-labels",
     "crosswalk",
+    "fda-483",
 ]
 
 COUNTS = {
@@ -32,6 +33,7 @@ COUNTS = {
     "pharmacovigilance": (12, 21),
     "fda-product-labels": (17, 21),
     "crosswalk": (6, 4),
+    "fda-483": (14, 23),
 }
 
 # Entity family assignment table (family -> member types).
@@ -91,6 +93,16 @@ ENTITY_FAMILIES: dict[str, dict[str, list[str]]] = {
         "Evidence": ["Trial", "Outcome"],
         "Interventions": ["Drug"],
         "Conditions": ["AdverseEvent", "Indication"],
+    },
+    "fda-483": {
+        "Actors": ["ESTABLISHMENT", "FIRM", "PERSON"],
+        "Evidence": ["INSPECTION", "SYSTEM_OR_RECORD", "CORRECTIVE_ACTION"],
+        "Conditions": ["OBSERVATION"],
+        "Concepts": [
+            "CITATION_TEXT", "REGULATION", "QUALITY_SYSTEM", "DEFICIENCY_THEME",
+            "LOCATION_AREA",
+        ],
+        "Interventions": ["PRODUCT", "LOT"],
     },
 }
 
@@ -167,6 +179,17 @@ RELATION_CATS: dict[str, dict[str, list[str]]] = {
         "causal": ["UNLABELED_ADVERSE_EVENT"],
         "association": ["COVERAGE_GAP"],
         "therapeutic": ["OFF_LABEL_EXPOSURE"],
+    },
+    "fda-483": {
+        "organizational": ["OWNS", "EMPLOYS", "MANUFACTURES"],
+        "regulatory": [
+            "HAS_INSPECTION", "INSPECTS", "RECEIVES_REPORT", "RECORDS_OBSERVATION",
+            "CITES", "MAPS_TO", "ADDRESSES", "DISPUTES",
+        ],
+        "structural": ["CITES_STANDARD_TEXT", "FALLS_UNDER", "LOT_OF", "REFERENCES"],
+        "association": ["EXHIBITS_THEME", "OBSERVED_AT", "INVOLVES_RECORD", "REPEATS", "ASSOCIATED_WITH"],
+        "causal": ["AFFECTS_PRODUCT", "AFFECTS_LOT"],
+        "provenance": ["SUPERSEDES"],
     },
 }
 

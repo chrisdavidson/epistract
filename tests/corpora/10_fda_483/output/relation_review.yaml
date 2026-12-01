@@ -1,0 +1,546 @@
+review_threshold: 0.7
+relations:
+- source_id: establishment:baxter_pharmaceutical_solutions_fei_10000115571
+  source_name: Baxter Pharmaceutical Solutions (FEI 10000115571)
+  target_id: person:patrick_adams
+  target_name: Patrick Adams
+  relation_type: EMPLOYS
+  confidence: 0.9
+  evidence: 'T10: Patrick Adams, Site Director'
+  source_document: 483_fei10000115571_2024_07_26_baxter_pharmaceutical_solutions_llc_195577
+  status: DRAFT
+  flag_reason: Type 'EMPLOYS' requires review
+- source_id: person:patrick_adams
+  source_name: Patrick Adams
+  target_id: inspection:fei10000115571_2024_07_22_2024_07_26
+  target_name: FEI10000115571/2024-07-22..2024-07-26
+  relation_type: RECEIVES_REPORT
+  confidence: 0.95
+  evidence: 'T10: Patrick Adams, Site Director'
+  source_document: 483_fei10000115571_2024_07_26_baxter_pharmaceutical_solutions_llc_195577
+  status: DRAFT
+  flag_reason: Type 'RECEIVES_REPORT' requires review
+- source_id: person:xiuju_lu
+  source_name: Xiuju Lu
+  target_id: inspection:fei10000115571_2024_07_22_2024_07_26
+  target_name: FEI10000115571/2024-07-22..2024-07-26
+  relation_type: INSPECTS
+  confidence: 0.93
+  evidence: Fact Xiuju Lu, Chemist Tuly 26, 2024
+  source_document: 483_fei10000115571_2024_07_26_baxter_pharmaceutical_solutions_llc_195577
+  status: DRAFT
+  flag_reason: Type 'INSPECTS' requires review
+- source_id: observation:fei10000115571_2024_07_26_obs1
+  source_name: FEI10000115571/2024-07-26/OBS1
+  target_id: quality_system:production_system
+  target_name: Production System
+  relation_type: FALLS_UNDER
+  confidence: 0.6
+  evidence: Established procedures for manufacturing were not followed.
+  source_document: 483_fei10000115571_2024_07_26_baxter_pharmaceutical_solutions_llc_195577
+  status: DRAFT
+  flag_reason: Low confidence (0.60 < 0.7)
+- source_id: establishment:baxter_healthcare_fei_1416980
+  source_name: Baxter Healthcare (FEI 1416980)
+  target_id: person:jacob_winchell
+  target_name: Jacob Winchell
+  relation_type: EMPLOYS
+  confidence: 0.85
+  evidence: Jacob A. Winchell, Site Director
+  source_document: 483_fei1416980_2025_11_25_baxter_healthcare_corporation_195554
+  status: DRAFT
+  flag_reason: Type 'EMPLOYS' requires review
+- source_id: person:jacob_winchell
+  source_name: Jacob Winchell
+  target_id: inspection:fei1416980_2025_11_17_2025_11_25
+  target_name: FEI1416980/2025-11-17..2025-11-25
+  relation_type: RECEIVES_REPORT
+  confidence: 0.9
+  evidence: Jacob A. Winchell, Site Director
+  source_document: 483_fei1416980_2025_11_25_baxter_healthcare_corporation_195554
+  status: DRAFT
+  flag_reason: Type 'RECEIVES_REPORT' requires review
+- source_id: person:shafiq_ahadi
+  source_name: Shafiq Ahadi
+  target_id: inspection:fei1416980_2025_11_17_2025_11_25
+  target_name: FEI1416980/2025-11-17..2025-11-25
+  relation_type: INSPECTS
+  confidence: 0.9
+  evidence: SEE REVERSE | Shafig Ahadi, Investigator 11/25/2025
+  source_document: 483_fei1416980_2025_11_25_baxter_healthcare_corporation_195554
+  status: DRAFT
+  flag_reason: Type 'INSPECTS' requires review
+- source_id: observation:fei1416980_2025_11_25_obs1
+  source_name: FEI1416980/2025-11-25/OBS1
+  target_id: regulation:21_cfr_211_160_b
+  target_name: 21 CFR 211.160(b)
+  relation_type: CITES
+  confidence: 0.8
+  evidence: Laboratory controls do not include the establishment of scientifically
+    sound and appropriate test procedures designed to assure that drug products conform
+    to appropriate standards of identity, strength, quality and purity.
+  source_document: 483_fei1416980_2025_11_25_baxter_healthcare_corporation_195554
+  status: DRAFT
+  flag_reason: Type 'CITES' requires review
+- source_id: observation:fei1416980_2025_11_25_obs1
+  source_name: FEI1416980/2025-11-25/OBS1
+  target_id: deficiency_theme:environmental_monitoring
+  target_name: Environmental Monitoring
+  relation_type: EXHIBITS_THEME
+  confidence: 0.65
+  evidence: your firm's environmental monitoring (EM) program for cross-contamination
+    detection has significant limitations in scope and coverage.
+  source_document: 483_fei1416980_2025_11_25_baxter_healthcare_corporation_195554
+  status: DRAFT
+  flag_reason: Low confidence (0.65 < 0.7)
+- source_id: observation:fei1416980_2025_11_25_obs1
+  source_name: FEI1416980/2025-11-25/OBS1
+  target_id: deficiency_theme:contamination_control
+  target_name: Contamination Control
+  relation_type: EXHIBITS_THEME
+  confidence: 0.65
+  evidence: The current test method utilized only detects [REDACTED-b4] and fails
+    to include [REDACTED-b4] manufactured in the same facility.
+  source_document: 483_fei1416980_2025_11_25_baxter_healthcare_corporation_195554
+  status: DRAFT
+  flag_reason: Low confidence (0.65 < 0.7)
+- source_id: observation:fei1416980_2025_11_25_obs2
+  source_name: FEI1416980/2025-11-25/OBS2
+  target_id: regulation:21_cfr_211_22_d
+  target_name: 21 CFR 211.22(d)
+  relation_type: CITES
+  confidence: 0.85
+  evidence: The responsibilities and procedures applicable to the quality control
+    unit are not fully followed.
+  source_document: 483_fei1416980_2025_11_25_baxter_healthcare_corporation_195554
+  status: DRAFT
+  flag_reason: Type 'CITES' requires review
+- source_id: observation:fei1416980_2025_11_25_obs2
+  source_name: FEI1416980/2025-11-25/OBS2
+  target_id: deficiency_theme:contamination_control
+  target_name: Contamination Control
+  relation_type: EXHIBITS_THEME
+  confidence: 0.65
+  evidence: Risk assessments have failed to adequately evaluate cross-contamination
+    risks in these laboratories
+  source_document: 483_fei1416980_2025_11_25_baxter_healthcare_corporation_195554
+  status: DRAFT
+  flag_reason: Low confidence (0.65 < 0.7)
+- source_id: observation:fei1416980_2025_11_25_obs2
+  source_name: FEI1416980/2025-11-25/OBS2
+  target_id: deficiency_theme:written_procedures
+  target_name: Written Procedures
+  relation_type: EXHIBITS_THEME
+  confidence: 0.65
+  evidence: The oversight by the Quality Control (QC) unit is deficient in that there
+    is no written procedure defining
+  source_document: 483_fei1416980_2025_11_25_baxter_healthcare_corporation_195554
+  status: DRAFT
+  flag_reason: Low confidence (0.65 < 0.7)
+- source_id: observation:fei1416980_2025_11_25_obs3
+  source_name: FEI1416980/2025-11-25/OBS3
+  target_id: regulation:21_cfr_211_68_b
+  target_name: 21 CFR 211.68(b)
+  relation_type: CITES
+  confidence: 0.85
+  evidence: Appropriate controls are not exercised over computers or related systems
+    to assure that changes in master production and control records or other records
+    are instituted only by authorized personnel.
+  source_document: 483_fei1416980_2025_11_25_baxter_healthcare_corporation_195554
+  status: DRAFT
+  flag_reason: Type 'CITES' requires review
+- source_id: observation:fei1416980_2025_11_25_obs3
+  source_name: FEI1416980/2025-11-25/OBS3
+  target_id: deficiency_theme:training
+  target_name: Training
+  relation_type: EXHIBITS_THEME
+  confidence: 0.65
+  evidence: There is no training provided to R&D personnel regarding the handling,
+    storage, and archiving of raw data.
+  source_document: 483_fei1416980_2025_11_25_baxter_healthcare_corporation_195554
+  status: DRAFT
+  flag_reason: Low confidence (0.65 < 0.7)
+- source_id: observation:fei1416980_2025_11_25_obs4
+  source_name: FEI1416980/2025-11-25/OBS4
+  target_id: regulation:21_cfr_211_25_a
+  target_name: 21 CFR 211.25(a)
+  relation_type: CITES
+  confidence: 0.85
+  evidence: Employees engaged in the manufacture and processing of a drug product
+    lack the training required to perform their assigned functions.
+  source_document: 483_fei1416980_2025_11_25_baxter_healthcare_corporation_195554
+  status: DRAFT
+  flag_reason: Type 'CITES' requires review
+- source_id: observation:fei1416980_2025_11_25_obs4
+  source_name: FEI1416980/2025-11-25/OBS4
+  target_id: deficiency_theme:quality_unit_oversight
+  target_name: Quality Unit Oversight
+  relation_type: EXHIBITS_THEME
+  confidence: 0.6
+  evidence: are not trained by the quality team, resulting in inadequate oversight
+    of personnel qualifications.
+  source_document: 483_fei1416980_2025_11_25_baxter_healthcare_corporation_195554
+  status: DRAFT
+  flag_reason: Low confidence (0.60 < 0.7)
+- source_id: observation:fei1416980_2025_11_25_obs5
+  source_name: FEI1416980/2025-11-25/OBS5
+  target_id: regulation:21_cfr_211_194_a_1
+  target_name: 21 CFR 211.194(a)(1)
+  relation_type: CITES
+  confidence: 0.85
+  evidence: Laboratory records do not include a description of the sample received
+    for testing, the quantity of the sample and the date the sample was received for
+    testing.
+  source_document: 483_fei1416980_2025_11_25_baxter_healthcare_corporation_195554
+  status: DRAFT
+  flag_reason: Type 'CITES' requires review
+- source_id: observation:fei1416980_2025_11_25_obs5
+  source_name: FEI1416980/2025-11-25/OBS5
+  target_id: deficiency_theme:data_integrity
+  target_name: Data Integrity
+  relation_type: EXHIBITS_THEME
+  confidence: 0.6
+  evidence: there is no record of the receipt and tracking of these samples
+  source_document: 483_fei1416980_2025_11_25_baxter_healthcare_corporation_195554
+  status: DRAFT
+  flag_reason: Low confidence (0.60 < 0.7)
+- source_id: establishment:baxter_oncology_fei_3002806419
+  source_name: Baxter Oncology (FEI 3002806419)
+  target_id: person:remi_helmig
+  target_name: Remi Helmig
+  relation_type: EMPLOYS
+  confidence: 0.9
+  evidence: "TO: Mr. Remi Helmig. Seni<r Plant Director, Plant Management\nRRM NAME\
+    \                                                                      STREET\
+    \ AOORESS\"\"\"\n Baxter Oncology GmbH"
+  source_document: 483_fei3002806419_2024_08_27_baxter_oncology_gmbh_189489
+  status: DRAFT
+  flag_reason: Type 'EMPLOYS' requires review
+- source_id: person:remi_helmig
+  source_name: Remi Helmig
+  target_id: inspection:fei3002806419_2024_08_19_2024_08_27
+  target_name: FEI3002806419/2024-08-19..2024-08-27
+  relation_type: RECEIVES_REPORT
+  confidence: 0.95
+  evidence: 'TO: Mr. Remi Helmig. Seni<r Plant Director, Plant Management'
+  source_document: 483_fei3002806419_2024_08_27_baxter_oncology_gmbh_189489
+  status: DRAFT
+  flag_reason: Type 'RECEIVES_REPORT' requires review
+- source_id: person:wayne_seifert
+  source_name: Wayne Seifert
+  target_id: inspection:fei3002806419_2024_08_19_2024_08_27
+  target_name: FEI3002806419/2024-08-19..2024-08-27
+  relation_type: INSPECTS
+  confidence: 0.95
+  evidence: Wayne Seifert, Senior Consumer Safety Officer
+  source_document: 483_fei3002806419_2024_08_27_baxter_oncology_gmbh_189489
+  status: DRAFT
+  flag_reason: Type 'INSPECTS' requires review
+- source_id: person:sudipan_karmaker
+  source_name: Sudipan Karmaker
+  target_id: inspection:fei3002806419_2024_08_19_2024_08_27
+  target_name: FEI3002806419/2024-08-19..2024-08-27
+  relation_type: INSPECTS
+  confidence: 0.95
+  evidence: Sudipan Karmaker, Sr. Pharm Quality Assessor
+  source_document: 483_fei3002806419_2024_08_27_baxter_oncology_gmbh_189489
+  status: DRAFT
+  flag_reason: Type 'INSPECTS' requires review
+- source_id: person:bingchen_du
+  source_name: Bingchen Du
+  target_id: inspection:fei3002806419_2024_08_19_2024_08_27
+  target_name: FEI3002806419/2024-08-19..2024-08-27
+  relation_type: INSPECTS
+  confidence: 0.95
+  evidence: Bingchen Du, Phannaceutical Scientist                 08/27/2024
+  source_document: 483_fei3002806419_2024_08_27_baxter_oncology_gmbh_189489
+  status: DRAFT
+  flag_reason: Type 'INSPECTS' requires review
+- source_id: observation:fei3002806419_2024_08_27_obs1
+  source_name: FEI3002806419/2024-08-27/OBS1
+  target_id: quality_system:production_system
+  target_name: Production System
+  relation_type: FALLS_UNDER
+  confidence: 0.65
+  evidence: a. You failed to conduct aseptic process simuJatio~li\challenge represe°:fe-H-¥>
+    • our manufacturing
+  source_document: 483_fei3002806419_2024_08_27_baxter_oncology_gmbh_189489
+  status: DRAFT
+  flag_reason: Low confidence (0.65 < 0.7)
+- source_id: observation:fei3002806419_2024_08_27_obs1
+  source_name: FEI3002806419/2024-08-27/OBS1
+  target_id: deficiency_theme:process_validation
+  target_name: Process Validation
+  relation_type: EXHIBITS_THEME
+  confidence: 0.65
+  evidence: filling process has not een optimized, a sterility assurance concern.
+  source_document: 483_fei3002806419_2024_08_27_baxter_oncology_gmbh_189489
+  status: DRAFT
+  flag_reason: Low confidence (0.65 < 0.7)
+- source_id: observation:fei3002806419_2024_08_27_obs1
+  source_name: FEI3002806419/2024-08-27/OBS1
+  target_id: deficiency_theme:stability_program
+  target_name: Stability Program
+  relation_type: EXHIBITS_THEME
+  confidence: 0.55
+  evidence: line sanitization does not have a product degradation effect, supportive
+    of long-term drug product stability.
+  source_document: 483_fei3002806419_2024_08_27_baxter_oncology_gmbh_189489
+  status: DRAFT
+  flag_reason: Low confidence (0.55 < 0.7)
+- source_id: observation:fei3002806419_2024_08_27_obs1
+  source_name: FEI3002806419/2024-08-27/OBS1
+  target_id: regulation:21_cfr_211_100_a
+  target_name: 21 CFR 211.100(a)
+  relation_type: CITES
+  confidence: 0.75
+  evidence: 'Observation 1: J:~ilure to establish process, procedural controls and
+    testing ~signed to assure that the drug'
+  source_document: 483_fei3002806419_2024_08_27_baxter_oncology_gmbh_189489
+  status: DRAFT
+  flag_reason: Type 'CITES' requires review
+- source_id: observation:fei3002806419_2024_08_27_obs2
+  source_name: FEI3002806419/2024-08-27/OBS2
+  target_id: quality_system:facilities_and_equipment_system
+  target_name: Facilities and Equipment System
+  relation_type: FALLS_UNDER
+  confidence: 0.65
+  evidence: a. You fail to calibrate the drug productlfi)l..f)                         (asset
+    fifC.if)            track speed at any frequency.
+  source_document: 483_fei3002806419_2024_08_27_baxter_oncology_gmbh_189489
+  status: DRAFT
+  flag_reason: Low confidence (0.65 < 0.7)
+- source_id: observation:fei3002806419_2024_08_27_obs3
+  source_name: FEI3002806419/2024-08-27/OBS3
+  target_id: quality_system:materials_system
+  target_name: Materials System
+  relation_type: FALLS_UNDER
+  confidence: 0.65
+  evidence: S was observed labeled with two storage conditions, 2 - s·c and fif('I
+    C.
+  source_document: 483_fei3002806419_2024_08_27_baxter_oncology_gmbh_189489
+  status: DRAFT
+  flag_reason: Low confidence (0.65 < 0.7)
+- source_id: observation:fei3002806419_2024_08_27_obs3
+  source_name: FEI3002806419/2024-08-27/OBS3
+  target_id: deficiency_theme:labeling_control
+  target_name: Labeling Control
+  relation_type: EXHIBITS_THEME
+  confidence: 0.6
+  evidence: S was observed labeled with two storage conditions, 2 - s·c and fif('I
+    C.
+  source_document: 483_fei3002806419_2024_08_27_baxter_oncology_gmbh_189489
+  status: DRAFT
+  flag_reason: Low confidence (0.60 < 0.7)
+- source_id: observation:fei3002806419_2024_08_27_obs3
+  source_name: FEI3002806419/2024-08-27/OBS3
+  target_id: deficiency_theme:stability_program
+  target_name: Stability Program
+  relation_type: EXHIBITS_THEME
+  confidence: 0.5
+  evidence: On 19 August 2024, the DS was observed stored within the 2 - 8°C walk-in
+  source_document: 483_fei3002806419_2024_08_27_baxter_oncology_gmbh_189489
+  status: DRAFT
+  flag_reason: Low confidence (0.50 < 0.7)
+- source_id: observation:fei3002806419_2024_08_27_obs3
+  source_name: FEI3002806419/2024-08-27/OBS3
+  target_id: location_area:walk_in_cold_storage
+  target_name: Walk-in cold storage
+  relation_type: OBSERVED_AT
+  confidence: 0.6
+  evidence: On 19 August 2024, the DS was observed stored within the 2 - 8°C walk-in
+  source_document: 483_fei3002806419_2024_08_27_baxter_oncology_gmbh_189489
+  status: DRAFT
+  flag_reason: Low confidence (0.60 < 0.7)
+- source_id: observation:fei3002806419_2024_08_27_obs4
+  source_name: FEI3002806419/2024-08-27/OBS4
+  target_id: quality_system:production_system
+  target_name: Production System
+  relation_type: FALLS_UNDER
+  confidence: 0.6
+  evidence: components fails to have a validation and routine revalidation for the
+  source_document: 483_fei3002806419_2024_08_27_baxter_oncology_gmbh_189489
+  status: DRAFT
+  flag_reason: Low confidence (0.60 < 0.7)
+- source_id: observation:fei3002806419_2024_08_27_obs4
+  source_name: FEI3002806419/2024-08-27/OBS4
+  target_id: deficiency_theme:equipment_qualification
+  target_name: Equipment Qualification
+  relation_type: EXHIBITS_THEME
+  confidence: 0.6
+  evidence: sed in sterilization oflfiH4>                         tiling line equipment
+    and
+  source_document: 483_fei3002806419_2024_08_27_baxter_oncology_gmbh_189489
+  status: DRAFT
+  flag_reason: Low confidence (0.60 < 0.7)
+- source_id: observation:fei3002806419_2024_08_27_obs5
+  source_name: FEI3002806419/2024-08-27/OBS5
+  target_id: quality_system:production_system
+  target_name: Production System
+  relation_type: FALLS_UNDER
+  confidence: 0.55
+  evidence: Standard operating procedures (SOP) supporting manufacture o        rug
+    product are deficient
+  source_document: 483_fei3002806419_2024_08_27_baxter_oncology_gmbh_189489
+  status: DRAFT
+  flag_reason: Low confidence (0.55 < 0.7)
+- source_id: observation:fei3002806419_2024_08_27_obs6
+  source_name: FEI3002806419/2024-08-27/OBS6
+  target_id: quality_system:facilities_and_equipment_system
+  target_name: Facilities and Equipment System
+  relation_type: FALLS_UNDER
+  confidence: 0.65
+  evidence: bserved with a light fixture lens in a deteriorated state.
+  source_document: 483_fei3002806419_2024_08_27_baxter_oncology_gmbh_189489
+  status: DRAFT
+  flag_reason: Low confidence (0.65 < 0.7)
+- source_id: observation:fei3002806419_2024_08_27_obs6
+  source_name: FEI3002806419/2024-08-27/OBS6
+  target_id: deficiency_theme:equipment_qualification
+  target_name: Equipment Qualification
+  relation_type: EXHIBITS_THEME
+  confidence: 0.6
+  evidence: device in a detenorated state. You fail to have a rouge management procedure.
+  source_document: 483_fei3002806419_2024_08_27_baxter_oncology_gmbh_189489
+  status: DRAFT
+  flag_reason: Low confidence (0.60 < 0.7)
+- source_id: observation:fei3002806419_2024_08_27_obs6
+  source_name: FEI3002806419/2024-08-27/OBS6
+  target_id: location_area:equipment_cleaning_and_sterilization_area
+  target_name: Equipment cleaning and sterilization area
+  relation_type: OBSERVED_AT
+  confidence: 0.6
+  evidence: eqmpment c eanmg an sten 1zat1on are
+  source_document: 483_fei3002806419_2024_08_27_baxter_oncology_gmbh_189489
+  status: DRAFT
+  flag_reason: Low confidence (0.60 < 0.7)
+- source_id: establishment:staq_pharma_fei_3015144909
+  source_name: STAQ Pharma (FEI 3015144909)
+  target_id: person:mark_spiecker
+  target_name: Mark Spiecker
+  relation_type: EMPLOYS
+  confidence: 0.93
+  evidence: Mark Spiecker, President
+  source_document: 483_fei3015144909_2026_09_08_staq_pharma_inc_196834
+  status: DRAFT
+  flag_reason: Type 'EMPLOYS' requires review
+- source_id: person:mark_spiecker
+  source_name: Mark Spiecker
+  target_id: inspection:fei3015144909_2026_08_24_2026_09_08
+  target_name: FEI3015144909/2026-08-24..2026-09-08
+  relation_type: RECEIVES_REPORT
+  confidence: 0.97
+  evidence: Mark Spiecker, President
+  source_document: 483_fei3015144909_2026_09_08_staq_pharma_inc_196834
+  status: DRAFT
+  flag_reason: Type 'RECEIVES_REPORT' requires review
+- source_id: person:john_mistler
+  source_name: John Mistler
+  target_id: inspection:fei3015144909_2026_08_24_2026_09_08
+  target_name: FEI3015144909/2026-08-24..2026-09-08
+  relation_type: INSPECTS
+  confidence: 0.97
+  evidence: SEE REVERSE                  John P Mistler,                Investigat
+    o r
+  source_document: 483_fei3015144909_2026_09_08_staq_pharma_inc_196834
+  status: DRAFT
+  flag_reason: Type 'INSPECTS' requires review
+- source_id: observation:fei3015144909_2026_09_08_obs1
+  source_name: FEI3015144909/2026-09-08/OBS1
+  target_id: regulation:21_cfr_211_58
+  target_name: 21 CFR 211.58
+  relation_type: CITES
+  confidence: 0.85
+  evidence: 'Buildings used in the manufacturing, processing, packing and holding
+    of a mug product are not
+
+    maintained in a good state of repair.'
+  source_document: 483_fei3015144909_2026_09_08_staq_pharma_inc_196834
+  status: DRAFT
+  flag_reason: Type 'CITES' requires review
+- source_id: observation:fei3015144909_2026_09_08_obs1
+  source_name: FEI3015144909/2026-09-08/OBS1
+  target_id: product:fentanyl_hydrochloride_160_mcg_ml_50_ml_syringe
+  target_name: Fentanyl Hydrochloride 160 mcg/mL 50 mL syringe
+  relation_type: AFFECTS_PRODUCT
+  confidence: 0.92
+  evidence: 'This condition was present during the production of Fentanyl
+
+    Hydrochloride 160 mcg/ml 50 ml Syringes, Lot 26166677A.'
+  source_document: 483_fei3015144909_2026_09_08_staq_pharma_inc_196834
+  status: DRAFT
+  flag_reason: Type 'AFFECTS_PRODUCT' requires review
+- source_id: observation:fei3015144909_2026_09_08_obs1
+  source_name: FEI3015144909/2026-09-08/OBS1
+  target_id: lot:lot_26166677a
+  target_name: Lot 26166677A
+  relation_type: AFFECTS_LOT
+  confidence: 0.92
+  evidence: 'This condition was present during the production of Fentanyl
+
+    Hydrochloride 160 mcg/ml 50 ml Syringes, Lot 26166677A.'
+  source_document: 483_fei3015144909_2026_09_08_staq_pharma_inc_196834
+  status: DRAFT
+  flag_reason: Type 'AFFECTS_LOT' requires review
+- source_id: observation:fei3015144909_2026_09_08_obs2
+  source_name: FEI3015144909/2026-09-08/OBS2
+  target_id: regulation:21_cfr_211_113_b
+  target_name: 21 CFR 211.113(b)
+  relation_type: CITES
+  confidence: 0.82
+  evidence: 'Procedures designed to prevent microbiological contamination of di1.1g
+    products purp01iing to be sterile
+
+    am not.'
+  source_document: 483_fei3015144909_2026_09_08_staq_pharma_inc_196834
+  status: DRAFT
+  flag_reason: Type 'CITES' requires review
+- source_id: observation:fei3015144909_2026_09_08_obs2
+  source_name: FEI3015144909/2026-09-08/OBS2
+  target_id: product:fentanyl_10_mcg_ml_100_ml_iv_bag
+  target_name: Fentanyl 10 mcg/mL 100 mL IV bag
+  relation_type: AFFECTS_PRODUCT
+  confidence: 0.9
+  evidence: 'producing Fentanyl 1O mcg ml 100ml IV Bags, Lot
+
+    26102671A'
+  source_document: 483_fei3015144909_2026_09_08_staq_pharma_inc_196834
+  status: DRAFT
+  flag_reason: Type 'AFFECTS_PRODUCT' requires review
+- source_id: observation:fei3015144909_2026_09_08_obs2
+  source_name: FEI3015144909/2026-09-08/OBS2
+  target_id: lot:lot_26102671a
+  target_name: Lot 26102671A
+  relation_type: AFFECTS_LOT
+  confidence: 0.9
+  evidence: 'producing Fentanyl 1O mcg ml 100ml IV Bags, Lot
+
+    26102671A'
+  source_document: 483_fei3015144909_2026_09_08_staq_pharma_inc_196834
+  status: DRAFT
+  flag_reason: Type 'AFFECTS_LOT' requires review
+- source_id: observation:fei3015144909_2026_09_08_obs3
+  source_name: FEI3015144909/2026-09-08/OBS3
+  target_id: regulation:21_cfr_211_67_a
+  target_name: 21 CFR 211.67(a)
+  relation_type: CITES
+  confidence: 0.82
+  evidence: 'Equipment and utensils are not cleaned and maintained at appropriate
+    intervals to prevent malfimctions
+
+    and contamination that would alter the safety, identity, strength, quality or
+    purity of the drug product.'
+  source_document: 483_fei3015144909_2026_09_08_staq_pharma_inc_196834
+  status: DRAFT
+  flag_reason: Type 'CITES' requires review
+- source_id: observation:fei3015144909_2026_09_08_obs3
+  source_name: FEI3015144909/2026-09-08/OBS3
+  target_id: deficiency_theme:equipment_qualification
+  target_name: Equipment Qualification
+  relation_type: EXHIBITS_THEME
+  confidence: 0.6
+  evidence: Equipment and utensils are not cleaned and maintained at appropriate intervals
+    to prevent malfimctions
+  source_document: 483_fei3015144909_2026_09_08_staq_pharma_inc_196834
+  status: DRAFT
+  flag_reason: Low confidence (0.60 < 0.7)

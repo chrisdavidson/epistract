@@ -1,0 +1,224 @@
+SOURCE: FDA OII FOIA Electronic Reading Room | RECORD TYPE: 483 | FEI: 3013736415
+FIRM: SCA Pharmaceuticals LLC | LOCATION: Connecticut | RECORD DATE: 2026-03-13 | PUBLISHED: 2026-05-08
+ESTABLISHMENT TYPE: Outsourcing Facility | MEDIA ID: 192262 | URL: https://www.fda.gov/media/192262/download
+NOTE: Form 483 observations are an investigator's inspectional observations, not a final FDA determination.
+----
+
+DEPARTMENT OF HEALTH AND HUMAN SERVICES
+                                                                FOOD AND DRUG ADMINISTRATION
+DISTRICT ADDRESS ANO PHONE NUMBER                                                              OATc(S) OF INSPECTION
+
+10 9 Holton Str eet                                                                            2/17/2026- 3/1 3/2026 *
+                                                                                               FEJ NUMBER
+Winchester, MA 01890
+(78 1 )587 - 7500 Fax : (7 81 ) 5 8 7 - 7556                                                   301373641 5
+
+NAME ANO TITLE OF INDIVIDUAL TO WHOM REPORT ISSUED
+
+Matthew White , Chi e f Operat i ng Offi cer
+FIRM NAME                                                                     STREET ADDRESS
+
+SCA Phar maceutical s , LLC                                                   755 Rainbo w Rd Ste B
+CITY, STATE. ZIP CODE. COUNTRY                                                TYPE ESTABLISHMENT INSPECTED
+
+Windso r, CT 06095-10 24                                                      Out sour cing Facility
+
+This document lists observations made by the FDA representative{s) during the inspection of yotu· facility. They are inspectional
+observations, and do not represent a final Agency detennination regarding yotu· compliance. If you have an objection regarding an
+observation, or have implemented, or plan to implement, co!l'ective action in response to an obser vation, you may discuss the objection or
+action with the FDA representative{s) dtumg the inspection or submit th.is infonu ation to FDA at the address above . If you have any
+questions, please contact FDA at the phone number and address above.
+
+DURING AN INSPECTION OF YOUR FIRM I OBSERVED:
+OBSERVATION 1
+Procedures designed to prevent microbiological contamination of drug products purporting to be sterile
+are not established and followed.
+
+Specifically,
+
+Procedures designed to prevent microbiological contamination of drug products purporting to be sterile
+are not established and followed. Specifically,
+
+      A.Your firm has initiated approximately 46 Excursion (EXC), representing !tiH• batches of product,
+         reports for microorganisms recovered from the ISO-5 critical zone in the Laminar Flow Hoods
+         where sterile drug products are compounded. Since December 2024 organisms recovered
+         included Staphylococcus species (epidermidis, hominis, capitis, haemolyticus), Bacillus simplex
+         (clausii, infantis, circulans), Corynebacterium tuberculostearicum, Microcococcus luteus, and
+         other organisms such as Kocuria, Peribacillus, Paenibacillus, Fictibacillus, Streptomyces,
+         Cladosporium, Sphigmonas and Penicillium citrinum. These organisms have been characterized
+         as either spore forming, or non-spore forming organisms recovered from either gloved fingertip,
+         sleeve monitoring, active air, and/or passive air samples.
+
+            Of the approximate 46 excursions initiated affecting multiple products batches including
+            Phenylephrine HCL 100mcg, Oxytocin, Sucinylchlorine Chloride, Fentanyl Citrate, Labetalol,
+            Rocuronium Bromide, Hydromorphone HCL, Diltiazem DCL and a Media Fill batch, lllH' have
+            been rejected and ~! has been released.
+
+                            EMPI.OYEE(S) SIGNATURE                                                                                             OATE ISSUEO
+
+SEE REVERSE                  Simone E Pitts , Nati o n a l Expert , Drugs                                                                      3/13/2026
+OF THIS PAGE                                                                                                        -·-
+                                                                                                                    , .ton.. E,oert. 0,.0,,
+                                                                                                                    ~ 8y: $1MONE E. P rTTS ◄
+
+                                                                                                               X Delr  &grae«O) •U·M.."6
+                                                                                                                 n : 16:11
+
+FORM FDA ~83 (09/08)                 PREVIOUS EDm ON OBSOLEJE            INSPECTIONAL OBSERVATIONS                                              PAGE ! of5 PAGES
+
+(78 1 )587 - 7500 Fax : (78 1 )587 - 7556                                                       301373641 5
+
+Windsor, CT 06095-1 024                                                        Out sour cing Facility
+
+Product Name                   Sample                  Personnel           Organism         Disposition
+                               Method
+Fentanyl Citrate (6) (Ll) Compounder 1 NIA                  Released
+                             '(ti)(6~ (ti)(7XCJ
+2 mcg/mL and                                  l    NIA
+Bupivacaine                    [Aseptic Assistant
+HCl 0.1% in                     1 ri « i (ti)(7XCI
+0.9% Sodium
+Chloride 250
+mL Bag,
+Lot:
+1225059964
+BUD: 24 SEP
+2025
+(Intrathecal)
+        *NIA = the organism was unable to be subcultured therefore, no identification was of the
+        organism was performed.
+
+      B.Compounders and Aseptic Assistants were observed not using slow and deliberate movements in
+         either the ISO-5 Laminar Flow Hoods or in the ISO-7 manufacturing environments observed
+         during compounding activities on 0211912026. Also, compounders and aseptic assistance were
+         not holding their hands and arms in a position within the manufacturing workspace to minimize
+         potential air turbulence. Furthermore, Compounders and Aseptic Assistants were observed using
+         their feet to kick garbage receptacles, power cords on the floor of the !(15) (4) I ~(15) 4) I) pumps
+         and non-viable probes throughout the ISO-7 manufacturing area. These movement can
+         potentially aerosolize particles and microorganisms from the floor, which can then draw into the
+         ISO-7 clean room and subsequently into the ISO-5 Laminar Flow Hoods.
+
+      C.Your firm utilizes the (bl <41 air sampling collection device to perform air sampling in your ISO-5
+
+                                                                                                                X
+                                                                                                                    -·-
+                                                                                                                    , - 10n,11 E,oert. O,.O,,
+                                                                                                                    ~ 8y: $1MONE E. PrTTS ◄
+                                                                                                                    Delr &grae«O) •U·M.."6
+
+FORM FDA ~83 (09/08)                   PREVIOUS EDmON OBSOLEJE            INSPECTIONAL OBSERVATIONS                                              PAGE 2 of5 PAGES
+
+DISTRICT ADDRESS ANO PHONE NUMBER                                                             OATc(S) OF INSPECTION
+
+(78 1 )587 - 7500 Fax : (78 1 )587 - 7556                                                     301373641 5
+
+CITY, STATE. ZIP CODE. COUNTRY                                               TYPE ESTABLISHMENT INSPECTED
+
+Windsor, CT 06095-1 024                                                      Out sour cing Facility
+
+            Laminar Air Flow Hoods. You have not adequately determined that placing the unit[(l5) (4) I
+            while conducting the test, does not violate first air principles by pushing air deflected from the
+            unit into the critical workspace and potential reflux of air from the compounder's torso.
+
+      D.Your operators were observed utilizing sterile goggles that utilize the ~15) (4)           chnology.
+         You have not provided an adequate rationale to support the use of 1  these [REDACTED-b4]      ~ goggles
+         in the sterile core. The sterile goggles have [[REDACTED-b4]                          I allowing for
+         potential particulates from operator's skin to egress into the surrounding environment. The sterile
+         goggles are part of the sterile gowning used for operators in your clean room and when preparing
+         products intended to be sterile in your[(l5) (4) I ISO-5 Laminar Air Flow Hoods.
+
+      E.Operators conducting cleaning were observed using materials prepared in the ISO-7 clean room
+          such as lint free dry wipes saturated in buckets with:(I:>) (4) I and then using the saturated
+         [[REDACTED-b4] I wipes to clean inside the laminar flow hood and outside of the hood.
+
+OBSERVATION 2
+There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of
+its components to meet any of its specifications whether or not the batch has been already distributed.
+
+Specifically,
+
+      • Your firm failed to identify the root cause of particulate contamination in your drug products
+            intended to be sterile and failed to implement effective corrective and preventive actions to
+            prevent recurrence. These deviation investigations have been described as, Investigation Major
+            Particulate Matter DRL Threshold Exceedance, 100% Visual Inspection Particulate Matter
+            Threshold Exceedance, AQL Failure, and Major DRL Particulate Matter Threshold Exceedance.
+            Since December 2024, your firm has initiated approximately 110 deviation investigations due to
+            visual inspection failures for particulates. The majority of the deviation reports have been
+
+                                                                                                              X
+                                                                                                                  -·-
+                                                                                                                  , -10n,11 E,oert. O,.O,,
+                                                                                                                  ~ 8y: $1MONE E. P rTTS ◄
+                                                                                                                  Delr &grae«O) •U·M.."6
+
+FORM FDA ~83 (09/08)                 PREVIOUS EDmON OBSOLEJE            INSPECTIONAL OBSERVATIONS                                             PAGE 3 of5 PAGES
+
+                                                                                                FEJNUMBER
+(7 8 1 )587 - 7500 Fax : (78 1 )587 - 7556                                                      301373641 5
+
+Windsor, CT 06095-1 024                                                        Out sourci ng Facility
+
+             initiated due to contaminates observed that presents as material found on the plunger, floating
+             particulate, or adhered to the stopper barrel. Despite this recurring pattern of particulate
+             contamination, your firm has not:
+
+                    • Conducted a thorough investigation to determine the definitive root cause(s) of the
+                           particulate failures.
+                    •      Implemented corrective and preventive actions (CAPA) that address the underlying
+                           cause(s) of particulate contamination.
+                    •      Demonstrated the effectiveness of any corrective actions taken to prevent the continued
+                           occurrence of intrinsic particulates in your drug products.
+                    •      Adequately justify the classification of "Major" for particulate contamination.
+
+      The repeated occurrence of intrinsic particulate failures without adequate investigation and effective
+      CAPA demonstrates a failure to maintain your manufacturing process in a state of control.
+
+OBSERVATION 3
+Written procedures are not established and followed for the cleaning and maintenance of equipment,
+including utensils, used in the manufacture, processing, packing or holding of a drug product.
+
+Your firm's VAL-24-076-FR, Disinfectant Efficacy Study for [REDACTED-b4]                    I against EM Isolates
+from the Connecticut Facility Located at 755 Rainbow Road, Windsor, CT 06095, Rev.1 established a
+~t>} (4) I dwell time when cleaning with:(t>) (4)           I'- Your firm uses [(t>) (4)          I to clean and
+disinfect all classified areas. The following deficiencies were noted in VAL-24-076-FR executed in
+December 2024.
+     1. No evaluation of other organisms other than Bacillus subtilis (spizizenii) and the mixed culture of
+
+SEE REVERSE                    Simone E Pitts , Nat i o nal Expert , Drugs                                                                    3/13/2026
+                                                                                                                X
+                                                                                                                    -·-
+                                                                                                                    ,-10n,11 E,oert. O,.O,,
+                                                                                                                    ~ 8y: $1MONE E. PrTTS ◄
+                                                                                                                    Delr &grae«O)•U·M.."6
+
+FORM FDA ~83 (09/08)                   PREVIOUS EDmON OBSOLEJE            INSPECTIONAL OBSERVATIONS                                            PAGE4of5 PAGES
+
+10 9 Holton Str eet                                                                             2/17/2026- 3/1 3/2026*
+Winchester, MA 01890
+(78 1) 587 - 7500 Fax : (78 1 )587 - 7556                                                       301373641 5
+
+SCA Phar maceutical s , LLC                                                    755 Rai nbow Rd Ste B
+
+Windso r, CT 06095-10 24                                                       Out sour cing Facility
+
+             Bacillus altitudinis/pumilus/safensis. The firm has recovered other spore forming organisms
+             from the ISO-5 sterile compounding core including: Penicillium citrinum, Streptomyces,
+             Cladosporium and related organisms Peribacillus and Paenibacillus.
+
+ According to the manufacturers' instructions for[(l5) (4)     I, a minimum contact time of\(15) (4) I
+l[REDACTED-b4]           I is required to effectively use the product as a sporicidal agent in the reduction in the
+ presence of bacteria, mold and other spore forming organisms.
+
+*DATES OF INSPECTION
+2/17/2026(Tue), 2/18/2026(Wed), 2/19/2026(Thu), 2/20/2026(Fri), 2/24/2026(Tue), 2/25/2026(Wed),
+2/26/2026(Thu), 2/27/2026(Fri), 3/09/2026(Mon), 3/ 10/2026(Tue), 3/l 1/2026(Wed), 3/l2/2026(Thu),
+3/ 13/2026(Fri)
+
+SEE REVERSE                    Simone E Pitts , Nati o n a l Expert , Drugs                                                                  3/1 3/2026
+                                                                                                                X
+                                                                                                                    -·-
+                                                                                                                    ,-10n,11E,oert.O,.O,,
+                                                                                                                    ~ 8y:$1MONE E. PrTTS ◄
+                                                                                                                    Delr&grae«O) •U·M.."6
+
+FORM FDA ~83 (09/08)                   PREVIOUS EDmON OBSOLEJE            INSPECTIONAL OBSERVATIONS                                           PAGE 5 of5 PAGES

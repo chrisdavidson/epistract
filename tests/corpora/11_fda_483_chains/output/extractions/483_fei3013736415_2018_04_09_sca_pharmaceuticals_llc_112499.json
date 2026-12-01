@@ -1,0 +1,1914 @@
+{
+  "document_id": "483_fei3013736415_2018_04_09_sca_pharmaceuticals_llc_112499",
+  "document_path": "",
+  "chunks_processed": 1,
+  "entities": [
+    {
+      "name": "SCA Pharmaceuticals (FEI 3013736415)",
+      "entity_type": "ESTABLISHMENT",
+      "attributes": {
+        "fei": "3013736415",
+        "firm_name_printed": "SCA Pharmaceuticals, LLC",
+        "address": "755 Rainbow Rd Ste B",
+        "city": "Windsor",
+        "state": "CT",
+        "zip": "06095-1024",
+        "country": "USA",
+        "establishment_type": "Manufacturer"
+      },
+      "confidence": 0.97,
+      "context": "FIRM: SCA Pharmaceuticals, LLC. | LOCATION: Connecticut, United States"
+    },
+    {
+      "name": "FEI3013736415/2018-02-12..2018-03-05",
+      "entity_type": "INSPECTION",
+      "attributes": {
+        "start_date": "2018-02-12",
+        "end_date": "2018-03-05",
+        "issue_date": "2018-03-05",
+        "district": "Stoneham, MA",
+        "observation_count": 11,
+        "record_type": "483",
+        "record_date": "2018-04-09",
+        "inspection_dates_nonconsecutive": true
+      },
+      "confidence": 0.95,
+      "context": "2/ 12 /2018-3/5/?.018"
+    },
+    {
+      "name": "James Boyer",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_official",
+        "title": "COO",
+        "name_printed": "James Milton Boyer"
+      },
+      "confidence": 0.9,
+      "context": "J a::es Kilton Boyer. COO"
+    },
+    {
+      "name": "Jonathan Matrisciano",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "investigator",
+        "title": "Investigator",
+        "name_printed": "Jonathan G Matrisciano"
+      },
+      "confidence": 0.9,
+      "context": "Jonathan C M.nr i.!:cJ. no, lnv,,nt i q;itor"
+    },
+    {
+      "name": "Dien Nguyen",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "investigator",
+        "title": "Investigator",
+        "name_printed": "Dien N Nguyen"
+      },
+      "confidence": 0.85,
+      "context": "Oi ~n ~l NquyPn , Inve:;t ig . t.01"
+    },
+    {
+      "name": "FEI3013736415/2018-03-05/OBS1",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "1",
+        "headline": "The written stability program for drug products does not include reliable and meaningful test methods",
+        "evidence_summary": "No stability data supports the 90-day BUD for Rocuronium Bromide 10 mg/mL 5 mL syringes; the contract laboratory's potency method measured bromide rather than the active ingredient rocuronium, lots were released with the 90-day BUD between 11/27 and 01/12/2018, and no investigation or risk assessment of the invalid method was performed.",
+        "record_type": "483",
+        "redacted": true,
+        "hedged": false
+      },
+      "confidence": 0.95,
+      "context": "The wrinco st:il:>1lity progmm for drug products docs not include rehnblc an<l meaningful tot methods."
+    },
+    {
+      "name": "The written stability program for drug products does not include reliable, meaningful and specific test methods",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "The wrinco st:il:>1lity progmm for drug products docs not include rehnblc an<l meaningful tot methods."
+      },
+      "confidence": 0.92,
+      "context": "The wrinco st:il:>1lity progmm for drug products docs not include rehnblc an<l meaningful tot methods."
+    },
+    {
+      "name": "21 CFR 211.166(a)(3)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.8,
+      "context": "The wrinco st:il:>1lity progmm for drug products docs not include rehnblc an<l meaningful tot methods."
+    },
+    {
+      "name": "Laboratory Control System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "The wrinco st:il:>1lity progmm for drug products docs not include rehnblc an<l meaningful tot methods."
+    },
+    {
+      "name": "Stability Program",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "The wrinco st:il:>1lity progmm for drug products docs not include rehnblc an<l meaningful tot methods."
+    },
+    {
+      "name": "Method Validation",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.7,
+      "context": "Your f um\u00b7s contract laboratory wa-. using an rn.:ippropriarc test method"
+    },
+    {
+      "name": "Investigations and OOS",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.65,
+      "context": "Additionally, your finn fa.tied to perform an mv~tigation or nsk assessment into the imp:ict of using an"
+    },
+    {
+      "name": "Rocuronium Bromide 10 mg/mL 5 mL syringe",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "rocuronium bromide",
+        "strength": "10 mg/mL",
+        "dosage_form": "5 mL syringe",
+        "product_type": "drug"
+      },
+      "confidence": 0.92,
+      "context": " in..,.alid poti:ncy test mcthud for Rocuronium Bromide tOmglml 5ml :-,yringc~."
+    },
+    {
+      "name": "Stability program",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "The wrinco st:il:>1lity progmm for drug products docs not include rehnblc an<l meaningful tot methods."
+    },
+    {
+      "name": "Potency test method",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "Your f um\u00b7s contract laboratory wa-. using an rn.:ippropriarc test method"
+    },
+    {
+      "name": "Risk assessment",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "missing": true
+      },
+      "confidence": 0.7,
+      "context": "Additionally, your finn fa.tied to perform an mv~tigation or nsk assessment into the imp:ict of using an"
+    },
+    {
+      "name": "FEI3013736415/2018-03-05/OBS2",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "2",
+        "headline": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile do not include adequate validation of the sterilization process",
+        "evidence_summary": "(A) Smoke studies did not assess airflow under dynamic conditions for all equipment/component configurations in the ISO 5 LAFHs; (B) poor aseptic technique (hands blocking first air, touching syringe plungers) during Labetalol and Hydromorphone syringe production; (C) heavily soiled tacky mats in front of ISO 8 pre-gowning and un-bagging rooms; (D) a spray bottle hanging inside an ISO 5 LAFH pushed the light cover, creating a gap to unfiltered air.",
+        "record_type": "483",
+        "redacted": true,
+        "hedged": false,
+        "sub_items": "A, B, C, D"
+      },
+      "confidence": 0.95,
+      "context": "~un.-s d~i&ned to prevent microbiological conramination of drug products (lUrportmg Lo be: !oo-terile"
+    },
+    {
+      "name": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile did not include adequate validation of the aseptic and sterilization process",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "[REDACTED]~un.-s d~i&ned to prevent microbiological conramination of drug products (lUrportmg Lo be: !oo-terile do oot include adcqu:itc valid3tioo of die stcnli7.:tnon proccc;s."
+      },
+      "confidence": 0.92,
+      "context": "~un.-s d~i&ned to prevent microbiological conramination of drug products (lUrportmg Lo be: !oo-terile"
+    },
+    {
+      "name": "21 CFR 211.113(b)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.8,
+      "context": "~un.-s d~i&ned to prevent microbiological conramination of drug products (lUrportmg Lo be: !oo-terile"
+    },
+    {
+      "name": "Production System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "~un.-s d~i&ned to prevent microbiological conramination of drug products (lUrportmg Lo be: !oo-terile"
+    },
+    {
+      "name": "Smoke Studies and Airflow",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "A rc\\\u2022iew of yuur dynamic smoke study\"' idcos found your"
+    },
+    {
+      "name": "Aseptic Practice",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "B. During lhe inl'pccnon of your firm. the following poor aseptic technique were obscned during"
+    },
+    {
+      "name": "Contamination Control",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.65,
+      "context": "On 2/1412018, we obscn\u2022cd heavily soiled tacky mats l()(;:ltcd in the unclassified area in front of"
+    },
+    {
+      "name": "Labetalol Hydrochloride 5 mg/mL 5 mL syringe",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "labetalol hydrochloride",
+        "strength": "5 mg/mL",
+        "dosage_form": "5 mL syringe",
+        "product_type": "drug",
+        "name_printed": "Labetalol HCl 5mg/ml 5ml syringes"
+      },
+      "confidence": 0.85,
+      "context": "HCI 5mr/ml 5m l syringe.. lot~ l21800049S in hoodmD]"
+    },
+    {
+      "name": "Hydromorphone 1 mg/mL 1 mL syringe",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "hydromorphone",
+        "strength": "1 mg/mL",
+        "dosage_form": "1 mL syringe",
+        "product_type": "drug"
+      },
+      "confidence": 0.85,
+      "context": "durins the producuon of lly<lromotpbom: trng/ml I ml )'Tinges Lo:.#1218000556 m boOO"
+    },
+    {
+      "name": "Lot 1218000495",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "HCI 5mr/ml 5m l syringe.. lot~ l21800049S in hoodmD]"
+    },
+    {
+      "name": "Lot 1218000556",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.88,
+      "context": "durins the producuon of lly<lromotpbom: trng/ml I ml )'Tinges Lo:.#1218000556 m boOO"
+    },
+    {
+      "name": "Lot 1218000547",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.88,
+      "context": "production ofllydromorpboac lmglml lml syrmgc:i Lor#l218000547."
+    },
+    {
+      "name": "ISO 5 laminar airflow workstation",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "kind": "area",
+        "iso_class": "ISO 5"
+      },
+      "confidence": 0.88,
+      "context": "Hoods (LAH ls) lacks an a.'>Sessm..:nt o~:sit flow pancros under"
+    },
+    {
+      "name": "ISO 8 anteroom",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "room": "pre-gowning rooms; un-bagging room",
+        "iso_class": "ISO 8"
+      },
+      "confidence": 0.8,
+      "context": "the pre-gownmg rooms and the tm-.bagging room (ISO 8 areas) where product-. and gownmg"
+    },
+    {
+      "name": "Unclassified area",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "On 2/1412018, we obscn\u2022cd heavily soiled tacky mats l()(;:ltcd in the unclassified area in front of"
+    },
+    {
+      "name": "Tacky mat",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "kind": "equipment"
+      },
+      "confidence": 0.85,
+      "context": "On 2/1412018, we obscn\u2022cd heavily soiled tacky mats l()(;:ltcd in the unclassified area in front of"
+    },
+    {
+      "name": "Smoke study",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.88,
+      "context": "A rc\\\u2022iew of yuur dynamic smoke study\"' idcos found your"
+    },
+    {
+      "name": "Video recording",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.7,
+      "context": "On 2123/2018. we reviewed the v1doo ~prurcd on 2120/2018 by the firm \u00b7s camera for"
+    },
+    {
+      "name": "FEI3013736415/2018-03-05/OBS3",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "3",
+        "headline": "There is a failure to thoroughly review any unexplained discrepancy whether or not the batch has been already distributed",
+        "evidence_summary": "The firm did not investigate an exceeded non-viable particle count limit for an ISO 5 LAFH found on Day 2 of the environmental monitoring certification conducted 1/29/2018.",
+        "record_type": "483",
+        "redacted": true,
+        "hedged": false
+      },
+      "confidence": 0.95,
+      "context": "There is a failure to thoroughly ruview any unexplamcd dis.<..n:pancy whcthct or not the batch has bc~n"
+    },
+    {
+      "name": "There is a failure to thoroughly review any unexplained discrepancy whether or not the batch has been already distributed",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "There is a failure to thoroughly ruview any unexplamcd dis.<..n:pancy whcthct or not the batch has bc~n alteady di5tributcd."
+      },
+      "confidence": 0.92,
+      "context": "There is a failure to thoroughly ruview any unexplamcd dis.<..n:pancy whcthct or not the batch has bc~n"
+    },
+    {
+      "name": "21 CFR 211.192",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.75,
+      "context": "There is a failure to thoroughly ruview any unexplamcd dis.<..n:pancy whcthct or not the batch has bc~n"
+    },
+    {
+      "name": "Quality System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.75,
+      "context": "There is a failure to thoroughly ruview any unexplamcd dis.<..n:pancy whcthct or not the batch has bc~n"
+    },
+    {
+      "name": "Environmental Monitoring",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.75,
+      "context": "located in Compound.in Room[QJIQ] >n L>:iy 2 of your Envi.ronmcnrol Monit()ring"
+    },
+    {
+      "name": "Environmental monitoring program",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.75,
+      "context": "located in Compound.in Room[QJIQ] >n L>:iy 2 of your Envi.ronmcnrol Monit()ring"
+    },
+    {
+      "name": "FEI3013736415/2018-03-05/OBS4",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "4",
+        "headline": "Aseptic processing areas are deficient regarding the system for monitoring environmental conditions",
+        "evidence_summary": "(A) Differential pressures between ISO 7 compounding rooms and ISO 5 LAFHs are not routinely monitored or documented; (B) the EM SOP LAA-007-W Rev 9 was not followed: settling plates during fentanyl 50 mcg/mL syringe production were placed where they did not meaningfully evaluate aseptic conditions.",
+        "record_type": "483",
+        "redacted": true,
+        "hedged": false,
+        "sub_items": "A, B"
+      },
+      "confidence": 0.95,
+      "context": "As.epue processing areas are deficient rcg;uding the S)' tem for monitoring C.\"tl'\"'imnmental conditions"
+    },
+    {
+      "name": "Aseptic processing areas are deficient regarding the system for monitoring environmental conditions",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "As.epue processing areas are deficient rcg;uding the S)' tem for monitoring C.\"tl'\"'imnmental conditions"
+      },
+      "confidence": 0.92,
+      "context": "As.epue processing areas are deficient rcg;uding the S)' tem for monitoring C.\"tl'\"'imnmental conditions"
+    },
+    {
+      "name": "21 CFR 211.42(c)(10)(iv)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.87,
+      "context": "As.epue processing areas are deficient rcg;uding the S)' tem for monitoring C.\"tl'\"'imnmental conditions"
+    },
+    {
+      "name": "Facilities and Equipment System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "As.epue processing areas are deficient rcg;uding the S)' tem for monitoring C.\"tl'\"'imnmental conditions"
+    },
+    {
+      "name": "HVAC and Pressure Differentials",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "A. Yout firm docs not routinely monitor and documetlt the diffcrcnnaJ pres..'ures between the ISO 7"
+    },
+    {
+      "name": "Written Procedures",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.6,
+      "context": "B. Your firm did oot follow the procedure \"F nv1mnmcnt3.I 3nd Personnel Monitoring ofClac;s1f'icd"
+    },
+    {
+      "name": "Fentanyl 50 mcg/mL syringe",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "fentanyl",
+        "strength": "50 mcg/mL",
+        "dosage_form": "syringe",
+        "product_type": "drug"
+      },
+      "confidence": 0.85,
+      "context": "Areas\" SOP LA R..007-W, Rcvisiou 9 l-or cxampl, , .ng the production offcnt.m yl 50mcg/mi"
+    },
+    {
+      "name": "ISO 7 cleanroom",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "room": "Compounding Rooms",
+        "iso_class": "ISO 7"
+      },
+      "confidence": 0.85,
+      "context": "A. Yout firm docs not routinely monitor and documetlt the diffcrcnnaJ pres..'ures between the ISO 7"
+    },
+    {
+      "name": "Environmental and personnel monitoring procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "SOP LAA-007-W Revision 9",
+        "title": "Environmental and Personnel Monitoring of Classified Areas"
+      },
+      "confidence": 0.88,
+      "context": "B. Your firm did oot follow the procedure \"F nv1mnmcnt3.I 3nd Personnel Monitoring ofClac;s1f'icd"
+    },
+    {
+      "name": "Differential pressure record",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "missing": true
+      },
+      "confidence": 0.7,
+      "context": "A. Yout firm docs not routinely monitor and documetlt the diffcrcnnaJ pres..'ures between the ISO 7"
+    },
+    {
+      "name": "FEI3013736415/2018-03-05/OBS5",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "5",
+        "headline": "Each lot of components, drug product containers, and closures is not withheld from use until the lot has been sampled, tested, examined, and released by the quality control unit",
+        "evidence_summary": "Drug product containers and closures (syringes, caps) are not tested for sterility and endotoxin and their CoAs are not reviewed before use in aseptic compounding.",
+        "record_type": "483",
+        "redacted": false,
+        "hedged": false
+      },
+      "confidence": 0.95,
+      "context": "C\\1ch lot ofcomponents.. drug product conro.incrs and closures is not '\\vtthhcld from use until the lot bas"
+    },
+    {
+      "name": "Each lot of components, drug product containers, and closures is not withheld from use until the lot has been sampled, tested, examined, and released by the quality control unit",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "C\\1ch lot ofcomponents.. drug product conro.incrs and closures is not '\\vtthhcld from use until the lot bas been sampled, t~tcd, examined, und released by the quruily control unil"
+      },
+      "confidence": 0.92,
+      "context": "C\\1ch lot ofcomponents.. drug product conro.incrs and closures is not '\\vtthhcld from use until the lot bas"
+    },
+    {
+      "name": "21 CFR 211.84(a)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.87,
+      "context": "C\\1ch lot ofcomponents.. drug product conro.incrs and closures is not '\\vtthhcld from use until the lot bas"
+    },
+    {
+      "name": "Materials System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "C\\1ch lot ofcomponents.. drug product conro.incrs and closures is not '\\vtthhcld from use until the lot bas"
+    },
+    {
+      "name": "Component Testing",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.88,
+      "context": "C\\1ch lot ofcomponents.. drug product conro.incrs and closures is not '\\vtthhcld from use until the lot bas"
+    },
+    {
+      "name": "Sterility and Endotoxin Testing",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.7,
+      "context": "rclea.-;ing lhem for use. and does not review the Certificate of Analysi.<; (CoA..c;) for th~c items to ensure"
+    },
+    {
+      "name": "Certificate of analysis",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "rclea.-;ing lhem for use. and does not review the Certificate of Analysi.<; (CoA..c;) for th~c items to ensure"
+    },
+    {
+      "name": "FEI3013736415/2018-03-05/OBS6",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "6",
+        "headline": "Records are not kept for the maintenance and inspection of equipment",
+        "evidence_summary": "Disposable equipment used in aseptic compounding is not tested for sterility and endotoxin and its CoAs are not reviewed before release for use.",
+        "record_type": "483",
+        "redacted": true,
+        "hedged": false
+      },
+      "confidence": 0.95,
+      "context": "Records are not kept for the maintca.an<X: and inspection of <Xjuipmcnt"
+    },
+    {
+      "name": "Records are not kept for the maintenance and inspection of equipment",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Records are not kept for the maintca.an<X: and inspection of <Xjuipmcnt"
+      },
+      "confidence": 0.92,
+      "context": "Records are not kept for the maintca.an<X: and inspection of <Xjuipmcnt"
+    },
+    {
+      "name": "21 CFR 211.67(c)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.87,
+      "context": "Records are not kept for the maintca.an<X: and inspection of <Xjuipmcnt"
+    },
+    {
+      "name": "Equipment Qualification",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.65,
+      "context": "Records are not kept for the maintca.an<X: and inspection of <Xjuipmcnt"
+    },
+    {
+      "name": "Equipment maintenance and inspection record",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "missing": true
+      },
+      "confidence": 0.65,
+      "context": "Records are not kept for the maintca.an<X: and inspection of <Xjuipmcnt"
+    },
+    {
+      "name": "FEI3013736415/2018-03-05/OBS7",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "7",
+        "headline": "Aseptic processing areas are deficient regarding the system for cleaning and disinfecting the room and equipment to produce aseptic conditions",
+        "evidence_summary": "The firm did not qualify its sanitizing of the clean rooms with sterile disinfectant received from vendor Contec, and did not follow SOP COM-002-W Rev 3 (Cleaning of Classified Areas) by not documenting disinfectant contact times in its cleaning logs.",
+        "record_type": "483",
+        "redacted": true,
+        "hedged": false
+      },
+      "confidence": 0.95,
+      "context": "Aseptic processing areas arc deficient regarding the system for clC3lling and d.ismfcctlng. me room and"
+    },
+    {
+      "name": "Aseptic processing areas are deficient regarding the system for cleaning and disinfecting the room and equipment to produce aseptic conditions",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Aseptic processing areas arc deficient regarding the system for clC3lling and d.ismfcctlng. me room and equipment to produce aseptic conditions."
+      },
+      "confidence": 0.92,
+      "context": "Aseptic processing areas arc deficient regarding the system for clC3lling and d.ismfcctlng. me room and"
+    },
+    {
+      "name": "21 CFR 211.42(c)(10)(v)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.87,
+      "context": "Aseptic processing areas arc deficient regarding the system for clC3lling and d.ismfcctlng. me room and"
+    },
+    {
+      "name": "Cleaning and Disinfection",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.88,
+      "context": "Aseptic processing areas arc deficient regarding the system for clC3lling and d.ismfcctlng. me room and"
+    },
+    {
+      "name": "Cleaning procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "SOP COM-002-W Revision 3",
+        "title": "Cleaning of Classified Areas"
+      },
+      "confidence": 0.88,
+      "context": "\"Cleaning of CJa.ii.ified Areas\" SOP COM 002 \" , RC\\\u00b7ision 3, by failing to docwnt..\u2022nl the contact tunes"
+    },
+    {
+      "name": "Cleaning logbook",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.75,
+      "context": "of the dismfocClJlr usod m your clcanin~nplc, )our firm did not document the"
+    },
+    {
+      "name": "Disinfectant qualification",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "missing": true
+      },
+      "confidence": 0.65,
+      "context": "Your firm failed lo qualify ~br S3rutl.Z!Dg the clC3n room.;; when u.\\ing sterile"
+    },
+    {
+      "name": "FEI3013736415/2018-03-05/OBS8",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "8",
+        "headline": "Buildings used in the manufacturing, processing, packing and holding of a drug product are not maintained in a good state of repair",
+        "evidence_summary": "In the clean room: (A) chipped and peeling paint at the doorway between an ISO 7 compounding room and ISO 7 ante room; (B) a detaching room sign; (C) unknown black material/stains on the floor at the ISO 7/8 de-gown airlock; (D) HEPA filters in an ISO 7 compounding room discolored with unknown yellow stain.",
+        "record_type": "483",
+        "redacted": true,
+        "hedged": false,
+        "sub_items": "A, B, C, D"
+      },
+      "confidence": 0.95,
+      "context": "lluildingc; 1Lo;.cd m rhc manufactunns. procel>Sing. pac~ <ind holding ofa drop product are oot"
+    },
+    {
+      "name": "Buildings used in the manufacturing, processing, packing and holding of a drug product are not maintained in a good state of repair",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "lluildingc; 1Lo;.cd m rhc manufactunns. procel>Sing. pac~ <ind holding ofa drop product are oot maintained rn a good c;ta1c of rq>air."
+      },
+      "confidence": 0.92,
+      "context": "lluildingc; 1Lo;.cd m rhc manufactunns. procel>Sing. pac~ <ind holding ofa drop product are oot"
+    },
+    {
+      "name": "21 CFR 211.58",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.87,
+      "context": "lluildingc; 1Lo;.cd m rhc manufactunns. procel>Sing. pac~ <ind holding ofa drop product are oot"
+    },
+    {
+      "name": "Facility Maintenance",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "lluildingc; 1Lo;.cd m rhc manufactunns. procel>Sing. pac~ <ind holding ofa drop product are oot"
+    },
+    {
+      "name": "ISO 7 anteroom",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "iso_class": "ISO 7"
+      },
+      "confidence": 0.8,
+      "context": "md ISO 7 Ante RooaWJJQ]"
+    },
+    {
+      "name": "De-gown airlock",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "iso_class": "ISO 7/8"
+      },
+      "confidence": 0.8,
+      "context": "nd lSO 718 airlock De-Gown lfoo rrLQJIQJ"
+    },
+    {
+      "name": "HEPA filter",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "kind": "equipment"
+      },
+      "confidence": 0.85,
+      "context": "I>. The HEPA filters oumbc~oc:ted in ISO 7 CompoWlding R~re"
+    },
+    {
+      "name": "FEI3013736415/2018-03-05/OBS9",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "9",
+        "headline": "Testing and release of drug product for distribution do not include appropriate laboratory determination of satisfactory conformance to the identity and strength of each active ingredient prior to release",
+        "evidence_summary": "Potency is not tested on each finished lot before release; potency is tested only in each product's initial stability study, which is then used to justify the potency of every subsequent lot.",
+        "record_type": "483",
+        "redacted": false,
+        "hedged": false
+      },
+      "confidence": 0.95,
+      "context": "Tcstmg and release of drug product for disttibut1on do not include appropri:ttc lnlxm1tory dctcnn.in:ltion"
+    },
+    {
+      "name": "Testing and release of drug product for distribution do not include appropriate laboratory determination of satisfactory conformance to the final specifications and identity and strength of each active ingredient prior to release",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Tcstmg and release of drug product for disttibut1on do not include appropri:ttc lnlxm1tory dctcnn.in:ltion of ~tisfactory conformance to the identity :ind i;1n:11glh of each actJ'\\\u00b7c m!i,rrcdicnc ptior to release."
+      },
+      "confidence": 0.92,
+      "context": "Tcstmg and release of drug product for disttibut1on do not include appropri:ttc lnlxm1tory dctcnn.in:ltion"
+    },
+    {
+      "name": "21 CFR 211.165(a)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.8,
+      "context": "Tcstmg and release of drug product for disttibut1on do not include appropri:ttc lnlxm1tory dctcnn.in:ltion"
+    },
+    {
+      "name": "Release Testing",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.88,
+      "context": "Tcstmg and release of drug product for disttibut1on do not include appropri:ttc lnlxm1tory dctcnn.in:ltion"
+    },
+    {
+      "name": "Stability study",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.75,
+      "context": "Your firm only performs drug prodU<~ poteney 1eSting during <\"\"h product' s initial stability"
+    },
+    {
+      "name": "FEI3013736415/2018-03-05/OBS10",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "10",
+        "headline": "The responsibilities and procedures applicable to the quality control unit are not fully followed",
+        "evidence_summary": "(A) Label control procedures not followed: Labetalol HCl 5 mg/mL 4 mL syringes Lot 1217000213 were released with incorrect compounding and BUD dates; (B) Packaging Line Clearance Log (Form LG-024-W) entries for inspection lines 2 and 8 lacked verifier initials and dates.",
+        "record_type": "483",
+        "redacted": false,
+        "hedged": false,
+        "sub_items": "A, B"
+      },
+      "confidence": 0.95,
+      "context": "The rcspons:i:bllitie:s and procedure$ applicable co tbc quality control u.OOt are not fully fo!Joy,\u00b7cd."
+    },
+    {
+      "name": "The responsibilities and procedures applicable to the quality control unit are not fully followed",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "The rcspons:i:bllitie:s and procedure$ applicable co tbc quality control u.OOt are not fully fo!Joy,\u00b7cd."
+      },
+      "confidence": 0.92,
+      "context": "The rcspons:i:bllitie:s and procedure$ applicable co tbc quality control u.OOt are not fully fo!Joy,\u00b7cd."
+    },
+    {
+      "name": "21 CFR 211.22(d)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.87,
+      "context": "The rcspons:i:bllitie:s and procedure$ applicable co tbc quality control u.OOt are not fully fo!Joy,\u00b7cd."
+    },
+    {
+      "name": "Quality Unit Oversight",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "The rcspons:i:bllitie:s and procedure$ applicable co tbc quality control u.OOt are not fully fo!Joy,\u00b7cd."
+    },
+    {
+      "name": "Labeling Control",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "A Your firm tililcd to foUow y<:IUT ls.be! control pnx:.edm'cs which eosutt the correct infonmiion is"
+    },
+    {
+      "name": "Batch Records",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.6,
+      "context": "B. 0.. 2/l.ll2018, WC 00...Ved Form Ul--024-W \"Packaging Liae C1cmance l..og\" for inspccrioo1"
+    },
+    {
+      "name": "Labetalol Hydrochloride 5 mg/mL 4 mL syringe",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "labetalol hydrochloride",
+        "strength": "5 mg/mL",
+        "dosage_form": "4 mL syringe",
+        "product_type": "drug",
+        "name_printed": "Labetalol HCl 5mg/ml 4ml syringes"
+      },
+      "confidence": 0.85,
+      "context": "Sm&'Jnl 4ml syringes, l..ot #1217000213, wu in<orrectly lobclcd with a C<lmpOUftding date of"
+    },
+    {
+      "name": "Lot 1217000213",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Sm&'Jnl 4ml syringes, l..ot #1217000213, wu in<orrectly lobclcd with a C<lmpOUftding date of"
+    },
+    {
+      "name": "Inspection line",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "room": "lines 2 and 8"
+      },
+      "confidence": 0.75,
+      "context": "line ournber 2 and 8 wore missing lllc verifier's iuirials ml dates."
+    },
+    {
+      "name": "Label control procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "A Your firm tililcd to foUow y<:IUT ls.be! control pnx:.edm'cs which eosutt the correct infonmiion is"
+    },
+    {
+      "name": "Packaging line clearance log",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "Form LG-024-W"
+      },
+      "confidence": 0.88,
+      "context": "B. 0.. 2/l.ll2018, WC 00...Ved Form Ul--024-W \"Packaging Liae C1cmance l..og\" for inspccrioo1"
+    },
+    {
+      "name": "FEI3013736415/2018-03-05/OBS11",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "11",
+        "headline": "Established test procedures are not followed",
+        "evidence_summary": "On 2/23/2018 an inspector on the line performing finished-product visual inspection of syringes (Lot 1218000541; product name illegible in OCR) shook the syringes instead of following the firm's visual inspection procedure.",
+        "record_type": "483",
+        "redacted": true,
+        "hedged": false
+      },
+      "confidence": 0.95,
+      "context": "f.sW>llsbed \"\"'procedures ore DOI followed."
+    },
+    {
+      "name": "Established test procedures are not followed",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "f.sW>llsbed \"\"'procedures ore DOI followed."
+      },
+      "confidence": 0.92,
+      "context": "f.sW>llsbed \"\"'procedures ore DOI followed."
+    },
+    {
+      "name": "21 CFR 211.160(a)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.7,
+      "context": "f.sW>llsbed \"\"'procedures ore DOI followed."
+    },
+    {
+      "name": "Lot 1218000541",
+      "entity_type": "LOT",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "lv r momhonclmt!lmls \u00b7ngci.,Lot/#1218000541"
+    },
+    {
+      "name": "Visual inspection procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "the fum'i. visual uispcction procedure."
+    }
+  ],
+  "relations": [
+    {
+      "relation_type": "HAS_INSPECTION",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "FEI3013736415/2018-02-12..2018-03-05",
+      "confidence": 0.97,
+      "evidence": "2/ 12 /2018-3/5/?.018"
+    },
+    {
+      "relation_type": "RECEIVES_REPORT",
+      "source_entity": "James Boyer",
+      "target_entity": "FEI3013736415/2018-02-12..2018-03-05",
+      "confidence": 0.9,
+      "evidence": "J a::es Kilton Boyer. COO"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "James Boyer",
+      "confidence": 0.9,
+      "evidence": "J a::es Kilton Boyer. COO"
+    },
+    {
+      "relation_type": "INSPECTS",
+      "source_entity": "Jonathan Matrisciano",
+      "target_entity": "FEI3013736415/2018-02-12..2018-03-05",
+      "confidence": 0.9,
+      "evidence": "Jonathan C M.nr i.!:cJ. no, lnv,,nt i q;itor"
+    },
+    {
+      "relation_type": "INSPECTS",
+      "source_entity": "Dien Nguyen",
+      "target_entity": "FEI3013736415/2018-02-12..2018-03-05",
+      "confidence": 0.85,
+      "evidence": "Oi ~n ~l NquyPn , Inve:;t ig . t.01"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3013736415/2018-02-12..2018-03-05",
+      "target_entity": "FEI3013736415/2018-03-05/OBS1",
+      "confidence": 0.95,
+      "evidence": "The wrinco st:il:>1lity progmm for drug products docs not include rehnblc an<l meaningful tot methods."
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS1",
+      "target_entity": "The written stability program for drug products does not include reliable, meaningful and specific test methods",
+      "confidence": 0.92,
+      "evidence": "The wrinco st:il:>1lity progmm for drug products docs not include rehnblc an<l meaningful tot methods."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3013736415/2018-03-05/OBS1",
+      "target_entity": "21 CFR 211.166(a)(3)",
+      "confidence": 0.8,
+      "evidence": "The wrinco st:il:>1lity progmm for drug products docs not include rehnblc an<l meaningful tot methods.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "The written stability program for drug products does not include reliable, meaningful and specific test methods",
+      "target_entity": "21 CFR 211.166(a)(3)",
+      "confidence": 0.8,
+      "evidence": "The wrinco st:il:>1lity progmm for drug products docs not include rehnblc an<l meaningful tot methods."
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3013736415/2018-03-05/OBS1",
+      "target_entity": "Laboratory Control System",
+      "confidence": 0.8,
+      "evidence": "The wrinco st:il:>1lity progmm for drug products docs not include rehnblc an<l meaningful tot methods."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2018-03-05/OBS1",
+      "target_entity": "Stability Program",
+      "confidence": 0.85,
+      "evidence": "The wrinco st:il:>1lity progmm for drug products docs not include rehnblc an<l meaningful tot methods."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2018-03-05/OBS1",
+      "target_entity": "Method Validation",
+      "confidence": 0.7,
+      "evidence": "Your f um\u00b7s contract laboratory wa-. using an rn.:ippropriarc test method"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2018-03-05/OBS1",
+      "target_entity": "Investigations and OOS",
+      "confidence": 0.65,
+      "evidence": "Additionally, your finn fa.tied to perform an mv~tigation or nsk assessment into the imp:ict of using an"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS1",
+      "target_entity": "Rocuronium Bromide 10 mg/mL 5 mL syringe",
+      "confidence": 0.92,
+      "evidence": " in..,.alid poti:ncy test mcthud for Rocuronium Bromide tOmglml 5ml :-,yringc~."
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "Rocuronium Bromide 10 mg/mL 5 mL syringe",
+      "confidence": 0.92,
+      "evidence": " in..,.alid poti:ncy test mcthud for Rocuronium Bromide tOmglml 5ml :-,yringc~."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2018-03-05/OBS1",
+      "target_entity": "Stability program",
+      "confidence": 0.8,
+      "evidence": "The wrinco st:il:>1lity progmm for drug products docs not include rehnblc an<l meaningful tot methods."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2018-03-05/OBS1",
+      "target_entity": "Potency test method",
+      "confidence": 0.8,
+      "evidence": "Your f um\u00b7s contract laboratory wa-. using an rn.:ippropriarc test method"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2018-03-05/OBS1",
+      "target_entity": "Risk assessment",
+      "confidence": 0.7,
+      "evidence": "Additionally, your finn fa.tied to perform an mv~tigation or nsk assessment into the imp:ict of using an"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3013736415/2018-02-12..2018-03-05",
+      "target_entity": "FEI3013736415/2018-03-05/OBS2",
+      "confidence": 0.95,
+      "evidence": "~un.-s d~i&ned to prevent microbiological conramination of drug products (lUrportmg Lo be: !oo-terile"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS2",
+      "target_entity": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile did not include adequate validation of the aseptic and sterilization process",
+      "confidence": 0.92,
+      "evidence": "~un.-s d~i&ned to prevent microbiological conramination of drug products (lUrportmg Lo be: !oo-terile"
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3013736415/2018-03-05/OBS2",
+      "target_entity": "21 CFR 211.113(b)",
+      "confidence": 0.8,
+      "evidence": "~un.-s d~i&ned to prevent microbiological conramination of drug products (lUrportmg Lo be: !oo-terile",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile did not include adequate validation of the aseptic and sterilization process",
+      "target_entity": "21 CFR 211.113(b)",
+      "confidence": 0.8,
+      "evidence": "~un.-s d~i&ned to prevent microbiological conramination of drug products (lUrportmg Lo be: !oo-terile"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3013736415/2018-03-05/OBS2",
+      "target_entity": "Production System",
+      "confidence": 0.8,
+      "evidence": "~un.-s d~i&ned to prevent microbiological conramination of drug products (lUrportmg Lo be: !oo-terile"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2018-03-05/OBS2",
+      "target_entity": "Smoke Studies and Airflow",
+      "confidence": 0.85,
+      "evidence": "A rc\\\u2022iew of yuur dynamic smoke study\"' idcos found your"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2018-03-05/OBS2",
+      "target_entity": "Aseptic Practice",
+      "confidence": 0.85,
+      "evidence": "B. During lhe inl'pccnon of your firm. the following poor aseptic technique were obscned during"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2018-03-05/OBS2",
+      "target_entity": "Contamination Control",
+      "confidence": 0.65,
+      "evidence": "On 2/1412018, we obscn\u2022cd heavily soiled tacky mats l()(;:ltcd in the unclassified area in front of"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS2",
+      "target_entity": "Labetalol Hydrochloride 5 mg/mL 5 mL syringe",
+      "confidence": 0.85,
+      "evidence": "HCI 5mr/ml 5m l syringe.. lot~ l21800049S in hoodmD]"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "Labetalol Hydrochloride 5 mg/mL 5 mL syringe",
+      "confidence": 0.85,
+      "evidence": "HCI 5mr/ml 5m l syringe.. lot~ l21800049S in hoodmD]"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS2",
+      "target_entity": "Hydromorphone 1 mg/mL 1 mL syringe",
+      "confidence": 0.85,
+      "evidence": "durins the producuon of lly<lromotpbom: trng/ml I ml )'Tinges Lo:.#1218000556 m boOO"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "Hydromorphone 1 mg/mL 1 mL syringe",
+      "confidence": 0.85,
+      "evidence": "durins the producuon of lly<lromotpbom: trng/ml I ml )'Tinges Lo:.#1218000556 m boOO"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS2",
+      "target_entity": "Lot 1218000495",
+      "confidence": 0.85,
+      "evidence": "HCI 5mr/ml 5m l syringe.. lot~ l21800049S in hoodmD]"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1218000495",
+      "target_entity": "Labetalol Hydrochloride 5 mg/mL 5 mL syringe",
+      "confidence": 0.85,
+      "evidence": "HCI 5mr/ml 5m l syringe.. lot~ l21800049S in hoodmD]"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS2",
+      "target_entity": "Lot 1218000556",
+      "confidence": 0.88,
+      "evidence": "durins the producuon of lly<lromotpbom: trng/ml I ml )'Tinges Lo:.#1218000556 m boOO"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1218000556",
+      "target_entity": "Hydromorphone 1 mg/mL 1 mL syringe",
+      "confidence": 0.88,
+      "evidence": "durins the producuon of lly<lromotpbom: trng/ml I ml )'Tinges Lo:.#1218000556 m boOO"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS2",
+      "target_entity": "Lot 1218000547",
+      "confidence": 0.88,
+      "evidence": "production ofllydromorpboac lmglml lml syrmgc:i Lor#l218000547."
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1218000547",
+      "target_entity": "Hydromorphone 1 mg/mL 1 mL syringe",
+      "confidence": 0.88,
+      "evidence": "production ofllydromorpboac lmglml lml syrmgc:i Lor#l218000547."
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS2",
+      "target_entity": "ISO 5 laminar airflow workstation",
+      "confidence": 0.88,
+      "evidence": "Hoods (LAH ls) lacks an a.'>Sessm..:nt o~:sit flow pancros under"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS2",
+      "target_entity": "ISO 8 anteroom",
+      "confidence": 0.8,
+      "evidence": "the pre-gownmg rooms and the tm-.bagging room (ISO 8 areas) where product-. and gownmg"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS2",
+      "target_entity": "Unclassified area",
+      "confidence": 0.8,
+      "evidence": "On 2/1412018, we obscn\u2022cd heavily soiled tacky mats l()(;:ltcd in the unclassified area in front of"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS2",
+      "target_entity": "Tacky mat",
+      "confidence": 0.85,
+      "evidence": "On 2/1412018, we obscn\u2022cd heavily soiled tacky mats l()(;:ltcd in the unclassified area in front of"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2018-03-05/OBS2",
+      "target_entity": "Smoke study",
+      "confidence": 0.88,
+      "evidence": "A rc\\\u2022iew of yuur dynamic smoke study\"' idcos found your"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2018-03-05/OBS2",
+      "target_entity": "Video recording",
+      "confidence": 0.7,
+      "evidence": "On 2123/2018. we reviewed the v1doo ~prurcd on 2120/2018 by the firm \u00b7s camera for"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3013736415/2018-02-12..2018-03-05",
+      "target_entity": "FEI3013736415/2018-03-05/OBS3",
+      "confidence": 0.95,
+      "evidence": "There is a failure to thoroughly ruview any unexplamcd dis.<..n:pancy whcthct or not the batch has bc~n"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS3",
+      "target_entity": "There is a failure to thoroughly review any unexplained discrepancy whether or not the batch has been already distributed",
+      "confidence": 0.92,
+      "evidence": "There is a failure to thoroughly ruview any unexplamcd dis.<..n:pancy whcthct or not the batch has bc~n"
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3013736415/2018-03-05/OBS3",
+      "target_entity": "21 CFR 211.192",
+      "confidence": 0.75,
+      "evidence": "There is a failure to thoroughly ruview any unexplamcd dis.<..n:pancy whcthct or not the batch has bc~n",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "There is a failure to thoroughly review any unexplained discrepancy whether or not the batch has been already distributed",
+      "target_entity": "21 CFR 211.192",
+      "confidence": 0.75,
+      "evidence": "There is a failure to thoroughly ruview any unexplamcd dis.<..n:pancy whcthct or not the batch has bc~n"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3013736415/2018-03-05/OBS3",
+      "target_entity": "Quality System",
+      "confidence": 0.75,
+      "evidence": "There is a failure to thoroughly ruview any unexplamcd dis.<..n:pancy whcthct or not the batch has bc~n"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2018-03-05/OBS3",
+      "target_entity": "Investigations and OOS",
+      "confidence": 0.85,
+      "evidence": "There is a failure to thoroughly ruview any unexplamcd dis.<..n:pancy whcthct or not the batch has bc~n"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2018-03-05/OBS3",
+      "target_entity": "Environmental Monitoring",
+      "confidence": 0.75,
+      "evidence": "located in Compound.in Room[QJIQ] >n L>:iy 2 of your Envi.ronmcnrol Monit()ring"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS3",
+      "target_entity": "ISO 5 laminar airflow workstation",
+      "confidence": 0.85,
+      "evidence": "firm fuilcd to mvestisntc an exoccdcd non-vuiblc particle count limit for ISO 5 LA ... H, E.quipmel'lt"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2018-03-05/OBS3",
+      "target_entity": "Environmental monitoring program",
+      "confidence": 0.75,
+      "evidence": "located in Compound.in Room[QJIQ] >n L>:iy 2 of your Envi.ronmcnrol Monit()ring"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3013736415/2018-02-12..2018-03-05",
+      "target_entity": "FEI3013736415/2018-03-05/OBS4",
+      "confidence": 0.95,
+      "evidence": "As.epue processing areas are deficient rcg;uding the S)' tem for monitoring C.\"tl'\"'imnmental conditions"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS4",
+      "target_entity": "Aseptic processing areas are deficient regarding the system for monitoring environmental conditions",
+      "confidence": 0.92,
+      "evidence": "As.epue processing areas are deficient rcg;uding the S)' tem for monitoring C.\"tl'\"'imnmental conditions"
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3013736415/2018-03-05/OBS4",
+      "target_entity": "21 CFR 211.42(c)(10)(iv)",
+      "confidence": 0.87,
+      "evidence": "As.epue processing areas are deficient rcg;uding the S)' tem for monitoring C.\"tl'\"'imnmental conditions",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Aseptic processing areas are deficient regarding the system for monitoring environmental conditions",
+      "target_entity": "21 CFR 211.42(c)(10)(iv)",
+      "confidence": 0.87,
+      "evidence": "As.epue processing areas are deficient rcg;uding the S)' tem for monitoring C.\"tl'\"'imnmental conditions"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3013736415/2018-03-05/OBS4",
+      "target_entity": "Facilities and Equipment System",
+      "confidence": 0.85,
+      "evidence": "As.epue processing areas are deficient rcg;uding the S)' tem for monitoring C.\"tl'\"'imnmental conditions"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2018-03-05/OBS4",
+      "target_entity": "Environmental Monitoring",
+      "confidence": 0.88,
+      "evidence": "As.epue processing areas are deficient rcg;uding the S)' tem for monitoring C.\"tl'\"'imnmental conditions"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2018-03-05/OBS4",
+      "target_entity": "HVAC and Pressure Differentials",
+      "confidence": 0.8,
+      "evidence": "A. Yout firm docs not routinely monitor and documetlt the diffcrcnnaJ pres..'ures between the ISO 7"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2018-03-05/OBS4",
+      "target_entity": "Written Procedures",
+      "confidence": 0.6,
+      "evidence": "B. Your firm did oot follow the procedure \"F nv1mnmcnt3.I 3nd Personnel Monitoring ofClac;s1f'icd"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS4",
+      "target_entity": "Fentanyl 50 mcg/mL syringe",
+      "confidence": 0.85,
+      "evidence": "Areas\" SOP LA R..007-W, Rcvisiou 9 l-or cxampl, , .ng the production offcnt.m yl 50mcg/mi"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "Fentanyl 50 mcg/mL syringe",
+      "confidence": 0.85,
+      "evidence": "Areas\" SOP LA R..007-W, Rcvisiou 9 l-or cxampl, , .ng the production offcnt.m yl 50mcg/mi"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS4",
+      "target_entity": "ISO 7 cleanroom",
+      "confidence": 0.85,
+      "evidence": "A. Yout firm docs not routinely monitor and documetlt the diffcrcnnaJ pres..'ures between the ISO 7"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS4",
+      "target_entity": "ISO 5 laminar airflow workstation",
+      "confidence": 0.85,
+      "evidence": "syringes in Roor r Bon 2J 15/2018, we obscrvcd-            tthng platC\" placed u1s1de the I 0 5 LA FH"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2018-03-05/OBS4",
+      "target_entity": "Environmental and personnel monitoring procedure",
+      "confidence": 0.88,
+      "evidence": "B. Your firm did oot follow the procedure \"F nv1mnmcnt3.I 3nd Personnel Monitoring ofClac;s1f'icd"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2018-03-05/OBS4",
+      "target_entity": "Differential pressure record",
+      "confidence": 0.7,
+      "evidence": "A. Yout firm docs not routinely monitor and documetlt the diffcrcnnaJ pres..'ures between the ISO 7"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2018-03-05/OBS4",
+      "target_entity": "Environmental monitoring program",
+      "confidence": 0.75,
+      "evidence": "syringes in Roor r Bon 2J 15/2018, we obscrvcd-            tthng platC\" placed u1s1de the I 0 5 LA FH"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3013736415/2018-02-12..2018-03-05",
+      "target_entity": "FEI3013736415/2018-03-05/OBS5",
+      "confidence": 0.95,
+      "evidence": "C\\1ch lot ofcomponents.. drug product conro.incrs and closures is not '\\vtthhcld from use until the lot bas"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS5",
+      "target_entity": "Each lot of components, drug product containers, and closures is not withheld from use until the lot has been sampled, tested, examined, and released by the quality control unit",
+      "confidence": 0.92,
+      "evidence": "C\\1ch lot ofcomponents.. drug product conro.incrs and closures is not '\\vtthhcld from use until the lot bas"
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3013736415/2018-03-05/OBS5",
+      "target_entity": "21 CFR 211.84(a)",
+      "confidence": 0.87,
+      "evidence": "C\\1ch lot ofcomponents.. drug product conro.incrs and closures is not '\\vtthhcld from use until the lot bas",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Each lot of components, drug product containers, and closures is not withheld from use until the lot has been sampled, tested, examined, and released by the quality control unit",
+      "target_entity": "21 CFR 211.84(a)",
+      "confidence": 0.87,
+      "evidence": "C\\1ch lot ofcomponents.. drug product conro.incrs and closures is not '\\vtthhcld from use until the lot bas"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3013736415/2018-03-05/OBS5",
+      "target_entity": "Materials System",
+      "confidence": 0.85,
+      "evidence": "C\\1ch lot ofcomponents.. drug product conro.incrs and closures is not '\\vtthhcld from use until the lot bas"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2018-03-05/OBS5",
+      "target_entity": "Component Testing",
+      "confidence": 0.88,
+      "evidence": "C\\1ch lot ofcomponents.. drug product conro.incrs and closures is not '\\vtthhcld from use until the lot bas"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2018-03-05/OBS5",
+      "target_entity": "Sterility and Endotoxin Testing",
+      "confidence": 0.7,
+      "evidence": "rclea.-;ing lhem for use. and does not review the Certificate of Analysi.<; (CoA..c;) for th~c items to ensure"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2018-03-05/OBS5",
+      "target_entity": "Certificate of analysis",
+      "confidence": 0.85,
+      "evidence": "rclea.-;ing lhem for use. and does not review the Certificate of Analysi.<; (CoA..c;) for th~c items to ensure"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3013736415/2018-02-12..2018-03-05",
+      "target_entity": "FEI3013736415/2018-03-05/OBS6",
+      "confidence": 0.95,
+      "evidence": "Records are not kept for the maintca.an<X: and inspection of <Xjuipmcnt"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS6",
+      "target_entity": "Records are not kept for the maintenance and inspection of equipment",
+      "confidence": 0.92,
+      "evidence": "Records are not kept for the maintca.an<X: and inspection of <Xjuipmcnt"
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3013736415/2018-03-05/OBS6",
+      "target_entity": "21 CFR 211.67(c)",
+      "confidence": 0.87,
+      "evidence": "Records are not kept for the maintca.an<X: and inspection of <Xjuipmcnt",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Records are not kept for the maintenance and inspection of equipment",
+      "target_entity": "21 CFR 211.67(c)",
+      "confidence": 0.87,
+      "evidence": "Records are not kept for the maintca.an<X: and inspection of <Xjuipmcnt"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3013736415/2018-03-05/OBS6",
+      "target_entity": "Facilities and Equipment System",
+      "confidence": 0.85,
+      "evidence": "Records are not kept for the maintca.an<X: and inspection of <Xjuipmcnt"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2018-03-05/OBS6",
+      "target_entity": "Equipment Qualification",
+      "confidence": 0.65,
+      "evidence": "Records are not kept for the maintca.an<X: and inspection of <Xjuipmcnt"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2018-03-05/OBS6",
+      "target_entity": "Component Testing",
+      "confidence": 0.6,
+      "evidence": ":md docs oot review a C.\".crtificatc of An:il . 1s for these items o ensure thcv meet vour re u ircmcnts for"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2018-03-05/OBS6",
+      "target_entity": "Certificate of analysis",
+      "confidence": 0.8,
+      "evidence": ":md docs oot review a C.\".crtificatc of An:il . 1s for these items o ensure thcv meet vour re u ircmcnts for"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2018-03-05/OBS6",
+      "target_entity": "Equipment maintenance and inspection record",
+      "confidence": 0.65,
+      "evidence": "Records are not kept for the maintca.an<X: and inspection of <Xjuipmcnt"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3013736415/2018-02-12..2018-03-05",
+      "target_entity": "FEI3013736415/2018-03-05/OBS7",
+      "confidence": 0.95,
+      "evidence": "Aseptic processing areas arc deficient regarding the system for clC3lling and d.ismfcctlng. me room and"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS7",
+      "target_entity": "Aseptic processing areas are deficient regarding the system for cleaning and disinfecting the room and equipment to produce aseptic conditions",
+      "confidence": 0.92,
+      "evidence": "Aseptic processing areas arc deficient regarding the system for clC3lling and d.ismfcctlng. me room and"
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3013736415/2018-03-05/OBS7",
+      "target_entity": "21 CFR 211.42(c)(10)(v)",
+      "confidence": 0.87,
+      "evidence": "Aseptic processing areas arc deficient regarding the system for clC3lling and d.ismfcctlng. me room and",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Aseptic processing areas are deficient regarding the system for cleaning and disinfecting the room and equipment to produce aseptic conditions",
+      "target_entity": "21 CFR 211.42(c)(10)(v)",
+      "confidence": 0.87,
+      "evidence": "Aseptic processing areas arc deficient regarding the system for clC3lling and d.ismfcctlng. me room and"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3013736415/2018-03-05/OBS7",
+      "target_entity": "Facilities and Equipment System",
+      "confidence": 0.85,
+      "evidence": "Aseptic processing areas arc deficient regarding the system for clC3lling and d.ismfcctlng. me room and"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2018-03-05/OBS7",
+      "target_entity": "Cleaning and Disinfection",
+      "confidence": 0.88,
+      "evidence": "Aseptic processing areas arc deficient regarding the system for clC3lling and d.ismfcctlng. me room and"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2018-03-05/OBS7",
+      "target_entity": "Written Procedures",
+      "confidence": 0.6,
+      "evidence": "\"Cleaning of CJa.ii.ified Areas\" SOP COM 002 \" , RC\\\u00b7ision 3, by failing to docwnt..\u2022nl the contact tunes"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS7",
+      "target_entity": "ISO 7 cleanroom",
+      "confidence": 0.6,
+      "evidence": "Your firm failed lo qualify ~br S3rutl.Z!Dg the clC3n room.;; when u.\\ing sterile"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2018-03-05/OBS7",
+      "target_entity": "Cleaning procedure",
+      "confidence": 0.88,
+      "evidence": "\"Cleaning of CJa.ii.ified Areas\" SOP COM 002 \" , RC\\\u00b7ision 3, by failing to docwnt..\u2022nl the contact tunes"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2018-03-05/OBS7",
+      "target_entity": "Cleaning logbook",
+      "confidence": 0.75,
+      "evidence": "of the dismfocClJlr usod m your clcanin~nplc, )our firm did not document the"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2018-03-05/OBS7",
+      "target_entity": "Disinfectant qualification",
+      "confidence": 0.65,
+      "evidence": "Your firm failed lo qualify ~br S3rutl.Z!Dg the clC3n room.;; when u.\\ing sterile"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3013736415/2018-02-12..2018-03-05",
+      "target_entity": "FEI3013736415/2018-03-05/OBS8",
+      "confidence": 0.95,
+      "evidence": "lluildingc; 1Lo;.cd m rhc manufactunns. procel>Sing. pac~ <ind holding ofa drop product are oot"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS8",
+      "target_entity": "Buildings used in the manufacturing, processing, packing and holding of a drug product are not maintained in a good state of repair",
+      "confidence": 0.92,
+      "evidence": "lluildingc; 1Lo;.cd m rhc manufactunns. procel>Sing. pac~ <ind holding ofa drop product are oot"
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3013736415/2018-03-05/OBS8",
+      "target_entity": "21 CFR 211.58",
+      "confidence": 0.87,
+      "evidence": "lluildingc; 1Lo;.cd m rhc manufactunns. procel>Sing. pac~ <ind holding ofa drop product are oot",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Buildings used in the manufacturing, processing, packing and holding of a drug product are not maintained in a good state of repair",
+      "target_entity": "21 CFR 211.58",
+      "confidence": 0.87,
+      "evidence": "lluildingc; 1Lo;.cd m rhc manufactunns. procel>Sing. pac~ <ind holding ofa drop product are oot"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3013736415/2018-03-05/OBS8",
+      "target_entity": "Facilities and Equipment System",
+      "confidence": 0.85,
+      "evidence": "lluildingc; 1Lo;.cd m rhc manufactunns. procel>Sing. pac~ <ind holding ofa drop product are oot"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2018-03-05/OBS8",
+      "target_entity": "Facility Maintenance",
+      "confidence": 0.9,
+      "evidence": "lluildingc; 1Lo;.cd m rhc manufactunns. procel>Sing. pac~ <ind holding ofa drop product are oot"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS8",
+      "target_entity": "ISO 7 cleanroom",
+      "confidence": 0.85,
+      "evidence": "A. Tbc wp of the doona;ay betw1.'t.'11ISO 7 Compounding Room-"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS8",
+      "target_entity": "ISO 7 anteroom",
+      "confidence": 0.8,
+      "evidence": "md ISO 7 Ante RooaWJJQ]"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS8",
+      "target_entity": "De-gown airlock",
+      "confidence": 0.8,
+      "evidence": "nd lSO 718 airlock De-Gown lfoo rrLQJIQJ"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS8",
+      "target_entity": "HEPA filter",
+      "confidence": 0.85,
+      "evidence": "I>. The HEPA filters oumbc~oc:ted in ISO 7 CompoWlding R~re"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3013736415/2018-02-12..2018-03-05",
+      "target_entity": "FEI3013736415/2018-03-05/OBS9",
+      "confidence": 0.95,
+      "evidence": "Tcstmg and release of drug product for disttibut1on do not include appropri:ttc lnlxm1tory dctcnn.in:ltion"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS9",
+      "target_entity": "Testing and release of drug product for distribution do not include appropriate laboratory determination of satisfactory conformance to the final specifications and identity and strength of each active ingredient prior to release",
+      "confidence": 0.92,
+      "evidence": "Tcstmg and release of drug product for disttibut1on do not include appropri:ttc lnlxm1tory dctcnn.in:ltion"
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3013736415/2018-03-05/OBS9",
+      "target_entity": "21 CFR 211.165(a)",
+      "confidence": 0.8,
+      "evidence": "Tcstmg and release of drug product for disttibut1on do not include appropri:ttc lnlxm1tory dctcnn.in:ltion",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Testing and release of drug product for distribution do not include appropriate laboratory determination of satisfactory conformance to the final specifications and identity and strength of each active ingredient prior to release",
+      "target_entity": "21 CFR 211.165(a)",
+      "confidence": 0.8,
+      "evidence": "Tcstmg and release of drug product for disttibut1on do not include appropri:ttc lnlxm1tory dctcnn.in:ltion"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3013736415/2018-03-05/OBS9",
+      "target_entity": "Laboratory Control System",
+      "confidence": 0.8,
+      "evidence": "Tcstmg and release of drug product for disttibut1on do not include appropri:ttc lnlxm1tory dctcnn.in:ltion"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2018-03-05/OBS9",
+      "target_entity": "Release Testing",
+      "confidence": 0.88,
+      "evidence": "Tcstmg and release of drug product for disttibut1on do not include appropri:ttc lnlxm1tory dctcnn.in:ltion"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2018-03-05/OBS9",
+      "target_entity": "Stability Program",
+      "confidence": 0.6,
+      "evidence": "Your firm only performs drug prodU<~ poteney 1eSting during <\"\"h product' s initial stability"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2018-03-05/OBS9",
+      "target_entity": "Stability study",
+      "confidence": 0.75,
+      "evidence": "Your firm only performs drug prodU<~ poteney 1eSting during <\"\"h product' s initial stability"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3013736415/2018-02-12..2018-03-05",
+      "target_entity": "FEI3013736415/2018-03-05/OBS10",
+      "confidence": 0.95,
+      "evidence": "The rcspons:i:bllitie:s and procedure$ applicable co tbc quality control u.OOt are not fully fo!Joy,\u00b7cd."
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS10",
+      "target_entity": "The responsibilities and procedures applicable to the quality control unit are not fully followed",
+      "confidence": 0.92,
+      "evidence": "The rcspons:i:bllitie:s and procedure$ applicable co tbc quality control u.OOt are not fully fo!Joy,\u00b7cd."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3013736415/2018-03-05/OBS10",
+      "target_entity": "21 CFR 211.22(d)",
+      "confidence": 0.87,
+      "evidence": "The rcspons:i:bllitie:s and procedure$ applicable co tbc quality control u.OOt are not fully fo!Joy,\u00b7cd.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "The responsibilities and procedures applicable to the quality control unit are not fully followed",
+      "target_entity": "21 CFR 211.22(d)",
+      "confidence": 0.87,
+      "evidence": "The rcspons:i:bllitie:s and procedure$ applicable co tbc quality control u.OOt are not fully fo!Joy,\u00b7cd."
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3013736415/2018-03-05/OBS10",
+      "target_entity": "Quality System",
+      "confidence": 0.85,
+      "evidence": "The rcspons:i:bllitie:s and procedure$ applicable co tbc quality control u.OOt are not fully fo!Joy,\u00b7cd."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2018-03-05/OBS10",
+      "target_entity": "Quality Unit Oversight",
+      "confidence": 0.85,
+      "evidence": "The rcspons:i:bllitie:s and procedure$ applicable co tbc quality control u.OOt are not fully fo!Joy,\u00b7cd."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2018-03-05/OBS10",
+      "target_entity": "Labeling Control",
+      "confidence": 0.85,
+      "evidence": "A Your firm tililcd to foUow y<:IUT ls.be! control pnx:.edm'cs which eosutt the correct infonmiion is"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2018-03-05/OBS10",
+      "target_entity": "Batch Records",
+      "confidence": 0.6,
+      "evidence": "B. 0.. 2/l.ll2018, WC 00...Ved Form Ul--024-W \"Packaging Liae C1cmance l..og\" for inspccrioo1"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS10",
+      "target_entity": "Labetalol Hydrochloride 5 mg/mL 4 mL syringe",
+      "confidence": 0.85,
+      "evidence": "Sm&'Jnl 4ml syringes, l..ot #1217000213, wu in<orrectly lobclcd with a C<lmpOUftding date of"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3013736415)",
+      "target_entity": "Labetalol Hydrochloride 5 mg/mL 4 mL syringe",
+      "confidence": 0.85,
+      "evidence": "Sm&'Jnl 4ml syringes, l..ot #1217000213, wu in<orrectly lobclcd with a C<lmpOUftding date of"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS10",
+      "target_entity": "Lot 1217000213",
+      "confidence": 0.9,
+      "evidence": "Sm&'Jnl 4ml syringes, l..ot #1217000213, wu in<orrectly lobclcd with a C<lmpOUftding date of"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 1217000213",
+      "target_entity": "Labetalol Hydrochloride 5 mg/mL 4 mL syringe",
+      "confidence": 0.9,
+      "evidence": "Sm&'Jnl 4ml syringes, l..ot #1217000213, wu in<orrectly lobclcd with a C<lmpOUftding date of"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS10",
+      "target_entity": "Inspection line",
+      "confidence": 0.75,
+      "evidence": "line ournber 2 and 8 wore missing lllc verifier's iuirials ml dates."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2018-03-05/OBS10",
+      "target_entity": "Label control procedure",
+      "confidence": 0.85,
+      "evidence": "A Your firm tililcd to foUow y<:IUT ls.be! control pnx:.edm'cs which eosutt the correct infonmiion is"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2018-03-05/OBS10",
+      "target_entity": "Packaging line clearance log",
+      "confidence": 0.88,
+      "evidence": "B. 0.. 2/l.ll2018, WC 00...Ved Form Ul--024-W \"Packaging Liae C1cmance l..og\" for inspccrioo1"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3013736415/2018-02-12..2018-03-05",
+      "target_entity": "FEI3013736415/2018-03-05/OBS11",
+      "confidence": 0.95,
+      "evidence": "f.sW>llsbed \"\"'procedures ore DOI followed."
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS11",
+      "target_entity": "Established test procedures are not followed",
+      "confidence": 0.92,
+      "evidence": "f.sW>llsbed \"\"'procedures ore DOI followed."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3013736415/2018-03-05/OBS11",
+      "target_entity": "21 CFR 211.160(a)",
+      "confidence": 0.7,
+      "evidence": "f.sW>llsbed \"\"'procedures ore DOI followed.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Established test procedures are not followed",
+      "target_entity": "21 CFR 211.160(a)",
+      "confidence": 0.7,
+      "evidence": "f.sW>llsbed \"\"'procedures ore DOI followed."
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3013736415/2018-03-05/OBS11",
+      "target_entity": "Laboratory Control System",
+      "confidence": 0.65,
+      "evidence": "f.sW>llsbed \"\"'procedures ore DOI followed."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2018-03-05/OBS11",
+      "target_entity": "Written Procedures",
+      "confidence": 0.7,
+      "evidence": "f.sW>llsbed \"\"'procedures ore DOI followed."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3013736415/2018-03-05/OBS11",
+      "target_entity": "Release Testing",
+      "confidence": 0.6,
+      "evidence": "On 212312018, WI! ob:st!tvcJ an Ul.Spcetor on linl i crfonning finished product 'isua1 inspection of"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS11",
+      "target_entity": "Lot 1218000541",
+      "confidence": 0.8,
+      "evidence": "lv r momhonclmt!lmls \u00b7ngci.,Lot/#1218000541"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3013736415/2018-03-05/OBS11",
+      "target_entity": "Inspection line",
+      "confidence": 0.7,
+      "evidence": "On 212312018, WI! ob:st!tvcJ an Ul.Spcetor on linl i crfonning finished product 'isua1 inspection of"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3013736415/2018-03-05/OBS11",
+      "target_entity": "Visual inspection procedure",
+      "confidence": 0.85,
+      "evidence": "the fum'i. visual uispcction procedure."
+    }
+  ],
+  "cost_usd": 0,
+  "model_used": "claude-subagent",
+  "domain_name": "fda-483",
+  "chunk_size": 0,
+  "extracted_at": "2026-12-01T22:20:13.697736+00:00",
+  "error": null
+}

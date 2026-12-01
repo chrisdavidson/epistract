@@ -1,0 +1,1830 @@
+{
+  "document_id": "483_fei3010683157_2015_07_10_sca_pharmaceuticals_llc_88411",
+  "document_path": "",
+  "chunks_processed": 1,
+  "entities": [
+    {
+      "name": "SCA Pharmaceuticals (FEI 3010683157)",
+      "entity_type": "ESTABLISHMENT",
+      "attributes": {
+        "fei": "3010683157",
+        "firm_name_printed": "SCA Pharmaceuticals, LLC",
+        "address": "8821 Knoedl Ct",
+        "city": "Little Rock",
+        "state": "AR",
+        "zip": "72205-4600",
+        "country": "USA",
+        "establishment_type": "Outsourcing Facility"
+      },
+      "confidence": 0.98,
+      "context": "SCA Pha rmaceuticals , LLC                                                   8821 Knoedl Court"
+    },
+    {
+      "name": "FEI3010683157/2014-03-17..2014-04-01",
+      "entity_type": "INSPECTION",
+      "attributes": {
+        "start_date": "2014-03-17",
+        "end_date": "2014-04-01",
+        "issue_date": "2014-04-01",
+        "district": "Dallas, TX",
+        "observation_count": 8,
+        "record_type": "483",
+        "record_date": "2015-07-10"
+      },
+      "confidence": 0.97,
+      "context": "03/17/2014 - 0 4 /01/201 4*"
+    },
+    {
+      "name": "Roy Graves",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_official",
+        "title": "Chief Executive Officer",
+        "name_printed": "Roy Eugene Graves"
+      },
+      "confidence": 0.95,
+      "context": "TO:          Roy Eugene Graves , Chief Executive Officer"
+    },
+    {
+      "name": "Zachery Miller",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "investigator",
+        "title": "Investigator",
+        "name_printed": "Zachery L. Miller"
+      },
+      "confidence": 0.95,
+      "context": "SEE REVERSE                   Zachery L . Miller , I nvest i gator"
+    },
+    {
+      "name": "FEI3010683157/2014-04-01/OBS1",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "1",
+        "headline": "Buildings used in the manufacture, processing, packing or holding of drug products are not maintained in a clean and sanitary condition",
+        "evidence_summary": "On 3/17/2014 multiple white residue splatters were observed on the grates protecting the HEPA filters, directly above the work surface, in ISO 5 laminar flow hoods 16E and 16F while sterile injectables (incl. Cefazolin lot 20140317@4) were being compounded.",
+        "record_type": "483",
+        "redacted": true,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "Buildings used in the manufacture, processing, packing or holding ofdrug products are not maintained in a c lean and sanitary"
+    },
+    {
+      "name": "Buildings used in the manufacture, processing, packing or holding of drug products are not maintained in a clean and sanitary condition",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Buildings used in the manufacture, processing, packing or holding ofdrug products are not maintained in a clean and sanitary condition."
+      },
+      "confidence": 0.95,
+      "context": "Buildings used in the manufacture, processing, packing or holding ofdrug products are not maintained in a c lean and sanitary"
+    },
+    {
+      "name": "21 CFR 211.56(a)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.85,
+      "context": "Buildings used in the manufacture, processing, packing or holding ofdrug products are not maintained in a c lean and sanitary"
+    },
+    {
+      "name": "Facilities and Equipment System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "Buildings used in the manufacture, processing, packing or holding ofdrug products are not maintained in a c lean and sanitary"
+    },
+    {
+      "name": "Cleaning and Disinfection",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.75,
+      "context": "In Hood 16E: Above the work surface and directly below the hood's HEPA filter, multiple white residue"
+    },
+    {
+      "name": "Insanitary Conditions",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.65,
+      "context": "In Hood 16E: Above the work surface and directly below the hood's HEPA filter, multiple white residue"
+    },
+    {
+      "name": "ISO 5 laminar airflow workstation",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "identifier": "hoods 16E, 16F"
+      },
+      "confidence": 0.95,
+      "context": "On March 17th, 2014, during an inspection of the ISO 5 Laminar flo w hood in Room    (ISO 7), we"
+    },
+    {
+      "name": "HEPA filter",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "kind": "equipment"
+      },
+      "confidence": 0.9,
+      "context": "In Hood 16E: Above the work surface and directly below the hood's HEPA filter, multiple white residue"
+    },
+    {
+      "name": "ISO 7 cleanroom",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "On March 17th, 2014, during an inspection of the ISO 5 Laminar flo w hood in Room    (ISO 7), we"
+    },
+    {
+      "name": "Cefazolin 3 g in Sodium Chloride 0.9% 100 mL intravenous piggyback bag",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "cefazolin",
+        "strength": "3 g/100 mL",
+        "dosage_form": "intravenous piggyback bag",
+        "name_printed": "Cefazolin 3 grams in sodium chloride 0.9%, 100 mL intraveneous piggyback bags",
+        "product_type": "drug"
+      },
+      "confidence": 0.92,
+      "context": "Cefazolin 3 grams in sodium chloride 0.9%, 100 mL intraveneous piggyback bags, Lot No. 20 140317@4 , was being compow1ded at the time"
+    },
+    {
+      "name": "Lot 20140317@4",
+      "entity_type": "LOT",
+      "attributes": {
+        "lot_printed": "20 140317@4"
+      },
+      "confidence": 0.92,
+      "context": "Cefazolin 3 grams in sodium chloride 0.9%, 100 mL intraveneous piggyback bags, Lot No. 20 140317@4 , was being compow1ded at the time"
+    },
+    {
+      "name": "FEI3010683157/2014-04-01/OBS2",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "2",
+        "headline": "Aseptic processing areas are deficient regarding systems for maintaining any equipment used to control the aseptic conditions",
+        "evidence_summary": "HEPA filters in the ISO 7 and ISO 8 cleanrooms were not leak tested at the 5/1/2013 and 11/25/2013 certifications; magnehelic differential pressure gauges were never calibrated, one ISO 7 room has no gauge, daily pressure excursions 12/13/2013-3/20/2014 were not investigated, and static-only pressure recording is inadequate.",
+        "sub_items": "i, ii, iii",
+        "record_type": "483",
+        "redacted": true,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "Aseptic processing areas are deficient regarding systems for maintaining any equipment used to control the aseptic"
+    },
+    {
+      "name": "Aseptic processing areas are deficient regarding systems for maintaining any equipment used to control the aseptic conditions",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Aseptic processing areas are deficient regarding systems for maintaining any equipment used to control the aseptic conditions."
+      },
+      "confidence": 0.95,
+      "context": "Aseptic processing areas are deficient regarding systems for maintaining any equipment used to control the aseptic"
+    },
+    {
+      "name": "21 CFR 211.42(c)(10)(vi)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.85,
+      "context": "Aseptic processing areas are deficient regarding systems for maintaining any equipment used to control the aseptic"
+    },
+    {
+      "name": "HVAC and Pressure Differentials",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "1.           The HEPA filters in your ISO 7 (surrounding the ISO 5 hoods) and ISO 8 clean rooms were"
+    },
+    {
+      "name": "Equipment Qualification",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "111.        None of your firm's magnehelic differential pressure gauges used to quantitatively evaluate"
+    },
+    {
+      "name": "Investigations and OOS",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.6,
+      "context": "Further, there is no evidence of your firm's investigations into daily logs ofO.Ol inches of"
+    },
+    {
+      "name": "ISO 8 cleanroom",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "1.           The HEPA filters in your ISO 7 (surrounding the ISO 5 hoods) and ISO 8 clean rooms were"
+    },
+    {
+      "name": "Differential pressure gauge",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "kind": "equipment",
+        "type": "magnehelic"
+      },
+      "confidence": 0.92,
+      "context": "111.        None of your firm's magnehelic differential pressure gauges used to quantitatively evaluate"
+    },
+    {
+      "name": "Cleanroom certification",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "not leak tested during your last two ISO certification inspections on 5/ 1/2013 and"
+    },
+    {
+      "name": "Differential pressure log",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "Further, there is no evidence of your firm's investigations into daily logs ofO.Ol inches of"
+    },
+    {
+      "name": "FEI3010683157/2014-04-01/OBS3",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "3",
+        "headline": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile do not include adequate validation of the sterilization process",
+        "evidence_summary": "No daily active viable air or work-surface sampling in the ISO 5 hoods during production, and no documented dynamic smoke studies demonstrating unidirectional airflow during sterile compounding.",
+        "record_type": "483",
+        "redacted": false,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile do not include"
+    },
+    {
+      "name": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile did not include adequate validation of the aseptic and sterilization process",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile do not include adequate validation of the sterilization process."
+      },
+      "confidence": 0.95,
+      "context": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile do not include"
+    },
+    {
+      "name": "21 CFR 211.113(b)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.8,
+      "context": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile do not include"
+    },
+    {
+      "name": "Production System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile do not include"
+    },
+    {
+      "name": "Environmental Monitoring",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "During periods of production in the ISO 5 hoods, your firm does not conduct active viable air"
+    },
+    {
+      "name": "Smoke Studies and Airflow",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "smoke studies conducted under dynamic conditions to indicate adequate unidirectional air control during"
+    },
+    {
+      "name": "Media Fills and Process Simulation",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.5,
+      "context": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile do not include"
+    },
+    {
+      "name": "Environmental monitoring program",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "During periods of production in the ISO 5 hoods, your firm does not conduct active viable air"
+    },
+    {
+      "name": "Smoke study",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "missing": true
+      },
+      "confidence": 0.85,
+      "context": "Further, your firm has no documentation of"
+    },
+    {
+      "name": "FEI3010683157/2014-04-01/OBS4",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "4",
+        "headline": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has already been distributed",
+        "evidence_summary": "Particles found in Papaverine vials were destroyed without investigation and the lots released; particulate found during RCA 14-017 of fentanyl/atropine sterility failures was not investigated; 24 OOS sterility failures in January 2014 were attributed to lab error without facility-wide root cause, and 11 had no root cause before product was rejected/destroyed.",
+        "sub_items": "i, ii, iii",
+        "record_type": "483",
+        "redacted": false,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to"
+    },
+    {
+      "name": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been a!Jeady distributed."
+      },
+      "confidence": 0.95,
+      "context": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to"
+    },
+    {
+      "name": "21 CFR 211.192",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.85,
+      "context": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to"
+    },
+    {
+      "name": "Quality System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to"
+    },
+    {
+      "name": "CAPA Effectiveness",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.75,
+      "context": "corrective/preventative actions, follow-up (verification) and conclusions throughout the"
+    },
+    {
+      "name": "Sterility and Endotoxin Testing",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.6,
+      "context": "Out-of-specification (008) sterility results were not investigated fully in order to"
+    },
+    {
+      "name": "Papaverine Hydrochloride 30 mg/mL in 10 mL Preserved Water for Injection",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "papaverine hydrochloride",
+        "strength": "30 mg/mL",
+        "dosage_form": "10 mL vial (preserved water for injection)",
+        "name_printed": "Papaverine HCl 30 mg/mL in 10 mL Preserved Water for Injection",
+        "product_type": "drug"
+      },
+      "confidence": 0.92,
+      "context": "quality release on 2117/14) of Papaverine HCl 30 mg/mL in 10 mL Preserved Water for"
+    },
+    {
+      "name": "Lot 20140310@7",
+      "entity_type": "LOT",
+      "attributes": {
+        "lot_printed": "20140310@7"
+      },
+      "confidence": 0.92,
+      "context": "quality release on 2117/14) of Papaverine HCl 30 mg/mL in 10 mL Preserved Water for"
+    },
+    {
+      "name": "Lot 20140212@11",
+      "entity_type": "LOT",
+      "attributes": {
+        "lot_printed": "20 140212@ 11"
+      },
+      "confidence": 0.9,
+      "context": "vials (two vials from Lot No. 20140310@7, with visual inspection on 3111114 and quality"
+    },
+    {
+      "name": "Fentanyl 2000 mcg/mL + Bupivacaine Hydrochloride 30 mg/mL",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "fentanyl; bupivacaine hydrochloride",
+        "strength": "2000 mcg/mL; 30 mg/mL",
+        "name_printed": "fentanyl 2000mcg/mL + bupivacaine HCI 30mg/mL",
+        "product_type": "drug"
+      },
+      "confidence": 0.88,
+      "context": "following: fentanyl 2000mcg/mL + bupivacaine HCI 30mg/mL (Lot No. 201401 09@20);"
+    },
+    {
+      "name": "Lot 20140109@20",
+      "entity_type": "LOT",
+      "attributes": {
+        "lot_printed": "201401 09@20"
+      },
+      "confidence": 0.88,
+      "context": "following: fentanyl 2000mcg/mL + bupivacaine HCI 30mg/mL (Lot No. 201401 09@20);"
+    },
+    {
+      "name": "Fentanyl 25 mcg/mL in Normal Saline",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "fentanyl",
+        "strength": "25 mcg/mL",
+        "name_printed": "fentanyl25mcg/mL inNS",
+        "product_type": "drug"
+      },
+      "confidence": 0.88,
+      "context": "fentanyl25mcg/mL inNS (Lot No. 20140110@1); oxytocin 10units/mL (Lot No."
+    },
+    {
+      "name": "Lot 20140110@1",
+      "entity_type": "LOT",
+      "attributes": {
+        "lot_printed": "20140110@1"
+      },
+      "confidence": 0.88,
+      "context": "fentanyl25mcg/mL inNS (Lot No. 20140110@1); oxytocin 10units/mL (Lot No."
+    },
+    {
+      "name": "Oxytocin 10 units/mL",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "oxytocin",
+        "strength": "10 units/mL",
+        "name_printed": "oxytocin 10units/mL",
+        "product_type": "drug"
+      },
+      "confidence": 0.88,
+      "context": "fentanyl25mcg/mL inNS (Lot No. 20140110@1); oxytocin 10units/mL (Lot No."
+    },
+    {
+      "name": "Lot 20140110@5",
+      "entity_type": "LOT",
+      "attributes": {
+        "lot_printed": "20140110@5"
+      },
+      "confidence": 0.88,
+      "context": "fentanyl25mcg/mL inNS (Lot No. 20140110@1); oxytocin 10units/mL (Lot No."
+    },
+    {
+      "name": "Fentanyl 290 mcg/mL with Baclofen 80 mcg/mL",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "fentanyl; baclofen",
+        "strength": "290 mcg/mL; 80 mcg/mL",
+        "name_printed": "fentanyl 290mcg/mL with baclofen 80mcg/mL",
+        "product_type": "drug"
+      },
+      "confidence": 0.88,
+      "context": "290mcg/mL with baclofen 80mcg/mL (Lot No. 20140120@25); fentanyl10mcg/mL (Lot"
+    },
+    {
+      "name": "Lot 20140120@25",
+      "entity_type": "LOT",
+      "attributes": {
+        "lot_printed": "20140120@25"
+      },
+      "confidence": 0.88,
+      "context": "290mcg/mL with baclofen 80mcg/mL (Lot No. 20140120@25); fentanyl10mcg/mL (Lot"
+    },
+    {
+      "name": "Fentanyl 10 mcg/mL",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "fentanyl",
+        "strength": "10 mcg/mL",
+        "name_printed": "fentanyl10mcg/mL",
+        "product_type": "drug"
+      },
+      "confidence": 0.88,
+      "context": "No. 20140130@2); and, atropine 0.4mg/mL (Lot No. 20140130@3)."
+    },
+    {
+      "name": "Lot 20140130@2",
+      "entity_type": "LOT",
+      "attributes": {
+        "lot_printed": "20140130@2"
+      },
+      "confidence": 0.88,
+      "context": "No. 20140130@2); and, atropine 0.4mg/mL (Lot No. 20140130@3)."
+    },
+    {
+      "name": "Atropine 0.4 mg/mL",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "atropine",
+        "strength": "0.4 mg/mL",
+        "name_printed": "atropine 0.4mg/mL",
+        "product_type": "drug"
+      },
+      "confidence": 0.88,
+      "context": "No. 20140130@2); and, atropine 0.4mg/mL (Lot No. 20140130@3)."
+    },
+    {
+      "name": "Lot 20140130@3",
+      "entity_type": "LOT",
+      "attributes": {
+        "lot_printed": "20140130@3"
+      },
+      "confidence": 0.88,
+      "context": "No. 20140130@2); and, atropine 0.4mg/mL (Lot No. 20140130@3)."
+    },
+    {
+      "name": "Lot 20140113@10",
+      "entity_type": "LOT",
+      "attributes": {
+        "lot_printed": "201401 13@ 10",
+        "product_printed": "sodium phosphate injection"
+      },
+      "confidence": 0.88,
+      "context": "20140110@5); sodium phosphate injection (Lot No. 201401 13@ 10); fentanyl"
+    },
+    {
+      "name": "Formula worksheet",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "name_printed": "Logged Formula Worksheets"
+      },
+      "confidence": 0.85,
+      "context": "i.          The Logged Formula Worksheets identified \"particles\" and \"something\" found in three"
+    },
+    {
+      "name": "Deviation procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "QMS-003",
+        "title": "Reporting, Reviewing, Closing Deviations"
+      },
+      "confidence": 0.85,
+      "context": "impact of the contaminants; the remainder of the product was released. Procedure QMS"
+    },
+    {
+      "name": "Root cause analysis",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "RCA No. 14-017"
+      },
+      "confidence": 0.85,
+      "context": "During your firm's root cause analys is (RCA No. 14-017) of fentanyl (20140130@2) and"
+    },
+    {
+      "name": "FEI3010683157/2014-04-01/OBS5",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "5",
+        "headline": "Testing and release of drug product for distribution do not include appropriate laboratory determination of satisfactory conformance to the final specifications prior to release",
+        "evidence_summary": "No content testing verifies that preservative/antimicrobial systems in sterile multi-use vials (e.g. papaverine HCl 30 mg/mL) are effective over the product shelf-life.",
+        "record_type": "483",
+        "redacted": true,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "Testing and release of drug product for distribution do not include appropriate laboratory determination of satisfactory"
+    },
+    {
+      "name": "Testing and release of drug product for distribution do not include appropriate laboratory determination of satisfactory conformance to the final specifications prior to release",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Testing and release of drug product for distribution do not include appropriate laboratory determination of satisfactory conformance to the final specifications prior to release."
+      },
+      "confidence": 0.95,
+      "context": "Testing and release of drug product for distribution do not include appropriate laboratory determination of satisfactory"
+    },
+    {
+      "name": "21 CFR 211.165(a)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.75,
+      "context": "Testing and release of drug product for distribution do not include appropriate laboratory determination of satisfactory"
+    },
+    {
+      "name": "Laboratory Control System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.75,
+      "context": "Testing and release of drug product for distribution do not include appropriate laboratory determination of satisfactory"
+    },
+    {
+      "name": "Release Testing",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "There is no evidence of content testing to verify preservative systems/antimicrobial agents deployed in"
+    },
+    {
+      "name": "Stability Program",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.6,
+      "context": "products over its shelf-life under expected conditions."
+    },
+    {
+      "name": "FEI3010683157/2014-04-01/OBS6",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "6",
+        "headline": "Aseptic processing areas are deficient regarding the system for cleaning and disinfecting the equipment to produce aseptic conditions",
+        "evidence_summary": "No sporicidal disinfectant is used to clean and disinfect the ISO 5 laminar flow hoods; only (redacted) disinfectants are used.",
+        "record_type": "483",
+        "redacted": true,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "Aseptic processing areas are deficient regarding the system for cleaning and disinfecting the equipment to produce aseptic"
+    },
+    {
+      "name": "Aseptic processing areas are deficient regarding the system for cleaning and disinfecting the room and equipment to produce aseptic conditions",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Aseptic processing areas are deficient regarding the system for cleaning and disinfecting the equipment to produce aseptic conditions."
+      },
+      "confidence": 0.95,
+      "context": "Aseptic processing areas are deficient regarding the system for cleaning and disinfecting the equipment to produce aseptic"
+    },
+    {
+      "name": "21 CFR 211.42(c)(10)(v)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.82,
+      "context": "Aseptic processing areas are deficient regarding the system for cleaning and disinfecting the equipment to produce aseptic"
+    },
+    {
+      "name": "FEI3010683157/2014-04-01/OBS7",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "7",
+        "headline": "Clothing of personnel engaged in the manufacturing and processing of drug products is not appropriate for the duties they perform",
+        "evidence_summary": "Sterile gowning components are hung in an ISO 7 room at lunch and reused for the afternoon work period.",
+        "record_type": "483",
+        "redacted": true,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "Clothing of personnel engaged in the manufacturing and processing ofdrug products is not appropriate for the duties they"
+    },
+    {
+      "name": "Clothing of personnel engaged in the manufacture, processing, packing and holding of drug products is not appropriate for the duties they perform",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Clothing of personnel engaged in the manufacturing and processing ofdrug products is not appropriate for the duties they perform."
+      },
+      "confidence": 0.95,
+      "context": "Clothing of personnel engaged in the manufacturing and processing ofdrug products is not appropriate for the duties they"
+    },
+    {
+      "name": "21 CFR 211.28(a)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.85,
+      "context": "Clothing of personnel engaged in the manufacturing and processing ofdrug products is not appropriate for the duties they"
+    },
+    {
+      "name": "Aseptic Practice",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "Sterile gowning components are reused by employees on a daily basis. Employees remove their sterile"
+    },
+    {
+      "name": "FEI3010683157/2014-04-01/OBS8",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "8",
+        "headline": "The labels of your firm's drug products do not always contain information required in section 503B(a)(10) of the Act",
+        "evidence_summary": "Labels of many outsourcing-facility products lack the 'This is a compounded drug' statement, 'Not for resale', the facility address, ingredient quantities/proportions, and MedWatch adverse-event reporting information.",
+        "sub_items": "i, ii, iii, iv, v",
+        "record_type": "483",
+        "redacted": false,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "The labels of your firm's drug products do not always contain information required in section"
+    },
+    {
+      "name": "The labels of your outsourcing facility's drug products are deficient",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "The labels of your firm's drug products do not always contain information required in section 503B(a)(10) of the Act."
+      },
+      "confidence": 0.95,
+      "context": "The labels of your firm's drug products do not always contain information required in section"
+    },
+    {
+      "name": "FD&C Act 503B(a)(10)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "stated",
+        "part": "FD&C Act"
+      },
+      "confidence": 0.92,
+      "context": "503B(a)(10) of the Act."
+    },
+    {
+      "name": "Packaging and Labeling System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.88,
+      "context": "The labels of your firm's drug products do not always contain information required in section"
+    },
+    {
+      "name": "Labeling Control",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.92,
+      "context": "i.          The following drug product labels do not contain the statement \"This is a compounded drug\":"
+    },
+    {
+      "name": "Hydroxyprogesterone Caproate Injection 250 mg/mL single-dose vial",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "hydroxyprogesterone caproate",
+        "strength": "250 mg/mL",
+        "dosage_form": "single-dose vial",
+        "name_printed": "Hydroxyprogesterone Caproate Injection 250 mg/mL Single Dose Vials",
+        "product_type": "drug"
+      },
+      "confidence": 0.9,
+      "context": "Hydroxyprogesterone Caproate Injection 250 mg/mL Single Dose Vials; Zinc 0.5 mg/mL,"
+    },
+    {
+      "name": "Zinc 0.5 mg/mL, Copper 0.1 mg/mL, Manganese 30 mcg/mL, Chromium 1 mcg/mL 10 mL multi-dose vial for injection",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "zinc; copper; manganese; chromium",
+        "strength": "0.5 mg/mL; 0.1 mg/mL; 30 mcg/mL; 1 mcg/mL",
+        "dosage_form": "10 mL multi-dose vial",
+        "product_type": "drug"
+      },
+      "confidence": 0.9,
+      "context": "Copper 0.1 mg/mL, Manganese 30 mcg/mL, Chromium 1 mcg/mL 10 mL Multi-Dose Vial"
+    },
+    {
+      "name": "Hydromorphone Hydrochloride 10 mg/mL + Bupivacaine 5 mg/mL + Clonidine 100 mcg/mL 40 mL fill in 60 mL single-dose syringe",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "hydromorphone hydrochloride; bupivacaine; clonidine",
+        "strength": "10 mg/mL; 5 mg/mL; 100 mcg/mL",
+        "dosage_form": "60 mL single-dose syringe",
+        "name_printed": "Hydromorphone HCl 10 mg per mL + Bupivicaine 5 mg/mL + Clonidine 100 mcg/mL, 40 mL Fill Volume in 60 mL Single-Dose Syringe",
+        "product_type": "drug"
+      },
+      "confidence": 0.9,
+      "context": "for Injection; H ydromorphone HCl 10 mg per mL + Bupivicaine 5 mg/mL + Clonidine 100"
+    },
+    {
+      "name": "Fentanyl 335 mcg/mL + Bupivacaine Hydrochloride 13 mg/mL PF in 0.9% Sodium Chloride 40 mL",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "fentanyl; bupivacaine hydrochloride",
+        "strength": "335 mcg/mL; 13 mg/mL",
+        "name_printed": "Fentanyl335 meg I mL + Bupivicaine HC113 mg/mL PF in 0.9% Sodium Chloride 40 mL",
+        "product_type": "drug"
+      },
+      "confidence": 0.9,
+      "context": "Bupivicaine HC113 mg/mL PF in 0.9% Sodium Chloride 40 mL; Nalbuphine 10 mg/mL"
+    },
+    {
+      "name": "Nalbuphine 10 mg/mL injection solution",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "nalbuphine",
+        "strength": "10 mg/mL",
+        "dosage_form": "injection solution",
+        "product_type": "drug"
+      },
+      "confidence": 0.9,
+      "context": "Bupivicaine HC113 mg/mL PF in 0.9% Sodium Chloride 40 mL; Nalbuphine 10 mg/mL"
+    },
+    {
+      "name": "Morphine Sulfate 50 mg/mL + Bupivacaine 25 mg/mL 41 mL fill in 60 mL single-dose syringe",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "morphine sulfate; bupivacaine",
+        "strength": "50 mg/mL; 25 mg/mL",
+        "dosage_form": "60 mL single-dose syringe",
+        "product_type": "drug"
+      },
+      "confidence": 0.9,
+      "context": "Morphine Sulfate 50 mg/mL + Bupivacaine 25 mglmL 41 mL Fill volume in 60 mL Single"
+    },
+    {
+      "name": "Glycopyrrolate 0.2 mg/mL 5 mL single-dose injectable syringe",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "glycopyrrolate",
+        "strength": "0.2 mg/mL",
+        "dosage_form": "5 mL single-dose syringe",
+        "name_printed": "Glycopyrrolate 0.2 mg per mL, Total Volume-5 mL in 5 mL Single Dose Injectable Syringe",
+        "product_type": "drug"
+      },
+      "confidence": 0.9,
+      "context": "Dose Syringe; Glycopyrrolate 0.2 mg per mL, Total Volume-5 mL in 5 mL Single Dose"
+    },
+    {
+      "name": "Droperidol Injection USP 5 mg/2 mL (2.5 mg/mL) single-dose vial",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "droperidol",
+        "strength": "2.5 mg/mL",
+        "dosage_form": "single-dose vial",
+        "product_type": "drug"
+      },
+      "confidence": 0.9,
+      "context": "Injectable Syringe; Sodium Phosphates Injection USP; Droperidol Injection USP 5 mg I 2"
+    },
+    {
+      "name": "Potassium Acetate for Injection 100 mEq/50 mL (2 mEq/mL)",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "potassium acetate",
+        "strength": "2 mEq/mL",
+        "dosage_form": "injection",
+        "product_type": "drug"
+      },
+      "confidence": 0.9,
+      "context": "mL Single D ose Vial (2.5 mglmL); Potassium Acetate for Inj ection 100 mEq I 50 mL (2"
+    },
+    {
+      "name": "Drug product label",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "i.          The following drug product labels do not contain the statement \"This is a compounded drug\":"
+    }
+  ],
+  "relations": [
+    {
+      "relation_type": "HAS_INSPECTION",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "FEI3010683157/2014-03-17..2014-04-01",
+      "confidence": 0.98,
+      "evidence": "03/17/2014 - 0 4 /01/201 4*"
+    },
+    {
+      "relation_type": "RECEIVES_REPORT",
+      "source_entity": "Roy Graves",
+      "target_entity": "FEI3010683157/2014-03-17..2014-04-01",
+      "confidence": 0.95,
+      "evidence": "TO:          Roy Eugene Graves , Chief Executive Officer"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Roy Graves",
+      "confidence": 0.93,
+      "evidence": "TO:          Roy Eugene Graves , Chief Executive Officer"
+    },
+    {
+      "relation_type": "INSPECTS",
+      "source_entity": "Zachery Miller",
+      "target_entity": "FEI3010683157/2014-03-17..2014-04-01",
+      "confidence": 0.95,
+      "evidence": "SEE REVERSE                   Zachery L . Miller , I nvest i gator"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3010683157/2014-03-17..2014-04-01",
+      "target_entity": "FEI3010683157/2014-04-01/OBS1",
+      "confidence": 0.98,
+      "evidence": "Buildings used in the manufacture, processing, packing or holding ofdrug products are not maintained in a c lean and sanitary"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS1",
+      "target_entity": "Buildings used in the manufacture, processing, packing or holding of drug products are not maintained in a clean and sanitary condition",
+      "confidence": 0.95,
+      "evidence": "Buildings used in the manufacture, processing, packing or holding ofdrug products are not maintained in a c lean and sanitary"
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3010683157/2014-04-01/OBS1",
+      "target_entity": "21 CFR 211.56(a)",
+      "confidence": 0.85,
+      "evidence": "Buildings used in the manufacture, processing, packing or holding ofdrug products are not maintained in a c lean and sanitary",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Buildings used in the manufacture, processing, packing or holding of drug products are not maintained in a clean and sanitary condition",
+      "target_entity": "21 CFR 211.56(a)",
+      "confidence": 0.85,
+      "evidence": "Buildings used in the manufacture, processing, packing or holding ofdrug products are not maintained in a c lean and sanitary"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3010683157/2014-04-01/OBS1",
+      "target_entity": "Facilities and Equipment System",
+      "confidence": 0.85,
+      "evidence": "Buildings used in the manufacture, processing, packing or holding ofdrug products are not maintained in a c lean and sanitary"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2014-04-01/OBS1",
+      "target_entity": "Cleaning and Disinfection",
+      "confidence": 0.75,
+      "evidence": "In Hood 16E: Above the work surface and directly below the hood's HEPA filter, multiple white residue"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2014-04-01/OBS1",
+      "target_entity": "Insanitary Conditions",
+      "confidence": 0.65,
+      "evidence": "In Hood 16E: Above the work surface and directly below the hood's HEPA filter, multiple white residue"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS1",
+      "target_entity": "ISO 5 laminar airflow workstation",
+      "confidence": 0.95,
+      "evidence": "On March 17th, 2014, during an inspection of the ISO 5 Laminar flo w hood in Room    (ISO 7), we"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS1",
+      "target_entity": "HEPA filter",
+      "confidence": 0.9,
+      "evidence": "In Hood 16E: Above the work surface and directly below the hood's HEPA filter, multiple white residue"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS1",
+      "target_entity": "ISO 7 cleanroom",
+      "confidence": 0.85,
+      "evidence": "On March 17th, 2014, during an inspection of the ISO 5 Laminar flo w hood in Room    (ISO 7), we"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS1",
+      "target_entity": "Cefazolin 3 g in Sodium Chloride 0.9% 100 mL intravenous piggyback bag",
+      "confidence": 0.92,
+      "evidence": "Cefazolin 3 grams in sodium chloride 0.9%, 100 mL intraveneous piggyback bags, Lot No. 20 140317@4 , was being compow1ded at the time"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Cefazolin 3 g in Sodium Chloride 0.9% 100 mL intravenous piggyback bag",
+      "confidence": 0.92,
+      "evidence": "Cefazolin 3 grams in sodium chloride 0.9%, 100 mL intraveneous piggyback bags, Lot No. 20 140317@4 , was being compow1ded at the time"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS1",
+      "target_entity": "Lot 20140317@4",
+      "confidence": 0.92,
+      "evidence": "Cefazolin 3 grams in sodium chloride 0.9%, 100 mL intraveneous piggyback bags, Lot No. 20 140317@4 , was being compow1ded at the time"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 20140317@4",
+      "target_entity": "Cefazolin 3 g in Sodium Chloride 0.9% 100 mL intravenous piggyback bag",
+      "confidence": 0.92,
+      "evidence": "Cefazolin 3 grams in sodium chloride 0.9%, 100 mL intraveneous piggyback bags, Lot No. 20 140317@4 , was being compow1ded at the time"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3010683157/2014-03-17..2014-04-01",
+      "target_entity": "FEI3010683157/2014-04-01/OBS2",
+      "confidence": 0.98,
+      "evidence": "Aseptic processing areas are deficient regarding systems for maintaining any equipment used to control the aseptic"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS2",
+      "target_entity": "Aseptic processing areas are deficient regarding systems for maintaining any equipment used to control the aseptic conditions",
+      "confidence": 0.95,
+      "evidence": "Aseptic processing areas are deficient regarding systems for maintaining any equipment used to control the aseptic"
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3010683157/2014-04-01/OBS2",
+      "target_entity": "21 CFR 211.42(c)(10)(vi)",
+      "confidence": 0.85,
+      "evidence": "Aseptic processing areas are deficient regarding systems for maintaining any equipment used to control the aseptic",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Aseptic processing areas are deficient regarding systems for maintaining any equipment used to control the aseptic conditions",
+      "target_entity": "21 CFR 211.42(c)(10)(vi)",
+      "confidence": 0.85,
+      "evidence": "Aseptic processing areas are deficient regarding systems for maintaining any equipment used to control the aseptic"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3010683157/2014-04-01/OBS2",
+      "target_entity": "Facilities and Equipment System",
+      "confidence": 0.85,
+      "evidence": "Aseptic processing areas are deficient regarding systems for maintaining any equipment used to control the aseptic"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2014-04-01/OBS2",
+      "target_entity": "HVAC and Pressure Differentials",
+      "confidence": 0.85,
+      "evidence": "1.           The HEPA filters in your ISO 7 (surrounding the ISO 5 hoods) and ISO 8 clean rooms were"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2014-04-01/OBS2",
+      "target_entity": "Equipment Qualification",
+      "confidence": 0.8,
+      "evidence": "111.        None of your firm's magnehelic differential pressure gauges used to quantitatively evaluate"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2014-04-01/OBS2",
+      "target_entity": "Investigations and OOS",
+      "confidence": 0.6,
+      "evidence": "Further, there is no evidence of your firm's investigations into daily logs ofO.Ol inches of"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS2",
+      "target_entity": "HEPA filter",
+      "confidence": 0.95,
+      "evidence": "1.           The HEPA filters in your ISO 7 (surrounding the ISO 5 hoods) and ISO 8 clean rooms were"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS2",
+      "target_entity": "ISO 7 cleanroom",
+      "confidence": 0.92,
+      "evidence": "1.           The HEPA filters in your ISO 7 (surrounding the ISO 5 hoods) and ISO 8 clean rooms were"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS2",
+      "target_entity": "ISO 8 cleanroom",
+      "confidence": 0.9,
+      "evidence": "1.           The HEPA filters in your ISO 7 (surrounding the ISO 5 hoods) and ISO 8 clean rooms were"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS2",
+      "target_entity": "Differential pressure gauge",
+      "confidence": 0.92,
+      "evidence": "111.        None of your firm's magnehelic differential pressure gauges used to quantitatively evaluate"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2014-04-01/OBS2",
+      "target_entity": "Cleanroom certification",
+      "confidence": 0.8,
+      "evidence": "not leak tested during your last two ISO certification inspections on 5/ 1/2013 and"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2014-04-01/OBS2",
+      "target_entity": "Differential pressure log",
+      "confidence": 0.8,
+      "evidence": "Further, there is no evidence of your firm's investigations into daily logs ofO.Ol inches of"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3010683157/2014-03-17..2014-04-01",
+      "target_entity": "FEI3010683157/2014-04-01/OBS3",
+      "confidence": 0.98,
+      "evidence": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile do not include"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS3",
+      "target_entity": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile did not include adequate validation of the aseptic and sterilization process",
+      "confidence": 0.95,
+      "evidence": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile do not include"
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3010683157/2014-04-01/OBS3",
+      "target_entity": "21 CFR 211.113(b)",
+      "confidence": 0.8,
+      "evidence": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile do not include",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile did not include adequate validation of the aseptic and sterilization process",
+      "target_entity": "21 CFR 211.113(b)",
+      "confidence": 0.8,
+      "evidence": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile do not include"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3010683157/2014-04-01/OBS3",
+      "target_entity": "Production System",
+      "confidence": 0.8,
+      "evidence": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile do not include"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2014-04-01/OBS3",
+      "target_entity": "Environmental Monitoring",
+      "confidence": 0.8,
+      "evidence": "During periods of production in the ISO 5 hoods, your firm does not conduct active viable air"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2014-04-01/OBS3",
+      "target_entity": "Smoke Studies and Airflow",
+      "confidence": 0.8,
+      "evidence": "smoke studies conducted under dynamic conditions to indicate adequate unidirectional air control during"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2014-04-01/OBS3",
+      "target_entity": "Media Fills and Process Simulation",
+      "confidence": 0.5,
+      "evidence": "Procedures designed to prevent microbiological contamination of drug products purporting to be sterile do not include"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS3",
+      "target_entity": "ISO 5 laminar airflow workstation",
+      "confidence": 0.9,
+      "evidence": "During periods of production in the ISO 5 hoods, your firm does not conduct active viable air"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2014-04-01/OBS3",
+      "target_entity": "Environmental monitoring program",
+      "confidence": 0.8,
+      "evidence": "During periods of production in the ISO 5 hoods, your firm does not conduct active viable air"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2014-04-01/OBS3",
+      "target_entity": "Smoke study",
+      "confidence": 0.85,
+      "evidence": "Further, your firm has no documentation of"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3010683157/2014-03-17..2014-04-01",
+      "target_entity": "FEI3010683157/2014-04-01/OBS4",
+      "confidence": 0.98,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS4",
+      "target_entity": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed",
+      "confidence": 0.95,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to"
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3010683157/2014-04-01/OBS4",
+      "target_entity": "21 CFR 211.192",
+      "confidence": 0.85,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed",
+      "target_entity": "21 CFR 211.192",
+      "confidence": 0.85,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3010683157/2014-04-01/OBS4",
+      "target_entity": "Quality System",
+      "confidence": 0.85,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2014-04-01/OBS4",
+      "target_entity": "Investigations and OOS",
+      "confidence": 0.9,
+      "evidence": "There was never an investigation initiated to determine the root cause and the"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2014-04-01/OBS4",
+      "target_entity": "CAPA Effectiveness",
+      "confidence": 0.75,
+      "evidence": "corrective/preventative actions, follow-up (verification) and conclusions throughout the"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2014-04-01/OBS4",
+      "target_entity": "Sterility and Endotoxin Testing",
+      "confidence": 0.6,
+      "evidence": "Out-of-specification (008) sterility results were not investigated fully in order to"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS4",
+      "target_entity": "Papaverine Hydrochloride 30 mg/mL in 10 mL Preserved Water for Injection",
+      "confidence": 0.92,
+      "evidence": "quality release on 2117/14) of Papaverine HCl 30 mg/mL in 10 mL Preserved Water for"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Papaverine Hydrochloride 30 mg/mL in 10 mL Preserved Water for Injection",
+      "confidence": 0.92,
+      "evidence": "quality release on 2117/14) of Papaverine HCl 30 mg/mL in 10 mL Preserved Water for"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS4",
+      "target_entity": "Lot 20140310@7",
+      "confidence": 0.92,
+      "evidence": "quality release on 2117/14) of Papaverine HCl 30 mg/mL in 10 mL Preserved Water for"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 20140310@7",
+      "target_entity": "Papaverine Hydrochloride 30 mg/mL in 10 mL Preserved Water for Injection",
+      "confidence": 0.92,
+      "evidence": "quality release on 2117/14) of Papaverine HCl 30 mg/mL in 10 mL Preserved Water for"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS4",
+      "target_entity": "Lot 20140212@11",
+      "confidence": 0.9,
+      "evidence": "vials (two vials from Lot No. 20140310@7, with visual inspection on 3111114 and quality"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 20140212@11",
+      "target_entity": "Papaverine Hydrochloride 30 mg/mL in 10 mL Preserved Water for Injection",
+      "confidence": 0.9,
+      "evidence": "quality release on 2117/14) of Papaverine HCl 30 mg/mL in 10 mL Preserved Water for"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS4",
+      "target_entity": "Fentanyl 2000 mcg/mL + Bupivacaine Hydrochloride 30 mg/mL",
+      "confidence": 0.88,
+      "evidence": "following: fentanyl 2000mcg/mL + bupivacaine HCI 30mg/mL (Lot No. 201401 09@20);"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Fentanyl 2000 mcg/mL + Bupivacaine Hydrochloride 30 mg/mL",
+      "confidence": 0.88,
+      "evidence": "following: fentanyl 2000mcg/mL + bupivacaine HCI 30mg/mL (Lot No. 201401 09@20);"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS4",
+      "target_entity": "Lot 20140109@20",
+      "confidence": 0.88,
+      "evidence": "following: fentanyl 2000mcg/mL + bupivacaine HCI 30mg/mL (Lot No. 201401 09@20);"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 20140109@20",
+      "target_entity": "Fentanyl 2000 mcg/mL + Bupivacaine Hydrochloride 30 mg/mL",
+      "confidence": 0.88,
+      "evidence": "following: fentanyl 2000mcg/mL + bupivacaine HCI 30mg/mL (Lot No. 201401 09@20);"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS4",
+      "target_entity": "Fentanyl 25 mcg/mL in Normal Saline",
+      "confidence": 0.88,
+      "evidence": "fentanyl25mcg/mL inNS (Lot No. 20140110@1); oxytocin 10units/mL (Lot No."
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Fentanyl 25 mcg/mL in Normal Saline",
+      "confidence": 0.88,
+      "evidence": "fentanyl25mcg/mL inNS (Lot No. 20140110@1); oxytocin 10units/mL (Lot No."
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS4",
+      "target_entity": "Lot 20140110@1",
+      "confidence": 0.88,
+      "evidence": "fentanyl25mcg/mL inNS (Lot No. 20140110@1); oxytocin 10units/mL (Lot No."
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 20140110@1",
+      "target_entity": "Fentanyl 25 mcg/mL in Normal Saline",
+      "confidence": 0.88,
+      "evidence": "fentanyl25mcg/mL inNS (Lot No. 20140110@1); oxytocin 10units/mL (Lot No."
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS4",
+      "target_entity": "Oxytocin 10 units/mL",
+      "confidence": 0.88,
+      "evidence": "fentanyl25mcg/mL inNS (Lot No. 20140110@1); oxytocin 10units/mL (Lot No."
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Oxytocin 10 units/mL",
+      "confidence": 0.88,
+      "evidence": "fentanyl25mcg/mL inNS (Lot No. 20140110@1); oxytocin 10units/mL (Lot No."
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS4",
+      "target_entity": "Lot 20140110@5",
+      "confidence": 0.88,
+      "evidence": "fentanyl25mcg/mL inNS (Lot No. 20140110@1); oxytocin 10units/mL (Lot No."
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 20140110@5",
+      "target_entity": "Oxytocin 10 units/mL",
+      "confidence": 0.88,
+      "evidence": "fentanyl25mcg/mL inNS (Lot No. 20140110@1); oxytocin 10units/mL (Lot No."
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS4",
+      "target_entity": "Fentanyl 290 mcg/mL with Baclofen 80 mcg/mL",
+      "confidence": 0.88,
+      "evidence": "290mcg/mL with baclofen 80mcg/mL (Lot No. 20140120@25); fentanyl10mcg/mL (Lot"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Fentanyl 290 mcg/mL with Baclofen 80 mcg/mL",
+      "confidence": 0.88,
+      "evidence": "290mcg/mL with baclofen 80mcg/mL (Lot No. 20140120@25); fentanyl10mcg/mL (Lot"
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS4",
+      "target_entity": "Lot 20140120@25",
+      "confidence": 0.88,
+      "evidence": "290mcg/mL with baclofen 80mcg/mL (Lot No. 20140120@25); fentanyl10mcg/mL (Lot"
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 20140120@25",
+      "target_entity": "Fentanyl 290 mcg/mL with Baclofen 80 mcg/mL",
+      "confidence": 0.88,
+      "evidence": "290mcg/mL with baclofen 80mcg/mL (Lot No. 20140120@25); fentanyl10mcg/mL (Lot"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS4",
+      "target_entity": "Fentanyl 10 mcg/mL",
+      "confidence": 0.88,
+      "evidence": "No. 20140130@2); and, atropine 0.4mg/mL (Lot No. 20140130@3)."
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Fentanyl 10 mcg/mL",
+      "confidence": 0.88,
+      "evidence": "No. 20140130@2); and, atropine 0.4mg/mL (Lot No. 20140130@3)."
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS4",
+      "target_entity": "Lot 20140130@2",
+      "confidence": 0.88,
+      "evidence": "No. 20140130@2); and, atropine 0.4mg/mL (Lot No. 20140130@3)."
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 20140130@2",
+      "target_entity": "Fentanyl 10 mcg/mL",
+      "confidence": 0.88,
+      "evidence": "No. 20140130@2); and, atropine 0.4mg/mL (Lot No. 20140130@3)."
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS4",
+      "target_entity": "Atropine 0.4 mg/mL",
+      "confidence": 0.88,
+      "evidence": "No. 20140130@2); and, atropine 0.4mg/mL (Lot No. 20140130@3)."
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Atropine 0.4 mg/mL",
+      "confidence": 0.88,
+      "evidence": "No. 20140130@2); and, atropine 0.4mg/mL (Lot No. 20140130@3)."
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS4",
+      "target_entity": "Lot 20140130@3",
+      "confidence": 0.88,
+      "evidence": "No. 20140130@2); and, atropine 0.4mg/mL (Lot No. 20140130@3)."
+    },
+    {
+      "relation_type": "LOT_OF",
+      "source_entity": "Lot 20140130@3",
+      "target_entity": "Atropine 0.4 mg/mL",
+      "confidence": 0.88,
+      "evidence": "No. 20140130@2); and, atropine 0.4mg/mL (Lot No. 20140130@3)."
+    },
+    {
+      "relation_type": "AFFECTS_LOT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS4",
+      "target_entity": "Lot 20140113@10",
+      "confidence": 0.88,
+      "evidence": "20140110@5); sodium phosphate injection (Lot No. 201401 13@ 10); fentanyl"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2014-04-01/OBS4",
+      "target_entity": "Formula worksheet",
+      "confidence": 0.85,
+      "evidence": "i.          The Logged Formula Worksheets identified \"particles\" and \"something\" found in three"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2014-04-01/OBS4",
+      "target_entity": "Deviation procedure",
+      "confidence": 0.85,
+      "evidence": "impact of the contaminants; the remainder of the product was released. Procedure QMS"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2014-04-01/OBS4",
+      "target_entity": "Root cause analysis",
+      "confidence": 0.85,
+      "evidence": "During your firm's root cause analys is (RCA No. 14-017) of fentanyl (20140130@2) and"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3010683157/2014-03-17..2014-04-01",
+      "target_entity": "FEI3010683157/2014-04-01/OBS5",
+      "confidence": 0.98,
+      "evidence": "Testing and release of drug product for distribution do not include appropriate laboratory determination of satisfactory"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS5",
+      "target_entity": "Testing and release of drug product for distribution do not include appropriate laboratory determination of satisfactory conformance to the final specifications prior to release",
+      "confidence": 0.95,
+      "evidence": "Testing and release of drug product for distribution do not include appropriate laboratory determination of satisfactory"
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3010683157/2014-04-01/OBS5",
+      "target_entity": "21 CFR 211.165(a)",
+      "confidence": 0.75,
+      "evidence": "Testing and release of drug product for distribution do not include appropriate laboratory determination of satisfactory",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Testing and release of drug product for distribution do not include appropriate laboratory determination of satisfactory conformance to the final specifications prior to release",
+      "target_entity": "21 CFR 211.165(a)",
+      "confidence": 0.75,
+      "evidence": "Testing and release of drug product for distribution do not include appropriate laboratory determination of satisfactory"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3010683157/2014-04-01/OBS5",
+      "target_entity": "Laboratory Control System",
+      "confidence": 0.75,
+      "evidence": "Testing and release of drug product for distribution do not include appropriate laboratory determination of satisfactory"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2014-04-01/OBS5",
+      "target_entity": "Release Testing",
+      "confidence": 0.85,
+      "evidence": "There is no evidence of content testing to verify preservative systems/antimicrobial agents deployed in"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2014-04-01/OBS5",
+      "target_entity": "Stability Program",
+      "confidence": 0.6,
+      "evidence": "products over its shelf-life under expected conditions."
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS5",
+      "target_entity": "Papaverine Hydrochloride 30 mg/mL in 10 mL Preserved Water for Injection",
+      "confidence": 0.85,
+      "evidence": "your sterile multi-use vials of drug products (e.g. papaverine HCl 30 mg/ml in 10 mL preserved water"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3010683157/2014-03-17..2014-04-01",
+      "target_entity": "FEI3010683157/2014-04-01/OBS6",
+      "confidence": 0.98,
+      "evidence": "Aseptic processing areas are deficient regarding the system for cleaning and disinfecting the equipment to produce aseptic"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS6",
+      "target_entity": "Aseptic processing areas are deficient regarding the system for cleaning and disinfecting the room and equipment to produce aseptic conditions",
+      "confidence": 0.95,
+      "evidence": "Aseptic processing areas are deficient regarding the system for cleaning and disinfecting the equipment to produce aseptic"
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3010683157/2014-04-01/OBS6",
+      "target_entity": "21 CFR 211.42(c)(10)(v)",
+      "confidence": 0.82,
+      "evidence": "Aseptic processing areas are deficient regarding the system for cleaning and disinfecting the equipment to produce aseptic",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Aseptic processing areas are deficient regarding the system for cleaning and disinfecting the room and equipment to produce aseptic conditions",
+      "target_entity": "21 CFR 211.42(c)(10)(v)",
+      "confidence": 0.82,
+      "evidence": "Aseptic processing areas are deficient regarding the system for cleaning and disinfecting the equipment to produce aseptic"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3010683157/2014-04-01/OBS6",
+      "target_entity": "Facilities and Equipment System",
+      "confidence": 0.82,
+      "evidence": "Aseptic processing areas are deficient regarding the system for cleaning and disinfecting the equipment to produce aseptic"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2014-04-01/OBS6",
+      "target_entity": "Cleaning and Disinfection",
+      "confidence": 0.9,
+      "evidence": "There is no sporicidal disinfectant used to clean and disinfect in the ISO 5 laminar flow hoods used for"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS6",
+      "target_entity": "ISO 5 laminar airflow workstation",
+      "confidence": 0.92,
+      "evidence": "There is no sporicidal disinfectant used to clean and disinfect in the ISO 5 laminar flow hoods used for"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3010683157/2014-03-17..2014-04-01",
+      "target_entity": "FEI3010683157/2014-04-01/OBS7",
+      "confidence": 0.98,
+      "evidence": "Clothing of personnel engaged in the manufacturing and processing ofdrug products is not appropriate for the duties they"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS7",
+      "target_entity": "Clothing of personnel engaged in the manufacture, processing, packing and holding of drug products is not appropriate for the duties they perform",
+      "confidence": 0.95,
+      "evidence": "Clothing of personnel engaged in the manufacturing and processing ofdrug products is not appropriate for the duties they"
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3010683157/2014-04-01/OBS7",
+      "target_entity": "21 CFR 211.28(a)",
+      "confidence": 0.85,
+      "evidence": "Clothing of personnel engaged in the manufacturing and processing ofdrug products is not appropriate for the duties they",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Clothing of personnel engaged in the manufacture, processing, packing and holding of drug products is not appropriate for the duties they perform",
+      "target_entity": "21 CFR 211.28(a)",
+      "confidence": 0.85,
+      "evidence": "Clothing of personnel engaged in the manufacturing and processing ofdrug products is not appropriate for the duties they"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3010683157/2014-04-01/OBS7",
+      "target_entity": "Production System",
+      "confidence": 0.85,
+      "evidence": "Clothing of personnel engaged in the manufacturing and processing ofdrug products is not appropriate for the duties they"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2014-04-01/OBS7",
+      "target_entity": "Aseptic Practice",
+      "confidence": 0.85,
+      "evidence": "Sterile gowning components are reused by employees on a daily basis. Employees remove their sterile"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS7",
+      "target_entity": "ISO 7 cleanroom",
+      "confidence": 0.85,
+      "evidence": "gowning components (hanging them in ISO 7 classified, Room .       after the morning work pe1iod,"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3010683157/2014-03-17..2014-04-01",
+      "target_entity": "FEI3010683157/2014-04-01/OBS8",
+      "confidence": 0.98,
+      "evidence": "The labels of your firm's drug products do not always contain information required in section"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS8",
+      "target_entity": "The labels of your outsourcing facility's drug products are deficient",
+      "confidence": 0.95,
+      "evidence": "The labels of your firm's drug products do not always contain information required in section"
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3010683157/2014-04-01/OBS8",
+      "target_entity": "FD&C Act 503B(a)(10)",
+      "confidence": 0.92,
+      "evidence": "503B(a)(10) of the Act.",
+      "attributes": {
+        "basis": "stated"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "The labels of your outsourcing facility's drug products are deficient",
+      "target_entity": "FD&C Act 503B(a)(10)",
+      "confidence": 0.85,
+      "evidence": "The labels of your firm's drug products do not always contain information required in section"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3010683157/2014-04-01/OBS8",
+      "target_entity": "Packaging and Labeling System",
+      "confidence": 0.88,
+      "evidence": "The labels of your firm's drug products do not always contain information required in section"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2014-04-01/OBS8",
+      "target_entity": "Labeling Control",
+      "confidence": 0.92,
+      "evidence": "i.          The following drug product labels do not contain the statement \"This is a compounded drug\":"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS8",
+      "target_entity": "Hydroxyprogesterone Caproate Injection 250 mg/mL single-dose vial",
+      "confidence": 0.9,
+      "evidence": "Hydroxyprogesterone Caproate Injection 250 mg/mL Single Dose Vials; Zinc 0.5 mg/mL,"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Hydroxyprogesterone Caproate Injection 250 mg/mL single-dose vial",
+      "confidence": 0.9,
+      "evidence": "Hydroxyprogesterone Caproate Injection 250 mg/mL Single Dose Vials; Zinc 0.5 mg/mL,"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS8",
+      "target_entity": "Zinc 0.5 mg/mL, Copper 0.1 mg/mL, Manganese 30 mcg/mL, Chromium 1 mcg/mL 10 mL multi-dose vial for injection",
+      "confidence": 0.9,
+      "evidence": "Copper 0.1 mg/mL, Manganese 30 mcg/mL, Chromium 1 mcg/mL 10 mL Multi-Dose Vial"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Zinc 0.5 mg/mL, Copper 0.1 mg/mL, Manganese 30 mcg/mL, Chromium 1 mcg/mL 10 mL multi-dose vial for injection",
+      "confidence": 0.9,
+      "evidence": "Copper 0.1 mg/mL, Manganese 30 mcg/mL, Chromium 1 mcg/mL 10 mL Multi-Dose Vial"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS8",
+      "target_entity": "Hydromorphone Hydrochloride 10 mg/mL + Bupivacaine 5 mg/mL + Clonidine 100 mcg/mL 40 mL fill in 60 mL single-dose syringe",
+      "confidence": 0.9,
+      "evidence": "for Injection; H ydromorphone HCl 10 mg per mL + Bupivicaine 5 mg/mL + Clonidine 100"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Hydromorphone Hydrochloride 10 mg/mL + Bupivacaine 5 mg/mL + Clonidine 100 mcg/mL 40 mL fill in 60 mL single-dose syringe",
+      "confidence": 0.9,
+      "evidence": "for Injection; H ydromorphone HCl 10 mg per mL + Bupivicaine 5 mg/mL + Clonidine 100"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS8",
+      "target_entity": "Fentanyl 335 mcg/mL + Bupivacaine Hydrochloride 13 mg/mL PF in 0.9% Sodium Chloride 40 mL",
+      "confidence": 0.9,
+      "evidence": "Bupivicaine HC113 mg/mL PF in 0.9% Sodium Chloride 40 mL; Nalbuphine 10 mg/mL"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Fentanyl 335 mcg/mL + Bupivacaine Hydrochloride 13 mg/mL PF in 0.9% Sodium Chloride 40 mL",
+      "confidence": 0.9,
+      "evidence": "Bupivicaine HC113 mg/mL PF in 0.9% Sodium Chloride 40 mL; Nalbuphine 10 mg/mL"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS8",
+      "target_entity": "Nalbuphine 10 mg/mL injection solution",
+      "confidence": 0.9,
+      "evidence": "Bupivicaine HC113 mg/mL PF in 0.9% Sodium Chloride 40 mL; Nalbuphine 10 mg/mL"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Nalbuphine 10 mg/mL injection solution",
+      "confidence": 0.9,
+      "evidence": "Bupivicaine HC113 mg/mL PF in 0.9% Sodium Chloride 40 mL; Nalbuphine 10 mg/mL"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS8",
+      "target_entity": "Papaverine Hydrochloride 30 mg/mL in 10 mL Preserved Water for Injection",
+      "confidence": 0.9,
+      "evidence": "Injection Solution; Papaverine HCL 30 mg/mL in 10 mL Preserved Water for Injection;"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS8",
+      "target_entity": "Morphine Sulfate 50 mg/mL + Bupivacaine 25 mg/mL 41 mL fill in 60 mL single-dose syringe",
+      "confidence": 0.9,
+      "evidence": "Morphine Sulfate 50 mg/mL + Bupivacaine 25 mglmL 41 mL Fill volume in 60 mL Single"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Morphine Sulfate 50 mg/mL + Bupivacaine 25 mg/mL 41 mL fill in 60 mL single-dose syringe",
+      "confidence": 0.9,
+      "evidence": "Morphine Sulfate 50 mg/mL + Bupivacaine 25 mglmL 41 mL Fill volume in 60 mL Single"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS8",
+      "target_entity": "Glycopyrrolate 0.2 mg/mL 5 mL single-dose injectable syringe",
+      "confidence": 0.9,
+      "evidence": "Dose Syringe; Glycopyrrolate 0.2 mg per mL, Total Volume-5 mL in 5 mL Single Dose"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Glycopyrrolate 0.2 mg/mL 5 mL single-dose injectable syringe",
+      "confidence": 0.9,
+      "evidence": "Dose Syringe; Glycopyrrolate 0.2 mg per mL, Total Volume-5 mL in 5 mL Single Dose"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS8",
+      "target_entity": "Droperidol Injection USP 5 mg/2 mL (2.5 mg/mL) single-dose vial",
+      "confidence": 0.9,
+      "evidence": "Injectable Syringe; Sodium Phosphates Injection USP; Droperidol Injection USP 5 mg I 2"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Droperidol Injection USP 5 mg/2 mL (2.5 mg/mL) single-dose vial",
+      "confidence": 0.9,
+      "evidence": "Injectable Syringe; Sodium Phosphates Injection USP; Droperidol Injection USP 5 mg I 2"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2014-04-01/OBS8",
+      "target_entity": "Potassium Acetate for Injection 100 mEq/50 mL (2 mEq/mL)",
+      "confidence": 0.9,
+      "evidence": "mL Single D ose Vial (2.5 mglmL); Potassium Acetate for Inj ection 100 mEq I 50 mL (2"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Potassium Acetate for Injection 100 mEq/50 mL (2 mEq/mL)",
+      "confidence": 0.9,
+      "evidence": "mL Single D ose Vial (2.5 mglmL); Potassium Acetate for Inj ection 100 mEq I 50 mL (2"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2014-04-01/OBS8",
+      "target_entity": "Drug product label",
+      "confidence": 0.8,
+      "evidence": "i.          The following drug product labels do not contain the statement \"This is a compounded drug\":"
+    }
+  ],
+  "cost_usd": 0,
+  "model_used": "claude-subagent",
+  "domain_name": "fda-483",
+  "chunk_size": 0,
+  "extracted_at": "2026-12-01T22:21:20.290513+00:00",
+  "error": null
+}

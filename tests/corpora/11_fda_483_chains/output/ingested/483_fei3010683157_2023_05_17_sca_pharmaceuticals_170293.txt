@@ -1,0 +1,186 @@
+SOURCE: FDA OII FOIA Electronic Reading Room | RECORD TYPE: 483 | FEI: 3010683157
+FIRM: SCA Pharmaceuticals | LOCATION: Arkansas, United States | RECORD DATE: 2023-05-17 | PUBLISHED: 2023-07-19
+ESTABLISHMENT TYPE: Outsourcing Facility | MEDIA ID: 170293 | URL: https://www.fda.gov/media/170293/download
+NOTE: Form 483 observations are an investigator's inspectional observations, not a final FDA determination.
+----
+
+DEPARTMENT OF HEALTH AND HUMA1"1 SERVICES
+                                                                  FOOD AND DRUG ADMINISTRATION
+D ISTRICT ADDRESS ANO PHONE NUMBER                                                               OATE(S) OF INSPECTION
+
+1201 Main Street , Suit e 7200                                                                   5/2/2023 - 5/17/2023 *
+Dallas , TX 75202                                                                                F EI NUMBER
+
+3010683157
+(21 4 )253- 5200 Fax : (21 4 )253 - 531 4
+ORAPHARM2_ RES PONSES@fda . hhs . gov
+NAME AND TITLE OF INOIVJOUAL TO WHOM REPORT ISSUED
+
+Scott P . Luce, CEO
+F IRM NAME                                                                      STREET ADDRESS
+
+SCA Phar maceuticals ,                         I nc .                           8821 Knoedl Ct
+C ITY, STATE, Z IP CODE, COUITTRY                                               TYPE ESTABUSHMENT INSPECTED
+
+Litt l e Rock , AR 72205 -4 600                                                 Out sourcing Fa cilit y
+
+This document lists observations made by the FDA representative(s) during the inspection of your facility. TI1ey are inspectional
+observations, and do not represent a final Agency deten nination regarding your compliance. If you have an obje.ction regarding an
+observation, or have implemented, or plan to implement, corrective action in response to an observation, you may discuss the objection or
+action with the FDA representative(s) during the inspection or submit this infom1ation to FDA at the address above. If you have any
+questions, please contact FDA at the phone number and address above.
+
+DURING AN INSPECTION OF YOUR FIRM WE OBSERVED:
+OBSERVATION 1
+Aseptic processing areas are deficient regarding the system for monitoring environmental
+cond itions.
+
+Specifically, your firm has not developed an environmental monitoring plan based upon sound
+scientific methods to include appropriate sampling frequency and tim ing. Your firm has no
+documentation to demonstrate that the environmental sampling performed is representative of
+the entire process. For example,
+
+a) Your firm is cu rrently performingtb) ~ viable active air sample per(6 ) (4) .~ or[REDACTED-b4]
+         -   whichever comes first. If the o fill ing extends beyond the [REDACTED-b4]       , a(o) (4)
+         sample is taken at some point during{Q[(ID. Your firm has noraefinea the f1ming of
+         when the sample is to be taken during each shift and leaves that to the discretion of the
+         person responsible for taking the sample.
+
+b) The continuous non-viable particle monitoring system is not turned on in the ISO 5
+         Laminar Flow Hoods until after the connection of the [( 6) (4)       j. The system is not
+                                                             4
+         tu rned on during activities performed prior to <1> < connection sucn as [(b) (4 j of vials,
+         admixing, and}6) <4] connection .
+
+Since January 1 , 2023, your firm has compounded and released approximately KlifC-4l lots of
+
+EM PI.OYEE(S) SIGNATURE                                                                                       DATE ISSUED
+
+SEE REVERSE                    Margar e t M Annes , cso                                                                                      5/17/2023
+OF THIS PAGE                   Li sa R Hill i ard, I nve s tigat or                                                  .........,....
+                                                                                                                     cso
+                                                                                                                     $1grled8'J:~W...,,_-S
+                               Me gan T Ziegle r, cso                                                            X   ~ ~ OS-1NC!ll
+
+FORM FDA 483 (09/08)                    PREVIOUS BDmON OBSOLETE            INSPECTIONAL OBSERVATIONS                                          PAGE I of5 PAGES
+
+(214)253-5200 Fax: (214)253-5314
+
+drug products.
+
+OBSERVATION 2
+Aseptic processing areas are deficient regard ing air supply that is filtered through high-
+efficiency particulate air filters under positive pressure.
+
+Specifically, ISO 7 Cleanroom 902 is wher~~;(~ of vials admixing , and filling of syringes,
+IV bags and (5) (4 ~ cassettes is performe wItnin the [{6) {41 ISO 5 Laminar Flow Hoods
+located in the room. The hood #s are [(D) (4)                                    1-
+
+a) The last two (2) certification reports dated_® (4         land [( 6 ) (4) I for the [( 6) (4 )j
+         ISO 5 Laminar Flow Hoods (LFH) located in Room 902 do not include measurement of
+         the velocity of unidirectional air near the work surface.
+
+b) Air return vents in Room 902 are at times blocked by items such as carts contain ing
+         totes, laminar flow hoods, tables, and trash receptacles. A smoke study performed on
+         July 6-7, 2022, demonstrated several instances where the airflow was not able to reach
+         the return vent due to an obstruction such as a table. During the inspection we
+         observed carts with totes, tables, trash receptacles and laminar flow hoods blocking the
+         air return vents in Room 902.
+
+Since January 1, 2023, your firm has compounded and released approximate1l6>~ lots of
+drug products.
+
+OF THIS PAGE                 Lisa R Hilliard, Investigator                                                     .........,....
+                                                                                                               cso
+                             Megan T Ziegler, cso                                                          X   ~ ~ OS-1 NC!ll
+
+FORM FDA 483 (09/08)                 PREVIOUS BDmON OBSOLETE          INSPECTIONAL OBSERVATIONS                                         PAGE 2of5 PAGES
+
+Dallas , TX 75202                                                                          FEI NUMBER
+(214)253-5200 Fax : (214)253-5314
+
+OBSERVATION 3
+There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch
+or any of its components to meet any of its specifications whether or not the batch has been
+already distributed.
+
+Specifically, on May 3, 2023, I observed the read ing of environmental monitoring plates from
+monitoring that occurred on April 26, 2023. The media in four (4) of the plates used for
+passive air monitoring in the ISO 5 Laminar Flow Hoods was cracked or split in the middle. On
+May 5, 2023, I reviewed the environmental monitoring plates for monitoring that occurred on
+April 28, 2023. The media in four (4) of the plates used for passive air monitoring in the ISO 5
+Laminar Flow Hoods was cracked or split in the middle. The employees reading the plates,
+including the employee performing the secondary review of plates, failed to document on Form
+LAB-007-5-LR Environmental Monitoring Release the plates with media that was cracked or
+split. In addition, no deviation/investigation was opened to investigate th is issue.
+
+The following lots were compounded in Hood #s [(6) (,4)
+2023.
+                                                                              ------------ -I on April 26,
+      • [{6f(i~) (-4)                       ~         Fentanyl 2 mcg/ml and Bupivacaine HCI 0.125% in 0.9% Sodium
+
+• ~i~) (,4)r of                                 Fentanyl 10 mcg/ml in 0.9% Sodium Chloride 100 ml Bag (1,000
+
+•      Lot        6 (,4)              I of Methadone HCI 1O mg/ml 1 ml fill 3 ml Syringe (1 O mg/1 ml)
+
+OF THIS PAGE                 Lisa R Hilliard, I nvestigat or
+                             Megan T Ziegle r, CSO
+
+FORM FDA 483 (09/08)                 PREVIOUS BDmON OBSOLETE          INSPECTIONAL OBSERVATIONS                      PAGE 3of5 PAGES
+
+(214)253-5200 Fax: (214)253-5314
+
+SCA Pharmaceuticals ,                       I nc .                        8821 Knoedl Ct
+
+The following lots were compounded in Hood #s [[REDACTED-b4]                                                                                 on April 28,
+2023.
+
+• Lot # [[REDACTED-b4]                       I of Phenylephrine HCI 40 mcg/ml in 0.9% Sodium Chloride 10 ml fill
+             12 ml Syringe (400 mcg/10 ml)(KC)
+      • Lot # [[REDACTED-b4]                       I of Fentanyl 1O mcg/ml in 0.9% Sodium Chloride 250 ml Bag (2,500
+             mcg/250 ml)
+      • Lot #[REDACTED-b4]                          lof Lidocaine PF 2% 5 ml fill 6 ml Syringe
+
+OBSERVATION 4
+Equipment used in the manufacture, processing, packing or holding of drug products is not of
+appropriate design to facilitate operations for its clean ing and maintenance.
+
+Specifically,
+
+a) Your firm uses an epoxy coating on several surfaces in the ISO 7 Cleanroom 902
+         including the wheel covers of carts and the legs of the ISO 5 Laminar Flow Hoods. On
+         May 4, 2023, we observed the epoxy coating peeling and chipping off of the wheel
+         covers of several carts.
+      b) Your firm uses sticker labels to identify cleanroom carts. On May 4, 2023, we observed
+         the stickers on several carts peeling off in the ISO 7 Cleanroom 902.
+
+c) Your fi rm uses wire shelving units coated in a green epoxy finish in several cleanrooms,
+
+OF THIS PAGE                 Lisa R Hilliard, I nvestigat or                                                   .........,....
+                                                                                                               cso
+                             Megan T Ziegle r, cso                                                         X   ~~OS-1NC!ll
+
+FORM FDA 483 (09/08)                 PREVIOUS BDmON OBSOLETE          INSPECTIONAL OBSERVATIONS                                         PAGE4 of5 PAGES
+
+Dallas , TX 75202                                                                                    FEI NUMBER
+(214)253-5200 Fax : (214)253-5314
+
+SCA Pharmaceuticals ,                             I nc .                            8821 Knoedl Ct
+
+including ISO 7 Cleanroom 902. Your firm has no documentation to show these
+             shelving units are appropriate for use in cleanrooms.
+
+*DATES OF INSPECTION
+5/02/2023(Tue), 5/03/2023(Wed), 5/04/2023(Thu), 5/05/2023(Fri), 5/08/2023(Mon),
+5/09/2023(Tue ), 5/10/2023(Wed), 5/11/2023(Thu), 5/12/2023(Fri), 5/17/2023(Wed)
+
+~~.,, T z;,gler
+
+X    s;gnedBy:MeganT.z;.gler-S
+         Date S;gned: 05-17-2023 10:58:54
+
+SEE REVERSE                       Margar et M Annes, CSO                                                                      5/1 7/2023
+OF THIS PAGE                      Lisa R Hill iard, I nvestigat or
+                                  Megan T Ziegle r, CSO
+
+FORM FDA 483 (09/08)                        PREVIOUS BDmON OBSOLETE            INSPECTIONAL OBSERVATIONS                       PAGE 5 of5 PAGES

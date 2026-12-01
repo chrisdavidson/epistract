@@ -1,0 +1,868 @@
+{
+  "document_id": "483_fei1416980_2025_11_25_baxter_healthcare_corporation_195554",
+  "document_path": "",
+  "chunks_processed": 1,
+  "entities": [
+    {
+      "name": "Baxter Healthcare (FEI 1416980)",
+      "entity_type": "ESTABLISHMENT",
+      "attributes": {
+        "fei": "1416980",
+        "state": "IL",
+        "country": "USA",
+        "establishment_type": "Contract Laboratory",
+        "firm_name_printed": "Baxter Healthcare Corporation"
+      },
+      "confidence": 0.95,
+      "context": "FEI: 1416980 FIRM: Baxter Healthcare Corporation | LOCATION: Illinois, USA"
+    },
+    {
+      "name": "FEI1416980/2025-11-17..2025-11-25",
+      "entity_type": "INSPECTION",
+      "attributes": {
+        "start_date": "2025-11-17",
+        "end_date": "2025-11-25",
+        "issue_date": "2025-11-25",
+        "district": "Chicago, IL",
+        "observation_count": 5,
+        "record_type": "483"
+      },
+      "confidence": 0.97,
+      "context": "550 W. Jackson Blvd., Suite 800 11/17/2025=11/25/2025*"
+    },
+    {
+      "name": "Jacob Winchell",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_official",
+        "title": "Site Director",
+        "name_printed": "Jacob A Winchell"
+      },
+      "confidence": 0.95,
+      "context": "Jacob A. Winchell, Site Director"
+    },
+    {
+      "name": "Shafiq Ahadi",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "investigator",
+        "title": "Investigator"
+      },
+      "confidence": 0.85,
+      "context": "SEE REVERSE | Shafig Ahadi, Investigator 11/25/2025"
+    },
+    {
+      "name": "FEI1416980/2025-11-25/OBS1",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "1",
+        "headline": "Laboratory controls do not include the establishment of scientifically sound and appropriate test procedures designed to assure that drug products conform to appropriate standards of identity, strength, quality and purity",
+        "evidence_summary": "The environmental monitoring program for cross-contamination detection lacks analytical methods for redacted substances manufactured in the same facility; the current test method detects only one redacted analyte, with false positives sent to confirmatory testing under procedure RD-02-01-020.",
+        "record_type": "483",
+        "redacted": true
+      },
+      "confidence": 0.97,
+      "context": "OBSERVATION 1 Laboratory controls do not include the establishment of scientifically sound and appropriate test procedures"
+    },
+    {
+      "name": "Laboratory controls do not include the establishment of scientifically sound and appropriate test procedures designed to assure that drug products conform to appropriate standards of identity, strength, quality and purity",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Laboratory controls do not include the establishment of scientifically sound and appropriate test procedures designed to assure that drug products conform to appropriate standards of identity, strength, quality and purity."
+      },
+      "confidence": 0.95,
+      "context": "Laboratory controls do not include the establishment of scientifically sound and appropriate test procedures designed to assure that drug products conform to appropriate standards of identity, strength, quality and purity."
+    },
+    {
+      "name": "21 CFR 211.160(b)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.8,
+      "context": "Laboratory controls do not include the establishment of scientifically sound and appropriate test procedures designed to assure that drug products conform to appropriate standards of identity, strength, quality and purity."
+    },
+    {
+      "name": "Laboratory Control System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "Laboratory controls do not include the establishment of scientifically sound and appropriate test procedures designed to assure that drug products conform to appropriate standards of identity, strength, quality and purity."
+    },
+    {
+      "name": "Laboratory Controls",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "there are no analytical methods for detection of [REDACTED-b4] from [REDACTED-b4] samples taken from [REDACTED-b4] areas."
+    },
+    {
+      "name": "Environmental Monitoring",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.65,
+      "context": "your firm's environmental monitoring (EM) program for cross-contamination detection has significant limitations in scope and coverage."
+    },
+    {
+      "name": "Contamination Control",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.65,
+      "context": "The current test method utilized only detects [REDACTED-b4] and fails to include [REDACTED-b4] manufactured in the same facility."
+    },
+    {
+      "name": "Environmental monitoring program",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "your firm's environmental monitoring (EM) program for cross-contamination detection has significant limitations in scope and coverage."
+    },
+    {
+      "name": "Test method procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "RD-02-01-020"
+      },
+      "confidence": 0.9,
+      "context": "(Procedure RD-02-01-020, Document No. 1138932, Revision H)"
+    },
+    {
+      "name": "FEI1416980/2025-11-25/OBS2",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "2",
+        "headline": "The responsibilities and procedures applicable to the quality control unit are not fully followed",
+        "evidence_summary": "Risk assessments did not adequately evaluate cross-contamination risk in the sterility laboratory and QC Microbiology Laboratory, which process redacted samples alongside other testing; no written procedure defines QC vs R&D roles, and R&D personnel execute and approve confirmatory EM testing on commercial product without QC review.",
+        "record_type": "483",
+        "redacted": true,
+        "sub_items": "A, B"
+      },
+      "confidence": 0.97,
+      "context": "OBSERVATION 2 The responsibilities and procedures applicable to the quality control unit are not fully followed."
+    },
+    {
+      "name": "The responsibilities and procedures applicable to the quality control unit are not fully followed",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "The responsibilities and procedures applicable to the quality control unit are not fully followed."
+      },
+      "confidence": 0.95,
+      "context": "The responsibilities and procedures applicable to the quality control unit are not fully followed."
+    },
+    {
+      "name": "21 CFR 211.22(d)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.85,
+      "context": "The responsibilities and procedures applicable to the quality control unit are not fully followed."
+    },
+    {
+      "name": "Quality System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "The responsibilities and procedures applicable to the quality control unit are not fully followed."
+    },
+    {
+      "name": "Quality Unit Oversight",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "The oversight by the Quality Control (QC) unit is deficient in that there is no written procedure defining"
+    },
+    {
+      "name": "Written Procedures",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.65,
+      "context": "The oversight by the Quality Control (QC) unit is deficient in that there is no written procedure defining"
+    },
+    {
+      "name": "Sterility laboratory",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "redacted": true
+      },
+      "confidence": 0.9,
+      "context": "The sterility laboratory, located within the [REDACTED-b4] building [REDACTED-b4] performs both internal and contracted sterility testing"
+    },
+    {
+      "name": "QC microbiology laboratory",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "redacted": true
+      },
+      "confidence": 0.9,
+      "context": "The QC Microbiology Laboratory is located in the [REDACTED-b4] section of [REDACTED-b4] Building."
+    },
+    {
+      "name": "R&D laboratory",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "approving test results generated by R&D laboratories, who perform testing of commercial product."
+    },
+    {
+      "name": "Risk assessment",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Risk assessments have failed to adequately evaluate cross-contamination risks in these laboratories"
+    },
+    {
+      "name": "SOP",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "description": "QC and R&D roles and responsibilities (absent)"
+      },
+      "confidence": 0.8,
+      "context": "there is no written procedure defining the roles and responsibilities of QC and R&D"
+    },
+    {
+      "name": "FEI1416980/2025-11-25/OBS3",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "3",
+        "headline": "Appropriate controls are not exercised over computers or related systems to assure that changes in master production and control records or other records are instituted only by authorized personnel",
+        "evidence_summary": "Instrument software in the R&D laboratory used for confirmatory testing (RD-02-01-020) lets raw data be modified and deleted without administrative permissions or audit trails, as demonstrated on 2025-11-21; no data integrity gap assessment was performed and R&D personnel had no raw-data handling training.",
+        "record_type": "483",
+        "redacted": true,
+        "sub_items": "A, B, C"
+      },
+      "confidence": 0.97,
+      "context": "OBSERVATION 3 Appropriate controls are not exercised over computers or related systems to assure that changes in master production and control records or other records are instituted only by authorized personnel."
+    },
+    {
+      "name": "Appropriate controls are not exercised over computers or related systems to assure that changes in master production and control records or other records are instituted only by authorized personnel",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Appropriate controls are not exercised over computers or related systems to assure that changes in master production and control records or other records are instituted only by authorized personnel."
+      },
+      "confidence": 0.95,
+      "context": "Appropriate controls are not exercised over computers or related systems to assure that changes in master production and control records or other records are instituted only by authorized personnel."
+    },
+    {
+      "name": "21 CFR 211.68(b)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.85,
+      "context": "Appropriate controls are not exercised over computers or related systems to assure that changes in master production and control records or other records are instituted only by authorized personnel."
+    },
+    {
+      "name": "Facilities and Equipment System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "Appropriate controls are not exercised over computers or related systems to assure that changes in master production and control records or other records are instituted only by authorized personnel."
+    },
+    {
+      "name": "Data Integrity",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "the raw data generated and captured can be modified and deleted without administrative-level permissions, audit trails, or electronic records documenting such modification."
+    },
+    {
+      "name": "Computerized Systems",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "the raw data generated and captured can be modified and deleted without administrative-level permissions, audit trails, or electronic records documenting such modification."
+    },
+    {
+      "name": "Training",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.65,
+      "context": "There is no training provided to R&D personnel regarding the handling, storage, and archiving of raw data."
+    },
+    {
+      "name": "Audit trail",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "without administrative-level permissions, audit trails, or electronic records documenting such modification."
+    },
+    {
+      "name": "Laboratory instrument software",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "redacted": true
+      },
+      "confidence": 0.85,
+      "context": "The software, [REDACTED-b4] that interfaces with the [REDACTED-b4] instrument [REDACTED-b4] in the R&D laboratory"
+    },
+    {
+      "name": "Raw data",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "your R&D personnel demonstrated that the raw data generated from confirmation testing stored in computer folder [REDACTED-b4] can be potentially modified and deleted."
+    },
+    {
+      "name": "Data integrity gap assessment",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "Data integrity gap assessment has not been performed to ensure adequate controls are in place to"
+    },
+    {
+      "name": "Training program",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.75,
+      "context": "There is no training provided to R&D personnel regarding the handling, storage, and archiving of raw data."
+    },
+    {
+      "name": "FEI1416980/2025-11-25/OBS4",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "4",
+        "headline": "Employees engaged in the manufacture and processing of a drug product lack the training required to perform their assigned functions",
+        "evidence_summary": "QC analysts testing environmental samples for absence of a redacted substance were not trained by the quality team and had not completed mandatory training (including containment and good documentation training) required by training procedure RD-03-01-019 Rev W.",
+        "record_type": "483",
+        "redacted": true
+      },
+      "confidence": 0.97,
+      "context": "OBSERVATION 4 Employees engaged in the manufacture and processing of a drug product lack the training required to perform their assigned functions."
+    },
+    {
+      "name": "Employees engaged in the manufacture and processing of a drug product lack the training required to perform their assigned functions",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Employees engaged in the manufacture and processing of a drug product lack the training required to perform their assigned functions."
+      },
+      "confidence": 0.95,
+      "context": "Employees engaged in the manufacture and processing of a drug product lack the training required to perform their assigned functions."
+    },
+    {
+      "name": "21 CFR 211.25(a)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.85,
+      "context": "Employees engaged in the manufacture and processing of a drug product lack the training required to perform their assigned functions."
+    },
+    {
+      "name": "Training procedure",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "RD-03-01-019 Revision W"
+      },
+      "confidence": 0.9,
+      "context": "(Document No. RD-03-01-019, Revision W)"
+    },
+    {
+      "name": "FEI1416980/2025-11-25/OBS5",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "5",
+        "headline": "Laboratory records do not include a description of the sample received for testing, the quantity of the sample and the date the sample was received for testing",
+        "evidence_summary": "No adequate sample logs exist for EM samples that failed the absence test between 2025-01-01 and 2025-11-20; there is no record of receipt and tracking of the samples sent to confirmatory testing under RD-02-01-020.",
+        "record_type": "483",
+        "redacted": true
+      },
+      "confidence": 0.97,
+      "context": "OBSERVATION 5 Laboratory records do not include a description of the sample received for testing, the quantity of the sample and the date the sample was received for testing."
+    },
+    {
+      "name": "Laboratory records do not include a description of the sample received for testing, the quantity of the sample and the date the sample was received for testing",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Laboratory records do not include a description of the sample received for testing, the quantity of the sample and the date the sample was received for testing."
+      },
+      "confidence": 0.95,
+      "context": "Laboratory records do not include a description of the sample received for testing, the quantity of the sample and the date the sample was received for testing."
+    },
+    {
+      "name": "21 CFR 211.194(a)(1)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.85,
+      "context": "Laboratory records do not include a description of the sample received for testing, the quantity of the sample and the date the sample was received for testing."
+    },
+    {
+      "name": "Laboratory Records",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "your firm does not maintain adequate sample logs for environmental monitoring (EM) samples"
+    },
+    {
+      "name": "Sample log",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "your firm does not maintain adequate sample logs for environmental monitoring (EM) samples"
+    }
+  ],
+  "relations": [
+    {
+      "relation_type": "HAS_INSPECTION",
+      "source_entity": "Baxter Healthcare (FEI 1416980)",
+      "target_entity": "FEI1416980/2025-11-17..2025-11-25",
+      "confidence": 0.95,
+      "evidence": "RECORD TYPE: 483 | FEI: 1416980"
+    },
+    {
+      "relation_type": "RECEIVES_REPORT",
+      "source_entity": "Jacob Winchell",
+      "target_entity": "FEI1416980/2025-11-17..2025-11-25",
+      "confidence": 0.9,
+      "evidence": "Jacob A. Winchell, Site Director"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "Baxter Healthcare (FEI 1416980)",
+      "target_entity": "Jacob Winchell",
+      "confidence": 0.85,
+      "evidence": "Jacob A. Winchell, Site Director"
+    },
+    {
+      "relation_type": "INSPECTS",
+      "source_entity": "Shafiq Ahadi",
+      "target_entity": "FEI1416980/2025-11-17..2025-11-25",
+      "confidence": 0.9,
+      "evidence": "SEE REVERSE | Shafig Ahadi, Investigator 11/25/2025"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI1416980/2025-11-17..2025-11-25",
+      "target_entity": "FEI1416980/2025-11-25/OBS1",
+      "confidence": 0.97,
+      "evidence": "OBSERVATION 1 Laboratory controls do not include the establishment of scientifically sound and appropriate test procedures"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI1416980/2025-11-25/OBS1",
+      "target_entity": "Laboratory controls do not include the establishment of scientifically sound and appropriate test procedures designed to assure that drug products conform to appropriate standards of identity, strength, quality and purity",
+      "confidence": 0.95,
+      "evidence": "Laboratory controls do not include the establishment of scientifically sound and appropriate test procedures designed to assure that drug products conform to appropriate standards of identity, strength, quality and purity."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI1416980/2025-11-25/OBS1",
+      "target_entity": "21 CFR 211.160(b)",
+      "confidence": 0.8,
+      "evidence": "Laboratory controls do not include the establishment of scientifically sound and appropriate test procedures designed to assure that drug products conform to appropriate standards of identity, strength, quality and purity.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Laboratory controls do not include the establishment of scientifically sound and appropriate test procedures designed to assure that drug products conform to appropriate standards of identity, strength, quality and purity",
+      "target_entity": "21 CFR 211.160(b)",
+      "confidence": 0.8,
+      "evidence": "Laboratory controls do not include the establishment of scientifically sound and appropriate test procedures designed to assure that drug products conform to appropriate standards of identity, strength, quality and purity."
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI1416980/2025-11-25/OBS1",
+      "target_entity": "Laboratory Control System",
+      "confidence": 0.8,
+      "evidence": "Laboratory controls do not include the establishment of scientifically sound and appropriate test procedures designed to assure that drug products conform to appropriate standards of identity, strength, quality and purity."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI1416980/2025-11-25/OBS1",
+      "target_entity": "Laboratory Controls",
+      "confidence": 0.8,
+      "evidence": "there are no analytical methods for detection of [REDACTED-b4] from [REDACTED-b4] samples taken from [REDACTED-b4] areas."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI1416980/2025-11-25/OBS1",
+      "target_entity": "Environmental Monitoring",
+      "confidence": 0.65,
+      "evidence": "your firm's environmental monitoring (EM) program for cross-contamination detection has significant limitations in scope and coverage."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI1416980/2025-11-25/OBS1",
+      "target_entity": "Contamination Control",
+      "confidence": 0.65,
+      "evidence": "The current test method utilized only detects [REDACTED-b4] and fails to include [REDACTED-b4] manufactured in the same facility."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI1416980/2025-11-25/OBS1",
+      "target_entity": "Environmental monitoring program",
+      "confidence": 0.9,
+      "evidence": "your firm's environmental monitoring (EM) program for cross-contamination detection has significant limitations in scope and coverage."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI1416980/2025-11-25/OBS1",
+      "target_entity": "Test method procedure",
+      "confidence": 0.9,
+      "evidence": "(Procedure RD-02-01-020, Document No. 1138932, Revision H)"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI1416980/2025-11-17..2025-11-25",
+      "target_entity": "FEI1416980/2025-11-25/OBS2",
+      "confidence": 0.97,
+      "evidence": "OBSERVATION 2 The responsibilities and procedures applicable to the quality control unit are not fully followed."
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI1416980/2025-11-25/OBS2",
+      "target_entity": "The responsibilities and procedures applicable to the quality control unit are not fully followed",
+      "confidence": 0.95,
+      "evidence": "The responsibilities and procedures applicable to the quality control unit are not fully followed."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI1416980/2025-11-25/OBS2",
+      "target_entity": "21 CFR 211.22(d)",
+      "confidence": 0.85,
+      "evidence": "The responsibilities and procedures applicable to the quality control unit are not fully followed.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "The responsibilities and procedures applicable to the quality control unit are not fully followed",
+      "target_entity": "21 CFR 211.22(d)",
+      "confidence": 0.85,
+      "evidence": "The responsibilities and procedures applicable to the quality control unit are not fully followed."
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI1416980/2025-11-25/OBS2",
+      "target_entity": "Quality System",
+      "confidence": 0.85,
+      "evidence": "The responsibilities and procedures applicable to the quality control unit are not fully followed."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI1416980/2025-11-25/OBS2",
+      "target_entity": "Quality Unit Oversight",
+      "confidence": 0.85,
+      "evidence": "The oversight by the Quality Control (QC) unit is deficient in that there is no written procedure defining"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI1416980/2025-11-25/OBS2",
+      "target_entity": "Contamination Control",
+      "confidence": 0.65,
+      "evidence": "Risk assessments have failed to adequately evaluate cross-contamination risks in these laboratories"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI1416980/2025-11-25/OBS2",
+      "target_entity": "Written Procedures",
+      "confidence": 0.65,
+      "evidence": "The oversight by the Quality Control (QC) unit is deficient in that there is no written procedure defining"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI1416980/2025-11-25/OBS2",
+      "target_entity": "Sterility laboratory",
+      "confidence": 0.9,
+      "evidence": "The sterility laboratory, located within the [REDACTED-b4] building [REDACTED-b4] performs both internal and contracted sterility testing"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI1416980/2025-11-25/OBS2",
+      "target_entity": "QC microbiology laboratory",
+      "confidence": 0.9,
+      "evidence": "The QC Microbiology Laboratory is located in the [REDACTED-b4] section of [REDACTED-b4] Building."
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI1416980/2025-11-25/OBS2",
+      "target_entity": "R&D laboratory",
+      "confidence": 0.8,
+      "evidence": "approving test results generated by R&D laboratories, who perform testing of commercial product."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI1416980/2025-11-25/OBS2",
+      "target_entity": "Risk assessment",
+      "confidence": 0.9,
+      "evidence": "Risk assessments have failed to adequately evaluate cross-contamination risks in these laboratories"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI1416980/2025-11-25/OBS2",
+      "target_entity": "SOP",
+      "confidence": 0.8,
+      "evidence": "there is no written procedure defining the roles and responsibilities of QC and R&D"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI1416980/2025-11-25/OBS2",
+      "target_entity": "Environmental monitoring program",
+      "confidence": 0.7,
+      "evidence": "This laboratory performs both internal and contracted testing, including environmental monitoring and solution bioburden testing"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI1416980/2025-11-17..2025-11-25",
+      "target_entity": "FEI1416980/2025-11-25/OBS3",
+      "confidence": 0.97,
+      "evidence": "OBSERVATION 3 Appropriate controls are not exercised over computers or related systems to assure that changes in master production and control records or other records are instituted only by authorized personnel."
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI1416980/2025-11-25/OBS3",
+      "target_entity": "Appropriate controls are not exercised over computers or related systems to assure that changes in master production and control records or other records are instituted only by authorized personnel",
+      "confidence": 0.95,
+      "evidence": "Appropriate controls are not exercised over computers or related systems to assure that changes in master production and control records or other records are instituted only by authorized personnel."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI1416980/2025-11-25/OBS3",
+      "target_entity": "21 CFR 211.68(b)",
+      "confidence": 0.85,
+      "evidence": "Appropriate controls are not exercised over computers or related systems to assure that changes in master production and control records or other records are instituted only by authorized personnel.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Appropriate controls are not exercised over computers or related systems to assure that changes in master production and control records or other records are instituted only by authorized personnel",
+      "target_entity": "21 CFR 211.68(b)",
+      "confidence": 0.85,
+      "evidence": "Appropriate controls are not exercised over computers or related systems to assure that changes in master production and control records or other records are instituted only by authorized personnel."
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI1416980/2025-11-25/OBS3",
+      "target_entity": "Facilities and Equipment System",
+      "confidence": 0.85,
+      "evidence": "Appropriate controls are not exercised over computers or related systems to assure that changes in master production and control records or other records are instituted only by authorized personnel."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI1416980/2025-11-25/OBS3",
+      "target_entity": "Data Integrity",
+      "confidence": 0.85,
+      "evidence": "the raw data generated and captured can be modified and deleted without administrative-level permissions, audit trails, or electronic records documenting such modification."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI1416980/2025-11-25/OBS3",
+      "target_entity": "Computerized Systems",
+      "confidence": 0.85,
+      "evidence": "the raw data generated and captured can be modified and deleted without administrative-level permissions, audit trails, or electronic records documenting such modification."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI1416980/2025-11-25/OBS3",
+      "target_entity": "Training",
+      "confidence": 0.65,
+      "evidence": "There is no training provided to R&D personnel regarding the handling, storage, and archiving of raw data."
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI1416980/2025-11-25/OBS3",
+      "target_entity": "R&D laboratory",
+      "confidence": 0.85,
+      "evidence": "that interfaces with the [REDACTED-b4] instrument [REDACTED-b4] in the R&D laboratory, for the performance of confirmatory testing"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI1416980/2025-11-25/OBS3",
+      "target_entity": "Audit trail",
+      "confidence": 0.9,
+      "evidence": "without administrative-level permissions, audit trails, or electronic records documenting such modification."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI1416980/2025-11-25/OBS3",
+      "target_entity": "Laboratory instrument software",
+      "confidence": 0.85,
+      "evidence": "The software, [REDACTED-b4] that interfaces with the [REDACTED-b4] instrument [REDACTED-b4] in the R&D laboratory"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI1416980/2025-11-25/OBS3",
+      "target_entity": "Raw data",
+      "confidence": 0.85,
+      "evidence": "your R&D personnel demonstrated that the raw data generated from confirmation testing stored in computer folder [REDACTED-b4] can be potentially modified and deleted."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI1416980/2025-11-25/OBS3",
+      "target_entity": "Data integrity gap assessment",
+      "confidence": 0.9,
+      "evidence": "Data integrity gap assessment has not been performed to ensure adequate controls are in place to"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI1416980/2025-11-25/OBS3",
+      "target_entity": "Test method procedure",
+      "confidence": 0.85,
+      "evidence": "As A Referee Method For Medical Products Procedure RD-02-01-020"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI1416980/2025-11-25/OBS3",
+      "target_entity": "Training program",
+      "confidence": 0.75,
+      "evidence": "There is no training provided to R&D personnel regarding the handling, storage, and archiving of raw data."
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI1416980/2025-11-17..2025-11-25",
+      "target_entity": "FEI1416980/2025-11-25/OBS4",
+      "confidence": 0.97,
+      "evidence": "OBSERVATION 4 Employees engaged in the manufacture and processing of a drug product lack the training required to perform their assigned functions."
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI1416980/2025-11-25/OBS4",
+      "target_entity": "Employees engaged in the manufacture and processing of a drug product lack the training required to perform their assigned functions",
+      "confidence": 0.95,
+      "evidence": "Employees engaged in the manufacture and processing of a drug product lack the training required to perform their assigned functions."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI1416980/2025-11-25/OBS4",
+      "target_entity": "21 CFR 211.25(a)",
+      "confidence": 0.85,
+      "evidence": "Employees engaged in the manufacture and processing of a drug product lack the training required to perform their assigned functions.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Employees engaged in the manufacture and processing of a drug product lack the training required to perform their assigned functions",
+      "target_entity": "21 CFR 211.25(a)",
+      "confidence": 0.85,
+      "evidence": "Employees engaged in the manufacture and processing of a drug product lack the training required to perform their assigned functions."
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI1416980/2025-11-25/OBS4",
+      "target_entity": "Quality System",
+      "confidence": 0.85,
+      "evidence": "Employees engaged in the manufacture and processing of a drug product lack the training required to perform their assigned functions."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI1416980/2025-11-25/OBS4",
+      "target_entity": "Training",
+      "confidence": 0.9,
+      "evidence": "QC analysts performing [REDACTED-b4] testing have not completed mandatory training requirements per the firm's training procedure"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI1416980/2025-11-25/OBS4",
+      "target_entity": "Quality Unit Oversight",
+      "confidence": 0.6,
+      "evidence": "are not trained by the quality team, resulting in inadequate oversight of personnel qualifications."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI1416980/2025-11-25/OBS4",
+      "target_entity": "Training procedure",
+      "confidence": 0.9,
+      "evidence": "(Document No. RD-03-01-019, Revision W)"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI1416980/2025-11-25/OBS4",
+      "target_entity": "Environmental monitoring program",
+      "confidence": 0.7,
+      "evidence": "QC analysts responsible for testing of environmental samples (EM) for the absence of"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI1416980/2025-11-17..2025-11-25",
+      "target_entity": "FEI1416980/2025-11-25/OBS5",
+      "confidence": 0.97,
+      "evidence": "OBSERVATION 5 Laboratory records do not include a description of the sample received for testing, the quantity of the sample and the date the sample was received for testing."
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI1416980/2025-11-25/OBS5",
+      "target_entity": "Laboratory records do not include a description of the sample received for testing, the quantity of the sample and the date the sample was received for testing",
+      "confidence": 0.95,
+      "evidence": "Laboratory records do not include a description of the sample received for testing, the quantity of the sample and the date the sample was received for testing."
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI1416980/2025-11-25/OBS5",
+      "target_entity": "21 CFR 211.194(a)(1)",
+      "confidence": 0.85,
+      "evidence": "Laboratory records do not include a description of the sample received for testing, the quantity of the sample and the date the sample was received for testing.",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Laboratory records do not include a description of the sample received for testing, the quantity of the sample and the date the sample was received for testing",
+      "target_entity": "21 CFR 211.194(a)(1)",
+      "confidence": 0.85,
+      "evidence": "Laboratory records do not include a description of the sample received for testing, the quantity of the sample and the date the sample was received for testing."
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI1416980/2025-11-25/OBS5",
+      "target_entity": "Laboratory Control System",
+      "confidence": 0.85,
+      "evidence": "Laboratory records do not include a description of the sample received for testing, the quantity of the sample and the date the sample was received for testing."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI1416980/2025-11-25/OBS5",
+      "target_entity": "Laboratory Records",
+      "confidence": 0.9,
+      "evidence": "your firm does not maintain adequate sample logs for environmental monitoring (EM) samples"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI1416980/2025-11-25/OBS5",
+      "target_entity": "Data Integrity",
+      "confidence": 0.6,
+      "evidence": "there is no record of the receipt and tracking of these samples"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI1416980/2025-11-25/OBS5",
+      "target_entity": "Sample log",
+      "confidence": 0.9,
+      "evidence": "your firm does not maintain adequate sample logs for environmental monitoring (EM) samples"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI1416980/2025-11-25/OBS5",
+      "target_entity": "Test method procedure",
+      "confidence": 0.85,
+      "evidence": "(Document no. RD-02-01-020, Revision S)"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI1416980/2025-11-25/OBS5",
+      "target_entity": "Environmental monitoring program",
+      "confidence": 0.7,
+      "evidence": "your firm does not maintain adequate sample logs for environmental monitoring (EM) samples"
+    }
+  ],
+  "cost_usd": 0.0,
+  "model_used": "claude-opus-5-5",
+  "domain_name": "fda-483",
+  "chunk_size": 10000,
+  "extracted_at": "2026-12-01T18:08:54.406461+00:00",
+  "error": null
+}

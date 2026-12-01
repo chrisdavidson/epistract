@@ -1,0 +1,381 @@
+{
+  "metadata": {
+    "domain": "fda-483",
+    "description": "483 epistemic analysis: observation status, repeats, response coverage, escalation",
+    "generated_from": "tests/corpora/10_fda_483/output/graph_data.json",
+    "total_relations": 298,
+    "rules": {
+      "repeat_min_inspections": 2,
+      "repeat_high_inspections": 3,
+      "response_window_business_days": 15,
+      "cross_site_min_sites": 2,
+      "cross_site_recurring_min_inspections": 2,
+      "cross_site_concurrent_years": 3,
+      "cross_site_cluster_overlap": 0.5,
+      "inferred_confidence_below": 0.9
+    }
+  },
+  "epistemic_status_counts": {
+    "observed": 101,
+    "observed-hedged": 0,
+    "inferred": 66,
+    "annotated": 0,
+    "committed": 0,
+    "disputed": 0,
+    "confirmed": 0,
+    "superseded": 0
+  },
+  "summary": {
+    "observations": 15,
+    "repeat_findings": 0,
+    "unaddressed_observations": 0,
+    "disputed_observations": 0,
+    "late_responses": 0,
+    "cross_site_patterns": 3,
+    "cross_site_isolated": 0,
+    "hedged_observations": 0,
+    "document_types": {
+      "483": 4
+    },
+    "epistemic_status_counts": {
+      "observed": 101,
+      "observed-hedged": 0,
+      "inferred": 66,
+      "annotated": 0,
+      "committed": 0,
+      "disputed": 0,
+      "confirmed": 0,
+      "superseded": 0
+    }
+  },
+  "base_domain": {
+    "description": "Investigator-observed conditions and their stated links",
+    "relation_count": 101
+  },
+  "super_domain": {
+    "domain": "fda-483",
+    "description": "Inspection-history layer: repeats, responses, escalation, cross-site patterns",
+    "risks": [
+      {
+        "id": "risk_1",
+        "description": "Equipment Qualification at 2 baxter sites \u2014 FEI 10000115571: 1 inspection (2024); FEI 3002806419: 1 inspection (2024)",
+        "severity": "MEDIUM",
+        "category": "cross_site_concurrent",
+        "suggested_action": "Cited at these sites in the same period: check for a shared corporate procedure or oversight gap."
+      },
+      {
+        "id": "risk_2",
+        "description": "Data Integrity / Computerized Systems at 2 baxter sites \u2014 FEI 1416980: 1 inspection (2025); FEI 3002806419: 1 inspection (2024)",
+        "severity": "MEDIUM",
+        "category": "cross_site_concurrent",
+        "suggested_action": "Cited at these sites in the same period: check for a shared corporate procedure or oversight gap."
+      },
+      {
+        "id": "risk_3",
+        "description": "Written Procedures at 2 baxter sites \u2014 FEI 10000115571: 1 inspection (2024); FEI 1416980: 1 inspection (2025)",
+        "severity": "MEDIUM",
+        "category": "cross_site_concurrent",
+        "suggested_action": "Cited at these sites in the same period: check for a shared corporate procedure or oversight gap."
+      }
+    ],
+    "coverage_gaps": [],
+    "conflicts": [],
+    "six_system_profile": {
+      "10000115571": {
+        "Production System": 1
+      },
+      "ALL": {
+        "Production System": 5,
+        "Laboratory Control System": 2,
+        "Quality System": 2,
+        "Facilities and Equipment System": 5,
+        "Materials System": 1
+      },
+      "1416980": {
+        "Laboratory Control System": 2,
+        "Quality System": 2,
+        "Facilities and Equipment System": 1
+      },
+      "3002806419": {
+        "Production System": 3,
+        "Facilities and Equipment System": 2,
+        "Materials System": 1
+      },
+      "3015144909": {
+        "Facilities and Equipment System": 2,
+        "Production System": 1
+      }
+    },
+    "inspection_timelines": [
+      {
+        "rule_name": "escalation_chain",
+        "type": "timeline",
+        "severity": "INFO",
+        "fei": "10000115571",
+        "form_483_count": 1,
+        "timeline": [
+          {
+            "date": "2024-07-26",
+            "doc_type": "483",
+            "document": "483_fei10000115571_2024_07_26_baxter_pharmaceutical_solutions_llc_195577",
+            "date_basis": "observation_key"
+          }
+        ],
+        "description": "FEI 10000115571: 1 483(s) on record; no firm response in this corpus"
+      },
+      {
+        "rule_name": "escalation_chain",
+        "type": "timeline",
+        "severity": "INFO",
+        "fei": "1416980",
+        "form_483_count": 1,
+        "timeline": [
+          {
+            "date": "2025-11-25",
+            "doc_type": "483",
+            "document": "483_fei1416980_2025_11_25_baxter_healthcare_corporation_195554",
+            "date_basis": "observation_key"
+          }
+        ],
+        "description": "FEI 1416980: 1 483(s) on record; no firm response in this corpus"
+      },
+      {
+        "rule_name": "escalation_chain",
+        "type": "timeline",
+        "severity": "INFO",
+        "fei": "3002806419",
+        "form_483_count": 1,
+        "timeline": [
+          {
+            "date": "2024-08-27",
+            "doc_type": "483",
+            "document": "483_fei3002806419_2024_08_27_baxter_oncology_gmbh_189489",
+            "date_basis": "observation_key"
+          }
+        ],
+        "description": "FEI 3002806419: 1 483(s) on record; no firm response in this corpus"
+      },
+      {
+        "rule_name": "escalation_chain",
+        "type": "timeline",
+        "severity": "INFO",
+        "fei": "3015144909",
+        "form_483_count": 1,
+        "timeline": [
+          {
+            "date": "2026-09-08",
+            "doc_type": "483",
+            "document": "483_fei3015144909_2026_09_08_staq_pharma_inc_196834",
+            "date_basis": "observation_key"
+          }
+        ],
+        "description": "FEI 3015144909: 1 483(s) on record; no firm response in this corpus"
+      }
+    ],
+    "response_timeliness": [],
+    "hedged_observations": [],
+    "custom_findings": {
+      "repeat_observations": [],
+      "response_coverage": [],
+      "response_timeliness": [],
+      "escalation_chain": [
+        {
+          "rule_name": "escalation_chain",
+          "type": "timeline",
+          "severity": "INFO",
+          "fei": "10000115571",
+          "form_483_count": 1,
+          "timeline": [
+            {
+              "date": "2024-07-26",
+              "doc_type": "483",
+              "document": "483_fei10000115571_2024_07_26_baxter_pharmaceutical_solutions_llc_195577",
+              "date_basis": "observation_key"
+            }
+          ],
+          "description": "FEI 10000115571: 1 483(s) on record; no firm response in this corpus"
+        },
+        {
+          "rule_name": "escalation_chain",
+          "type": "timeline",
+          "severity": "INFO",
+          "fei": "1416980",
+          "form_483_count": 1,
+          "timeline": [
+            {
+              "date": "2025-11-25",
+              "doc_type": "483",
+              "document": "483_fei1416980_2025_11_25_baxter_healthcare_corporation_195554",
+              "date_basis": "observation_key"
+            }
+          ],
+          "description": "FEI 1416980: 1 483(s) on record; no firm response in this corpus"
+        },
+        {
+          "rule_name": "escalation_chain",
+          "type": "timeline",
+          "severity": "INFO",
+          "fei": "3002806419",
+          "form_483_count": 1,
+          "timeline": [
+            {
+              "date": "2024-08-27",
+              "doc_type": "483",
+              "document": "483_fei3002806419_2024_08_27_baxter_oncology_gmbh_189489",
+              "date_basis": "observation_key"
+            }
+          ],
+          "description": "FEI 3002806419: 1 483(s) on record; no firm response in this corpus"
+        },
+        {
+          "rule_name": "escalation_chain",
+          "type": "timeline",
+          "severity": "INFO",
+          "fei": "3015144909",
+          "form_483_count": 1,
+          "timeline": [
+            {
+              "date": "2026-09-08",
+              "doc_type": "483",
+              "document": "483_fei3015144909_2026_09_08_staq_pharma_inc_196834",
+              "date_basis": "observation_key"
+            }
+          ],
+          "description": "FEI 3015144909: 1 483(s) on record; no firm response in this corpus"
+        }
+      ],
+      "cross_site_pattern": [
+        {
+          "rule_name": "cross_site_pattern",
+          "type": "cross_site_concurrent",
+          "strength": "concurrent",
+          "severity": "MEDIUM",
+          "parent": "baxter",
+          "grouping_basis": "name_prefix",
+          "cited": "Equipment Qualification",
+          "labels": [
+            "Equipment Qualification"
+          ],
+          "themes": [
+            "Equipment Qualification"
+          ],
+          "regulations": [],
+          "sites": [
+            "10000115571",
+            "3002806419"
+          ],
+          "per_site": {
+            "10000115571": {
+              "inspections": 1,
+              "dates": [
+                "2024-07-26"
+              ],
+              "observations": [
+                "FEI10000115571/2024-07-26/OBS1"
+              ]
+            },
+            "3002806419": {
+              "inspections": 1,
+              "dates": [
+                "2024-08-27"
+              ],
+              "observations": [
+                "FEI3002806419/2024-08-27/OBS4",
+                "FEI3002806419/2024-08-27/OBS2",
+                "FEI3002806419/2024-08-27/OBS6"
+              ]
+            }
+          },
+          "description": "Equipment Qualification at 2 baxter sites \u2014 FEI 10000115571: 1 inspection (2024); FEI 3002806419: 1 inspection (2024)"
+        },
+        {
+          "rule_name": "cross_site_pattern",
+          "type": "cross_site_concurrent",
+          "strength": "concurrent",
+          "severity": "MEDIUM",
+          "parent": "baxter",
+          "grouping_basis": "name_prefix",
+          "cited": "Data Integrity",
+          "labels": [
+            "Data Integrity",
+            "Computerized Systems"
+          ],
+          "themes": [
+            "Data Integrity",
+            "Computerized Systems"
+          ],
+          "regulations": [],
+          "sites": [
+            "1416980",
+            "3002806419"
+          ],
+          "per_site": {
+            "1416980": {
+              "inspections": 1,
+              "dates": [
+                "2025-11-25"
+              ],
+              "observations": [
+                "FEI1416980/2025-11-25/OBS5",
+                "FEI1416980/2025-11-25/OBS3"
+              ]
+            },
+            "3002806419": {
+              "inspections": 1,
+              "dates": [
+                "2024-08-27"
+              ],
+              "observations": [
+                "FEI3002806419/2024-08-27/OBS5"
+              ]
+            }
+          },
+          "description": "Data Integrity / Computerized Systems at 2 baxter sites \u2014 FEI 1416980: 1 inspection (2025); FEI 3002806419: 1 inspection (2024)"
+        },
+        {
+          "rule_name": "cross_site_pattern",
+          "type": "cross_site_concurrent",
+          "strength": "concurrent",
+          "severity": "MEDIUM",
+          "parent": "baxter",
+          "grouping_basis": "name_prefix",
+          "cited": "Written Procedures",
+          "labels": [
+            "Written Procedures"
+          ],
+          "themes": [
+            "Written Procedures"
+          ],
+          "regulations": [],
+          "sites": [
+            "10000115571",
+            "1416980"
+          ],
+          "per_site": {
+            "10000115571": {
+              "inspections": 1,
+              "dates": [
+                "2024-07-26"
+              ],
+              "observations": [
+                "FEI10000115571/2024-07-26/OBS1"
+              ]
+            },
+            "1416980": {
+              "inspections": 1,
+              "dates": [
+                "2025-11-25"
+              ],
+              "observations": [
+                "FEI1416980/2025-11-25/OBS2"
+              ]
+            }
+          },
+          "description": "Written Procedures at 2 baxter sites \u2014 FEI 10000115571: 1 inspection (2024); FEI 1416980: 1 inspection (2025)"
+        }
+      ],
+      "hedged_findings": []
+    }
+  },
+  "generator": "label_epistemic"
+}

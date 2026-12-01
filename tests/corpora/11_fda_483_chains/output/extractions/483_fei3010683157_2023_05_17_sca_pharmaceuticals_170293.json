@@ -1,0 +1,925 @@
+{
+  "document_id": "483_fei3010683157_2023_05_17_sca_pharmaceuticals_170293",
+  "document_path": "",
+  "chunks_processed": 1,
+  "entities": [
+    {
+      "name": "SCA Pharmaceuticals (FEI 3010683157)",
+      "entity_type": "ESTABLISHMENT",
+      "attributes": {
+        "fei": "3010683157",
+        "firm_name_printed": "SCA Pharmaceuticals, Inc.",
+        "address": "8821 Knoedl Ct",
+        "city": "Little Rock",
+        "state": "AR",
+        "zip": "72205-4600",
+        "country": "USA",
+        "establishment_type": "Outsourcing Facility"
+      },
+      "confidence": 0.98,
+      "context": "SCA Phar maceuticals ,                         I nc .                           8821 Knoedl Ct"
+    },
+    {
+      "name": "FEI3010683157/2023-05-02..2023-05-17",
+      "entity_type": "INSPECTION",
+      "attributes": {
+        "start_date": "2023-05-02",
+        "end_date": "2023-05-17",
+        "issue_date": "2023-05-17",
+        "district": "Dallas, TX",
+        "observation_count": 4,
+        "record_type": "483",
+        "record_date": "2023-05-17"
+      },
+      "confidence": 0.97,
+      "context": "1201 Main Street , Suit e 7200                                                                   5/2/2023 - 5/17/2023 *"
+    },
+    {
+      "name": "Scott Luce",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "firm_official",
+        "title": "CEO",
+        "name_printed": "Scott P. Luce"
+      },
+      "confidence": 0.95,
+      "context": "Scott P . Luce, CEO"
+    },
+    {
+      "name": "Margaret Annes",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "investigator",
+        "title": "CSO",
+        "name_printed": "Margaret M Annes"
+      },
+      "confidence": 0.95,
+      "context": "SEE REVERSE                    Margar e t M Annes , cso"
+    },
+    {
+      "name": "Lisa Hilliard",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "investigator",
+        "title": "Investigator",
+        "name_printed": "Lisa R Hilliard"
+      },
+      "confidence": 0.95,
+      "context": "OF THIS PAGE                 Lisa R Hilliard, Investigator"
+    },
+    {
+      "name": "Megan Ziegler",
+      "entity_type": "PERSON",
+      "attributes": {
+        "role": "investigator",
+        "title": "CSO",
+        "name_printed": "Megan T Ziegler"
+      },
+      "confidence": 0.95,
+      "context": "Megan T Ziegler, cso"
+    },
+    {
+      "name": "FEI3010683157/2023-05-17/OBS1",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "1",
+        "headline": "Aseptic processing areas are deficient regarding the system for monitoring environmental conditions",
+        "evidence_summary": "No scientifically based EM plan with defined sampling frequency and timing: timing of viable active air samples per shift is left to the sampler's discretion, and continuous non-viable particle monitoring in the ISO 5 LFHs is not turned on until after a (redacted) connection.",
+        "sub_items": "a, b",
+        "record_type": "483",
+        "redacted": true,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "Aseptic processing areas are deficient regarding the system for monitoring environmental"
+    },
+    {
+      "name": "Aseptic processing areas are deficient regarding the system for monitoring environmental conditions",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Aseptic processing areas are deficient regarding the system for monitoring environmental cond itions."
+      },
+      "confidence": 0.95,
+      "context": "Aseptic processing areas are deficient regarding the system for monitoring environmental"
+    },
+    {
+      "name": "21 CFR 211.42(c)(10)(iv)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.87,
+      "context": "Aseptic processing areas are deficient regarding the system for monitoring environmental"
+    },
+    {
+      "name": "Facilities and Equipment System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.87,
+      "context": "Aseptic processing areas are deficient regarding the system for monitoring environmental"
+    },
+    {
+      "name": "Environmental Monitoring",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.93,
+      "context": "Specifically, your firm has not developed an environmental monitoring plan based upon sound"
+    },
+    {
+      "name": "Environmental monitoring program",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.88,
+      "context": "Specifically, your firm has not developed an environmental monitoring plan based upon sound"
+    },
+    {
+      "name": "Non-viable particle monitoring system",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "kind": "monitoring system"
+      },
+      "confidence": 0.85,
+      "context": "b) The continuous non-viable particle monitoring system is not turned on in the ISO 5"
+    },
+    {
+      "name": "ISO 5 laminar airflow workstation",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {},
+      "confidence": 0.9,
+      "context": "b) The continuous non-viable particle monitoring system is not turned on in the ISO 5"
+    },
+    {
+      "name": "FEI3010683157/2023-05-17/OBS2",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "2",
+        "headline": "Aseptic processing areas are deficient regarding air supply that is filtered through high-efficiency particulate air filters under positive pressure",
+        "evidence_summary": "Certification reports for the ISO 5 LFHs in ISO 7 Cleanroom 902 omit unidirectional air velocity near the work surface, and air return vents in Room 902 are blocked by carts, totes, hoods, tables and trash receptacles; a July 2022 smoke study showed airflow failing to reach obstructed returns.",
+        "sub_items": "a, b",
+        "record_type": "483",
+        "redacted": true,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "Aseptic processing areas are deficient regard ing air supply that is filtered through high-"
+    },
+    {
+      "name": "Aseptic processing areas are deficient regarding air supply filtered through high-efficiency particulate air filters under positive pressure",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Aseptic processing areas are deficient regard ing air supply that is filtered through high- efficiency particulate air filters under positive pressure."
+      },
+      "confidence": 0.95,
+      "context": "Aseptic processing areas are deficient regard ing air supply that is filtered through high-"
+    },
+    {
+      "name": "21 CFR 211.42(c)(10)(iii)",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.85,
+      "context": "Aseptic processing areas are deficient regard ing air supply that is filtered through high-"
+    },
+    {
+      "name": "HVAC and Pressure Differentials",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "a) The last two (2) certification reports dated_\u00ae (4         land [( 6 ) (4) I for the [( 6) (4 )j"
+    },
+    {
+      "name": "Smoke Studies and Airflow",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "totes, laminar flow hoods, tables, and trash receptacles. A smoke study performed on"
+    },
+    {
+      "name": "ISO 7 cleanroom",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "room": "902"
+      },
+      "confidence": 0.93,
+      "context": "Specifically, ISO 7 Cleanroom 902 is wher~~;(~ of vials admixing , and filling of syringes,"
+    },
+    {
+      "name": "Air return vent",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "kind": "equipment"
+      },
+      "confidence": 0.88,
+      "context": "b) Air return vents in Room 902 are at times blocked by items such as carts contain ing"
+    },
+    {
+      "name": "Cart",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "kind": "equipment"
+      },
+      "confidence": 0.85,
+      "context": "b) Air return vents in Room 902 are at times blocked by items such as carts contain ing"
+    },
+    {
+      "name": "Material transfer tote",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "kind": "equipment"
+      },
+      "confidence": 0.7,
+      "context": "totes, laminar flow hoods, tables, and trash receptacles. A smoke study performed on"
+    },
+    {
+      "name": "Certification report",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "note": "LFH certification"
+      },
+      "confidence": 0.85,
+      "context": "a) The last two (2) certification reports dated_\u00ae (4         land [( 6 ) (4) I for the [( 6) (4 )j"
+    },
+    {
+      "name": "Smoke study",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {},
+      "confidence": 0.88,
+      "context": "totes, laminar flow hoods, tables, and trash receptacles. A smoke study performed on"
+    },
+    {
+      "name": "FEI3010683157/2023-05-17/OBS3",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "3",
+        "headline": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has already been distributed",
+        "evidence_summary": "Passive air EM plates from ISO 5 LFHs (4/26 and 4/28/2023) had cracked/split media that readers and the secondary reviewer did not document on Form LAB-007-5-LR, and no deviation/investigation was opened; six lots were compounded in those hoods on those dates.",
+        "record_type": "483",
+        "redacted": true,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch"
+    },
+    {
+      "name": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed."
+      },
+      "confidence": 0.95,
+      "context": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch"
+    },
+    {
+      "name": "21 CFR 211.192",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.85,
+      "context": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch"
+    },
+    {
+      "name": "Quality System",
+      "entity_type": "QUALITY_SYSTEM",
+      "attributes": {},
+      "confidence": 0.85,
+      "context": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch"
+    },
+    {
+      "name": "Investigations and OOS",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.88,
+      "context": "split. In addition, no deviation/investigation was opened to investigate th is issue."
+    },
+    {
+      "name": "Environmental monitoring release form",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "identifier": "LAB-007-5-LR"
+      },
+      "confidence": 0.88,
+      "context": "including the employee performing the secondary review of plates, failed to document on Form"
+    },
+    {
+      "name": "Deviation report",
+      "entity_type": "SYSTEM_OR_RECORD",
+      "attributes": {
+        "missing": true
+      },
+      "confidence": 0.8,
+      "context": "split. In addition, no deviation/investigation was opened to investigate th is issue."
+    },
+    {
+      "name": "Fentanyl 2 mcg/mL and Bupivacaine Hydrochloride 0.125% in 0.9% Sodium Chloride",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "fentanyl; bupivacaine hydrochloride",
+        "strength": "2 mcg/mL; 0.125%",
+        "name_printed": "Fentanyl 2 mcg/ml and Bupivacaine HCI 0.125% in 0.9% Sodium",
+        "truncated": true,
+        "product_type": "drug"
+      },
+      "confidence": 0.88,
+      "context": "Fentanyl 2 mcg/ml and Bupivacaine HCI 0.125% in 0.9% Sodium"
+    },
+    {
+      "name": "Fentanyl 10 mcg/mL in 0.9% Sodium Chloride 100 mL bag",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "fentanyl",
+        "strength": "10 mcg/mL",
+        "dosage_form": "100 mL bag",
+        "product_type": "drug"
+      },
+      "confidence": 0.88,
+      "context": "Fentanyl 10 mcg/ml in 0.9% Sodium Chloride 100 ml Bag (1,000"
+    },
+    {
+      "name": "Methadone Hydrochloride 10 mg/mL 1 mL fill 3 mL syringe",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "methadone hydrochloride",
+        "strength": "10 mg/mL",
+        "dosage_form": "3 mL syringe",
+        "name_printed": "Methadone HCI 1O mg/ml 1 ml fill 3 ml Syringe (1 O mg/1 ml)",
+        "product_type": "drug"
+      },
+      "confidence": 0.88,
+      "context": "of Methadone HCI 1O mg/ml 1 ml fill 3 ml Syringe (1 O mg/1 ml)"
+    },
+    {
+      "name": "Phenylephrine Hydrochloride 40 mcg/mL in 0.9% Sodium Chloride 10 mL fill 12 mL syringe",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "phenylephrine hydrochloride",
+        "strength": "40 mcg/mL",
+        "dosage_form": "12 mL syringe",
+        "name_printed": "Phenylephrine HCI 40 mcg/ml in 0.9% Sodium Chloride 10 ml fill 12 ml Syringe (400 mcg/10 ml)(KC)",
+        "product_type": "drug"
+      },
+      "confidence": 0.88,
+      "context": "I of Phenylephrine HCI 40 mcg/ml in 0.9% Sodium Chloride 10 ml fill"
+    },
+    {
+      "name": "Fentanyl 10 mcg/mL in 0.9% Sodium Chloride 250 mL bag",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "fentanyl",
+        "strength": "10 mcg/mL",
+        "dosage_form": "250 mL bag",
+        "product_type": "drug"
+      },
+      "confidence": 0.88,
+      "context": "I of Fentanyl 1O mcg/ml in 0.9% Sodium Chloride 250 ml Bag (2,500"
+    },
+    {
+      "name": "Lidocaine PF 2% 5 mL fill 6 mL syringe",
+      "entity_type": "PRODUCT",
+      "attributes": {
+        "generic_name": "lidocaine",
+        "strength": "2%",
+        "dosage_form": "6 mL syringe",
+        "product_type": "drug"
+      },
+      "confidence": 0.88,
+      "context": "lof Lidocaine PF 2% 5 ml fill 6 ml Syringe"
+    },
+    {
+      "name": "FEI3010683157/2023-05-17/OBS4",
+      "entity_type": "OBSERVATION",
+      "attributes": {
+        "number": "4",
+        "headline": "Equipment used in the manufacture, processing, packing or holding of drug products is not of appropriate design to facilitate operations for its cleaning and maintenance",
+        "evidence_summary": "In ISO 7 Cleanroom 902 the epoxy coating on cart wheel covers was peeling and chipping, cart identification stickers were peeling, and green-epoxy wire shelving has no documentation of suitability for cleanrooms.",
+        "sub_items": "a, b, c",
+        "record_type": "483",
+        "redacted": false,
+        "hedged": false
+      },
+      "confidence": 0.97,
+      "context": "Equipment used in the manufacture, processing, packing or holding of drug products is not of"
+    },
+    {
+      "name": "Equipment used in the manufacture, processing, packing or holding of drug products is not of appropriate design to facilitate operations for its intended use and cleaning and maintenance",
+      "entity_type": "CITATION_TEXT",
+      "attributes": {
+        "raw_text": "Equipment used in the manufacture, processing, packing or holding of drug products is not of appropriate design to facilitate operations for its clean ing and maintenance."
+      },
+      "confidence": 0.95,
+      "context": "Equipment used in the manufacture, processing, packing or holding of drug products is not of"
+    },
+    {
+      "name": "21 CFR 211.63",
+      "entity_type": "REGULATION",
+      "attributes": {
+        "basis": "inferred",
+        "part": "211"
+      },
+      "confidence": 0.83,
+      "context": "Equipment used in the manufacture, processing, packing or holding of drug products is not of"
+    },
+    {
+      "name": "Equipment Qualification",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.8,
+      "context": "Equipment used in the manufacture, processing, packing or holding of drug products is not of"
+    },
+    {
+      "name": "Facility Maintenance",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.75,
+      "context": "May 4, 2023, we observed the epoxy coating peeling and chipping off of the wheel"
+    },
+    {
+      "name": "Cleaning and Disinfection",
+      "entity_type": "DEFICIENCY_THEME",
+      "attributes": {},
+      "confidence": 0.6,
+      "context": "May 4, 2023, we observed the epoxy coating peeling and chipping off of the wheel"
+    },
+    {
+      "name": "Wire shelving unit",
+      "entity_type": "LOCATION_AREA",
+      "attributes": {
+        "kind": "equipment"
+      },
+      "confidence": 0.88,
+      "context": "c) Your fi rm uses wire shelving units coated in a green epoxy finish in several cleanrooms,"
+    }
+  ],
+  "relations": [
+    {
+      "relation_type": "HAS_INSPECTION",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "FEI3010683157/2023-05-02..2023-05-17",
+      "confidence": 0.98,
+      "evidence": "1201 Main Street , Suit e 7200                                                                   5/2/2023 - 5/17/2023 *"
+    },
+    {
+      "relation_type": "RECEIVES_REPORT",
+      "source_entity": "Scott Luce",
+      "target_entity": "FEI3010683157/2023-05-02..2023-05-17",
+      "confidence": 0.95,
+      "evidence": "Scott P . Luce, CEO"
+    },
+    {
+      "relation_type": "EMPLOYS",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Scott Luce",
+      "confidence": 0.93,
+      "evidence": "Scott P . Luce, CEO"
+    },
+    {
+      "relation_type": "INSPECTS",
+      "source_entity": "Margaret Annes",
+      "target_entity": "FEI3010683157/2023-05-02..2023-05-17",
+      "confidence": 0.95,
+      "evidence": "SEE REVERSE                    Margar e t M Annes , cso"
+    },
+    {
+      "relation_type": "INSPECTS",
+      "source_entity": "Lisa Hilliard",
+      "target_entity": "FEI3010683157/2023-05-02..2023-05-17",
+      "confidence": 0.95,
+      "evidence": "OF THIS PAGE                 Lisa R Hilliard, Investigator"
+    },
+    {
+      "relation_type": "INSPECTS",
+      "source_entity": "Megan Ziegler",
+      "target_entity": "FEI3010683157/2023-05-02..2023-05-17",
+      "confidence": 0.95,
+      "evidence": "Megan T Ziegler, cso"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3010683157/2023-05-02..2023-05-17",
+      "target_entity": "FEI3010683157/2023-05-17/OBS1",
+      "confidence": 0.98,
+      "evidence": "Aseptic processing areas are deficient regarding the system for monitoring environmental"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3010683157/2023-05-17/OBS1",
+      "target_entity": "Aseptic processing areas are deficient regarding the system for monitoring environmental conditions",
+      "confidence": 0.95,
+      "evidence": "Aseptic processing areas are deficient regarding the system for monitoring environmental"
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3010683157/2023-05-17/OBS1",
+      "target_entity": "21 CFR 211.42(c)(10)(iv)",
+      "confidence": 0.87,
+      "evidence": "Aseptic processing areas are deficient regarding the system for monitoring environmental",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Aseptic processing areas are deficient regarding the system for monitoring environmental conditions",
+      "target_entity": "21 CFR 211.42(c)(10)(iv)",
+      "confidence": 0.87,
+      "evidence": "Aseptic processing areas are deficient regarding the system for monitoring environmental"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3010683157/2023-05-17/OBS1",
+      "target_entity": "Facilities and Equipment System",
+      "confidence": 0.87,
+      "evidence": "Aseptic processing areas are deficient regarding the system for monitoring environmental"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2023-05-17/OBS1",
+      "target_entity": "Environmental Monitoring",
+      "confidence": 0.93,
+      "evidence": "Specifically, your firm has not developed an environmental monitoring plan based upon sound"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2023-05-17/OBS1",
+      "target_entity": "Environmental monitoring program",
+      "confidence": 0.88,
+      "evidence": "Specifically, your firm has not developed an environmental monitoring plan based upon sound"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2023-05-17/OBS1",
+      "target_entity": "Non-viable particle monitoring system",
+      "confidence": 0.85,
+      "evidence": "b) The continuous non-viable particle monitoring system is not turned on in the ISO 5"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3010683157/2023-05-17/OBS1",
+      "target_entity": "ISO 5 laminar airflow workstation",
+      "confidence": 0.9,
+      "evidence": "b) The continuous non-viable particle monitoring system is not turned on in the ISO 5"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3010683157/2023-05-02..2023-05-17",
+      "target_entity": "FEI3010683157/2023-05-17/OBS2",
+      "confidence": 0.98,
+      "evidence": "Aseptic processing areas are deficient regard ing air supply that is filtered through high-"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3010683157/2023-05-17/OBS2",
+      "target_entity": "Aseptic processing areas are deficient regarding air supply filtered through high-efficiency particulate air filters under positive pressure",
+      "confidence": 0.95,
+      "evidence": "Aseptic processing areas are deficient regard ing air supply that is filtered through high-"
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3010683157/2023-05-17/OBS2",
+      "target_entity": "21 CFR 211.42(c)(10)(iii)",
+      "confidence": 0.85,
+      "evidence": "Aseptic processing areas are deficient regard ing air supply that is filtered through high-",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Aseptic processing areas are deficient regarding air supply filtered through high-efficiency particulate air filters under positive pressure",
+      "target_entity": "21 CFR 211.42(c)(10)(iii)",
+      "confidence": 0.85,
+      "evidence": "Aseptic processing areas are deficient regard ing air supply that is filtered through high-"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3010683157/2023-05-17/OBS2",
+      "target_entity": "Facilities and Equipment System",
+      "confidence": 0.85,
+      "evidence": "Aseptic processing areas are deficient regard ing air supply that is filtered through high-"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2023-05-17/OBS2",
+      "target_entity": "HVAC and Pressure Differentials",
+      "confidence": 0.85,
+      "evidence": "a) The last two (2) certification reports dated_\u00ae (4         land [( 6 ) (4) I for the [( 6) (4 )j"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2023-05-17/OBS2",
+      "target_entity": "Smoke Studies and Airflow",
+      "confidence": 0.85,
+      "evidence": "totes, laminar flow hoods, tables, and trash receptacles. A smoke study performed on"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3010683157/2023-05-17/OBS2",
+      "target_entity": "ISO 7 cleanroom",
+      "confidence": 0.93,
+      "evidence": "Specifically, ISO 7 Cleanroom 902 is wher~~;(~ of vials admixing , and filling of syringes,"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3010683157/2023-05-17/OBS2",
+      "target_entity": "ISO 5 laminar airflow workstation",
+      "confidence": 0.92,
+      "evidence": "ISO 5 Laminar Flow Hoods (LFH) located in Room 902 do not include measurement of"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3010683157/2023-05-17/OBS2",
+      "target_entity": "Air return vent",
+      "confidence": 0.88,
+      "evidence": "b) Air return vents in Room 902 are at times blocked by items such as carts contain ing"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3010683157/2023-05-17/OBS2",
+      "target_entity": "Cart",
+      "confidence": 0.85,
+      "evidence": "b) Air return vents in Room 902 are at times blocked by items such as carts contain ing"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3010683157/2023-05-17/OBS2",
+      "target_entity": "Material transfer tote",
+      "confidence": 0.7,
+      "evidence": "totes, laminar flow hoods, tables, and trash receptacles. A smoke study performed on"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2023-05-17/OBS2",
+      "target_entity": "Certification report",
+      "confidence": 0.85,
+      "evidence": "a) The last two (2) certification reports dated_\u00ae (4         land [( 6 ) (4) I for the [( 6) (4 )j"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2023-05-17/OBS2",
+      "target_entity": "Smoke study",
+      "confidence": 0.88,
+      "evidence": "totes, laminar flow hoods, tables, and trash receptacles. A smoke study performed on"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3010683157/2023-05-02..2023-05-17",
+      "target_entity": "FEI3010683157/2023-05-17/OBS3",
+      "confidence": 0.98,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3010683157/2023-05-17/OBS3",
+      "target_entity": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed",
+      "confidence": 0.95,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch"
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3010683157/2023-05-17/OBS3",
+      "target_entity": "21 CFR 211.192",
+      "confidence": 0.85,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch or any of its components to meet any of its specifications whether or not the batch has been already distributed",
+      "target_entity": "21 CFR 211.192",
+      "confidence": 0.85,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3010683157/2023-05-17/OBS3",
+      "target_entity": "Quality System",
+      "confidence": 0.85,
+      "evidence": "There is a failure to thoroughly review any unexplained discrepancy and the failure of a batch"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2023-05-17/OBS3",
+      "target_entity": "Investigations and OOS",
+      "confidence": 0.88,
+      "evidence": "split. In addition, no deviation/investigation was opened to investigate th is issue."
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2023-05-17/OBS3",
+      "target_entity": "Environmental Monitoring",
+      "confidence": 0.8,
+      "evidence": "Specifically, on May 3, 2023, I observed the read ing of environmental monitoring plates from"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3010683157/2023-05-17/OBS3",
+      "target_entity": "ISO 5 laminar airflow workstation",
+      "confidence": 0.9,
+      "evidence": "passive air monitoring in the ISO 5 Laminar Flow Hoods was cracked or split in the middle. On"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2023-05-17/OBS3",
+      "target_entity": "Environmental monitoring release form",
+      "confidence": 0.88,
+      "evidence": "including the employee performing the secondary review of plates, failed to document on Form"
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2023-05-17/OBS3",
+      "target_entity": "Deviation report",
+      "confidence": 0.8,
+      "evidence": "split. In addition, no deviation/investigation was opened to investigate th is issue."
+    },
+    {
+      "relation_type": "INVOLVES_RECORD",
+      "source_entity": "FEI3010683157/2023-05-17/OBS3",
+      "target_entity": "Environmental monitoring program",
+      "confidence": 0.7,
+      "evidence": "Specifically, on May 3, 2023, I observed the read ing of environmental monitoring plates from"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2023-05-17/OBS3",
+      "target_entity": "Fentanyl 2 mcg/mL and Bupivacaine Hydrochloride 0.125% in 0.9% Sodium Chloride",
+      "confidence": 0.88,
+      "evidence": "Fentanyl 2 mcg/ml and Bupivacaine HCI 0.125% in 0.9% Sodium"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Fentanyl 2 mcg/mL and Bupivacaine Hydrochloride 0.125% in 0.9% Sodium Chloride",
+      "confidence": 0.88,
+      "evidence": "Fentanyl 2 mcg/ml and Bupivacaine HCI 0.125% in 0.9% Sodium"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2023-05-17/OBS3",
+      "target_entity": "Fentanyl 10 mcg/mL in 0.9% Sodium Chloride 100 mL bag",
+      "confidence": 0.88,
+      "evidence": "Fentanyl 10 mcg/ml in 0.9% Sodium Chloride 100 ml Bag (1,000"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Fentanyl 10 mcg/mL in 0.9% Sodium Chloride 100 mL bag",
+      "confidence": 0.88,
+      "evidence": "Fentanyl 10 mcg/ml in 0.9% Sodium Chloride 100 ml Bag (1,000"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2023-05-17/OBS3",
+      "target_entity": "Methadone Hydrochloride 10 mg/mL 1 mL fill 3 mL syringe",
+      "confidence": 0.88,
+      "evidence": "of Methadone HCI 1O mg/ml 1 ml fill 3 ml Syringe (1 O mg/1 ml)"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Methadone Hydrochloride 10 mg/mL 1 mL fill 3 mL syringe",
+      "confidence": 0.88,
+      "evidence": "of Methadone HCI 1O mg/ml 1 ml fill 3 ml Syringe (1 O mg/1 ml)"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2023-05-17/OBS3",
+      "target_entity": "Phenylephrine Hydrochloride 40 mcg/mL in 0.9% Sodium Chloride 10 mL fill 12 mL syringe",
+      "confidence": 0.88,
+      "evidence": "I of Phenylephrine HCI 40 mcg/ml in 0.9% Sodium Chloride 10 ml fill"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Phenylephrine Hydrochloride 40 mcg/mL in 0.9% Sodium Chloride 10 mL fill 12 mL syringe",
+      "confidence": 0.88,
+      "evidence": "I of Phenylephrine HCI 40 mcg/ml in 0.9% Sodium Chloride 10 ml fill"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2023-05-17/OBS3",
+      "target_entity": "Fentanyl 10 mcg/mL in 0.9% Sodium Chloride 250 mL bag",
+      "confidence": 0.88,
+      "evidence": "I of Fentanyl 1O mcg/ml in 0.9% Sodium Chloride 250 ml Bag (2,500"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Fentanyl 10 mcg/mL in 0.9% Sodium Chloride 250 mL bag",
+      "confidence": 0.88,
+      "evidence": "I of Fentanyl 1O mcg/ml in 0.9% Sodium Chloride 250 ml Bag (2,500"
+    },
+    {
+      "relation_type": "AFFECTS_PRODUCT",
+      "source_entity": "FEI3010683157/2023-05-17/OBS3",
+      "target_entity": "Lidocaine PF 2% 5 mL fill 6 mL syringe",
+      "confidence": 0.88,
+      "evidence": "lof Lidocaine PF 2% 5 ml fill 6 ml Syringe"
+    },
+    {
+      "relation_type": "MANUFACTURES",
+      "source_entity": "SCA Pharmaceuticals (FEI 3010683157)",
+      "target_entity": "Lidocaine PF 2% 5 mL fill 6 mL syringe",
+      "confidence": 0.88,
+      "evidence": "lof Lidocaine PF 2% 5 ml fill 6 ml Syringe"
+    },
+    {
+      "relation_type": "RECORDS_OBSERVATION",
+      "source_entity": "FEI3010683157/2023-05-02..2023-05-17",
+      "target_entity": "FEI3010683157/2023-05-17/OBS4",
+      "confidence": 0.98,
+      "evidence": "Equipment used in the manufacture, processing, packing or holding of drug products is not of"
+    },
+    {
+      "relation_type": "CITES_STANDARD_TEXT",
+      "source_entity": "FEI3010683157/2023-05-17/OBS4",
+      "target_entity": "Equipment used in the manufacture, processing, packing or holding of drug products is not of appropriate design to facilitate operations for its intended use and cleaning and maintenance",
+      "confidence": 0.95,
+      "evidence": "Equipment used in the manufacture, processing, packing or holding of drug products is not of"
+    },
+    {
+      "relation_type": "CITES",
+      "source_entity": "FEI3010683157/2023-05-17/OBS4",
+      "target_entity": "21 CFR 211.63",
+      "confidence": 0.83,
+      "evidence": "Equipment used in the manufacture, processing, packing or holding of drug products is not of",
+      "attributes": {
+        "basis": "inferred"
+      }
+    },
+    {
+      "relation_type": "MAPS_TO",
+      "source_entity": "Equipment used in the manufacture, processing, packing or holding of drug products is not of appropriate design to facilitate operations for its intended use and cleaning and maintenance",
+      "target_entity": "21 CFR 211.63",
+      "confidence": 0.83,
+      "evidence": "Equipment used in the manufacture, processing, packing or holding of drug products is not of"
+    },
+    {
+      "relation_type": "FALLS_UNDER",
+      "source_entity": "FEI3010683157/2023-05-17/OBS4",
+      "target_entity": "Facilities and Equipment System",
+      "confidence": 0.83,
+      "evidence": "Equipment used in the manufacture, processing, packing or holding of drug products is not of"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2023-05-17/OBS4",
+      "target_entity": "Equipment Qualification",
+      "confidence": 0.8,
+      "evidence": "Equipment used in the manufacture, processing, packing or holding of drug products is not of"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2023-05-17/OBS4",
+      "target_entity": "Facility Maintenance",
+      "confidence": 0.75,
+      "evidence": "May 4, 2023, we observed the epoxy coating peeling and chipping off of the wheel"
+    },
+    {
+      "relation_type": "EXHIBITS_THEME",
+      "source_entity": "FEI3010683157/2023-05-17/OBS4",
+      "target_entity": "Cleaning and Disinfection",
+      "confidence": 0.6,
+      "evidence": "May 4, 2023, we observed the epoxy coating peeling and chipping off of the wheel"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3010683157/2023-05-17/OBS4",
+      "target_entity": "ISO 7 cleanroom",
+      "confidence": 0.92,
+      "evidence": "a) Your firm uses an epoxy coating on several surfaces in the ISO 7 Cleanroom 902"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3010683157/2023-05-17/OBS4",
+      "target_entity": "Cart",
+      "confidence": 0.9,
+      "evidence": "including the wheel covers of carts and the legs of the ISO 5 Laminar Flow Hoods. On"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3010683157/2023-05-17/OBS4",
+      "target_entity": "ISO 5 laminar airflow workstation",
+      "confidence": 0.8,
+      "evidence": "including the wheel covers of carts and the legs of the ISO 5 Laminar Flow Hoods. On"
+    },
+    {
+      "relation_type": "OBSERVED_AT",
+      "source_entity": "FEI3010683157/2023-05-17/OBS4",
+      "target_entity": "Wire shelving unit",
+      "confidence": 0.88,
+      "evidence": "c) Your fi rm uses wire shelving units coated in a green epoxy finish in several cleanrooms,"
+    }
+  ],
+  "cost_usd": 0,
+  "model_used": "claude-subagent",
+  "domain_name": "fda-483",
+  "chunk_size": 0,
+  "extracted_at": "2026-12-01T22:21:20.463206+00:00",
+  "error": null
+}

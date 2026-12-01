@@ -1,0 +1,20 @@
+# Per-domain crosswalk extraction spec for fda-483.
+#
+# Joins 483 graphs to fda-product-labels and pharmacovigilance graphs on the
+# central `drug` axis (normalization, including salt stripping such as
+# "fentanyl hydrochloride" -> fentanyl, lives in ../../crosswalks/pharma.yaml).
+#
+# Not declared: an establishment / FEI axis. crosswalks/pharma.yaml has none,
+# and adding one is a core change (see the domain README).
+axes:
+  drug:
+    entity_types: [PRODUCT]
+    sources:
+      - from: attribute
+        key: generic_name
+      - from: name
+
+# No relation edges: 483 PRODUCT nodes carry no drug-to-event or
+# drug-to-indication relations. The 483 graph joins as the "site findings"
+# side of a drug-axis join.
+edges: []

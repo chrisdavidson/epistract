@@ -1,0 +1,28 @@
+{
+  "total": 4,
+  "passed": 4,
+  "recovered": 0,
+  "unrecoverable": 0,
+  "pass_rate": 1.0,
+  "fail_threshold": 0.95,
+  "above_threshold": true,
+  "generated_at": "2026-12-01T18:10:17.035457+00:00",
+  "actions": [
+    {
+      "file": "483_fei10000115571_2024_07_26_baxter_pharmaceutical_solutions_llc_195577.json",
+      "action": "passed"
+    },
+    {
+      "file": "483_fei1416980_2025_11_25_baxter_healthcare_corporation_195554.json",
+      "action": "passed"
+    },
+    {
+      "file": "483_fei3002806419_2024_08_27_baxter_oncology_gmbh_189489.json",
+      "action": "passed"
+    },
+    {
+      "file": "483_fei3015144909_2026_09_08_staq_pharma_inc_196834.json",
+      "action": "passed"
+    }
+  ]
+}
