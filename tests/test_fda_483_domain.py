@@ -499,9 +499,47 @@ def test_reference_corpus_rebuild_meets_floors(tmp_path):
     assert claims["summary"]["cross_site_patterns"] >= floors["cross_site_patterns"]
     assert claims["summary"]["observations"] == floors["observations"]
 
+    # Inspection chains (Juno, SCA Little Rock, SCA 3013736415).
+    chains = expected["chains"]
+    found = claims["super_domain"]["custom_findings"]
+    timelines = {f["fei"]: f for f in found["escalation_chain"]}
+    for fei, n in chains["inspections_per_fei"].items():
+        assert timelines[fei]["form_483_count"] == n, fei  # the amendment is not a 6th inspection
+    amended = chains["amended_483"]
+    entry = next(t for t in timelines["3013736415"]["timeline"] if t["document"] == amended["document"])
+    assert entry["doc_type"] == "amended_483" and entry["date"] == amended["amends_issue_date"]
+    for doc_id in chains["record_date_not_issue_date"]:
+        fei = expected["documents"][doc_id]["fei"]
+        entry = next(t for t in timelines[fei]["timeline"] if t["document"] == doc_id)
+        assert entry["date"] == expected["documents"][doc_id]["issue_date"], doc_id  # not the FOIA date
+
+    timeliness = {f["fei"]: f for f in found["response_timeliness"]}
+    for fei, days in chains["response_timeliness_business_days"].items():
+        assert timeliness[fei]["business_days"] == days, fei
+        assert timeliness[fei]["responded"] == chains["response_letter_dates"][fei], fei
+        assert timeliness[fei]["type"] == "timely_response", fei
+
+    disputed = {f["observation"] for f in found["response_coverage"] if f["type"] == "disputed"}
+    for fei, nums in chains["disputed_observations"].items():
+        mine = {o.rsplit("/", 1)[1] for o in disputed if o.startswith(f"FEI{fei}/")}
+        assert mine == set(nums), fei
+    assert not [f for f in found["response_coverage"] if f["type"] == "unaddressed"]
+
+    stated = [f for f in found["repeat_observations"] if f["type"] == "stated_repeat"]
+    assert [f["observations"] for f in stated] == [[chains["stated_repeat"]]]
+
+    cross = [f for f in found["cross_site_pattern"] if f["parent"] == "sca"]
+    recurring_themes = {t for f in cross if f["strength"] == "recurring" for t in f["themes"]}
+    assert set(chains["repeat_themes_both_sca_sites"]) <= recurring_themes
+    assert {f["procedure"] for f in cross if f["strength"] == "shared_procedure"} == set(chains["shared_procedures"])
+
+    # One ESTABLISHMENT per FEI, whatever the printed firm name that year.
+    feis = [str(n["attributes"].get("fei")) for n in by_type["ESTABLISHMENT"]]
+    assert len(feis) == len(set(feis))
+
 
 # ---------------------------------------------------------------------------
-# Regressions found by the Juno / SCA chain corpus (tests/corpora/11_fda_483_chains)
+# Regressions found by the Juno / SCA inspection chains in tests/corpora/10_fda_483
 # ---------------------------------------------------------------------------
 
 JUNO_483 = "483_fei3011834594_2020_10_16_juno_therapeutics_inc_144142"
@@ -637,50 +675,6 @@ def test_validation_flags_establishment_split(tmp_path):
     report = val.run_validation(tmp_path)
     splits = [i for i in report["issues"] if i["check"] == "establishment_split"]
     assert len(splits) == 1 and splits[0]["level"] == "error"
-
-
-CHAINS = ROOT / "tests" / "corpora" / "11_fda_483_chains"
-
-
-def test_chain_corpus_rebuild_scores_against_blind_gold(tmp_path):
-    """Juno + SCA chains (16 real documents) rebuilt offline and scored against
-    gold labels written from the source text without the domain prompt."""
-    pytest.importorskip("sift_kg")
-    import importlib.util
-    import shutil
-
-    from core.run_sift import cmd_build
-
-    out = tmp_path / "out"
-    shutil.copytree(CHAINS / "output" / "extractions", out / "extractions")
-    shutil.copytree(CHAINS / "output" / "ingested", out / "ingested")
-    cmd_build(str(out), "fda-483")
-    analyze_epistemic(out, domain_name="fda-483", narrate=False)
-
-    spec = importlib.util.spec_from_file_location("chain_score", CHAINS / "score.py")
-    scorer = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(scorer)
-    r = scorer.score(out)
-    t = r["totals"]
-
-    assert t["obs_found"] == t["obs_gold"] == 67 and t["obs_extra"] == 0
-    assert t["timeliness_match"] == t["timeliness_gold"] == 3
-    assert t["repeat_found_strong"] == t["repeat_gold_strong"]
-    assert t["repeat_found"] >= 0.95 * t["repeat_gold"]
-    assert t["resp_addressed_match"] == t["resp_gold"]
-    assert t["resp_disputed_match"] >= 0.9 * t["resp_gold"]
-    assert t["eir_obs_linked"] == t["eir_obs_gold"]
-    assert t["qs_match"] >= 0.75 * t["qs_gold"]
-    assert t["theme_tp"] >= 0.8 * t["theme_gold"]
-    assert t["fallback_relations"] == 0 and t["negative_status"] == 0
-    assert all(c["establishment_nodes"] == 1 for c in r["chains"].values())
-    # Cross-site: every theme the blind readers called a repeat at both SCA
-    # sites is a "recurring" finding; the shared corporate SOPs are linked.
-    assert t["cross_expected"] == 5 and t["cross_expected_found"] == 5
-    assert t["cross_procedure"] >= 2
-    assert t["cross_total"] <= 25
-    report = json.loads((out / "validation_report.json").read_text())
-    assert report["errors"] == 0, report["issues"]
 
 
 def _sister_sites(lr_dates, ct_dates, theme_name="Environmental Monitoring", evidence="x"):

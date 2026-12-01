@@ -1,34 +1,206 @@
 {
   "domain": "fda-483",
-  "note": "Gold structure for the 4 cleaned 483s (hand-checked against the PDFs' observation blocks) plus regression floors for a rebuild from the checked-in extractions. Not yet a recall gold set: per-observation CFR and product labels are still to do (build plan §5).",
+  "note": "Expected structure for 20 FDA inspection records: 4 single 483s (STAQ, three Baxter sites) and three inspection chains (Juno Therapeutics 483 + EIR + response; SCA Pharmaceuticals Little Rock 2014-2025 + response; SCA FEI 3013736415 2018-2026 with an Amended 483 + response). Observation counts, issue dates, response dates, repeat and cross-site expectations were labelled by hand from the source text, independently of the extractions. For responses and the EIR, 'observations' is the number of 483 observations the document addresses, keyed to the 483's issue date.",
   "documents": {
     "483_fei3015144909_2026_09_08_staq_pharma_inc_196834": {
-      "fei": "3015144909", "firm": "STAQ Pharma, Inc.", "issue_date": "2026-09-08",
-      "inspection": ["2026-08-24", "2026-09-08"], "observations": 3,
-      "lots": ["Lot 26166677A", "Lot 26102671A"]
+      "fei": "3015144909",
+      "firm": "STAQ Pharma, Inc.",
+      "issue_date": "2026-09-08",
+      "inspection": [
+        "2026-08-24",
+        "2026-09-08"
+      ],
+      "observations": 3,
+      "lots": [
+        "Lot 26166677A",
+        "Lot 26102671A"
+      ]
     },
     "483_fei10000115571_2024_07_26_baxter_pharmaceutical_solutions_llc_195577": {
-      "fei": "10000115571", "firm": "Baxter Pharmaceutical Solutions LLC", "issue_date": "2024-07-26",
-      "observations": 1, "note": "page truncated mid-observation; printed FEI OCRs as 1000115571"
+      "fei": "10000115571",
+      "firm": "Baxter Pharmaceutical Solutions LLC",
+      "issue_date": "2024-07-26",
+      "observations": 1,
+      "note": "page truncated mid-observation; printed FEI OCRs as 1000115571"
     },
     "483_fei1416980_2025_11_25_baxter_healthcare_corporation_195554": {
-      "fei": "1416980", "firm": "Baxter Healthcare Corporation", "issue_date": "2025-11-25",
+      "fei": "1416980",
+      "firm": "Baxter Healthcare Corporation",
+      "issue_date": "2025-11-25",
       "observations": 5
     },
     "483_fei3002806419_2024_08_27_baxter_oncology_gmbh_189489": {
-      "fei": "3002806419", "firm": "Baxter Oncology GmbH", "issue_date": "2024-08-27",
-      "inspection": ["2024-08-19", "2024-08-27"], "observations": 6,
+      "fei": "3002806419",
+      "firm": "Baxter Oncology GmbH",
+      "issue_date": "2024-08-27",
+      "inspection": [
+        "2024-08-19",
+        "2024-08-27"
+      ],
+      "observations": 6,
       "note": "OCR splits the Observation 6 marker across two lines; heavy redaction noise"
+    },
+    "483_fei3011834594_2020_10_16_juno_therapeutics_inc_144142": {
+      "fei": "3011834594",
+      "issue_date": "2020-10-16",
+      "observations": 6,
+      "record_type": "483"
+    },
+    "483r_fei3011834594_2021_01_06_juno_therapeutics_inc_145363": {
+      "fei": "3011834594",
+      "issue_date": "2020-10-16",
+      "observations": 6,
+      "record_type": "483 Response"
+    },
+    "eir_fei3011834594_2020_10_16_juno_therapeutics_inc_147869": {
+      "fei": "3011834594",
+      "issue_date": "2020-10-16",
+      "observations": 6,
+      "record_type": "EIR"
+    },
+    "483_fei3013736415_2018_04_09_sca_pharmaceuticals_llc_112499": {
+      "fei": "3013736415",
+      "issue_date": "2018-03-05",
+      "observations": 11,
+      "record_type": "483"
+    },
+    "483_fei3013736415_2018_10_24_sca_pharmaceuticals_llc_112089": {
+      "fei": "3013736415",
+      "issue_date": "2018-03-05",
+      "observations": 11,
+      "record_type": "Amended 483"
+    },
+    "483_fei3013736415_2019_11_19_sca_pharmaceuticals_134901": {
+      "fei": "3013736415",
+      "issue_date": "2019-11-19",
+      "observations": 2,
+      "record_type": "483"
+    },
+    "483_fei3013736415_2023_10_20_sca_pharmaceuticals_llc_174927": {
+      "fei": "3013736415",
+      "issue_date": "2023-10-20",
+      "observations": 10,
+      "record_type": "483"
+    },
+    "483_fei3013736415_2024_12_20_sca_pharmaceuticals_llc_185240": {
+      "fei": "3013736415",
+      "issue_date": "2024-12-20",
+      "observations": 7,
+      "record_type": "483"
+    },
+    "483_fei3013736415_2026_03_13_sca_pharmaceuticals_llc_192262": {
+      "fei": "3013736415",
+      "issue_date": "2026-03-13",
+      "observations": 3,
+      "record_type": "483"
+    },
+    "483r_fei3013736415_2023_11_10_sca_pharmaceuticals_llc_174928": {
+      "fei": "3013736415",
+      "issue_date": "2023-10-20",
+      "observations": 10,
+      "record_type": "483 Response"
+    },
+    "483_fei3010683157_2015_07_10_sca_pharmaceuticals_llc_88411": {
+      "fei": "3010683157",
+      "issue_date": "2014-04-01",
+      "observations": 8,
+      "record_type": "483"
+    },
+    "483_fei3010683157_2018_01_08_sca_pharmaceuticals_llc_109984": {
+      "fei": "3010683157",
+      "issue_date": "2017-09-29",
+      "observations": 6,
+      "record_type": "483"
+    },
+    "483_fei3010683157_2019_11_07_sca_pharmaceuticals_inc_133949": {
+      "fei": "3010683157",
+      "issue_date": "2019-11-07",
+      "observations": 6,
+      "record_type": "483"
+    },
+    "483_fei3010683157_2023_05_17_sca_pharmaceuticals_170293": {
+      "fei": "3010683157",
+      "issue_date": "2023-05-17",
+      "observations": 4,
+      "record_type": "483"
+    },
+    "483_fei3010683157_2025_10_30_sca_pharmaceuticals_inc_190196": {
+      "fei": "3010683157",
+      "issue_date": "2025-10-30",
+      "observations": 4,
+      "record_type": "483"
+    },
+    "483r_fei3010683157_2025_11_21_sca_pharmaceuticals_llc_193693": {
+      "fei": "3010683157",
+      "issue_date": "2025-10-30",
+      "observations": 4,
+      "record_type": "483 Response"
     }
   },
   "floors": {
-    "nodes": 110,
-    "edges": 280,
-    "observations": 15,
-    "establishments": 4,
-    "inspections": 4,
-    "cross_site_patterns": 3,
-    "max_fallback_ratio": 0.10,
+    "nodes": 700,
+    "edges": 2700,
+    "observations": 82,
+    "establishments": 7,
+    "inspections": 15,
+    "cross_site_patterns": 20,
+    "max_fallback_ratio": 0.1,
     "validation_errors": 0
+  },
+  "chains": {
+    "inspections_per_fei": {
+      "3010683157": 5,
+      "3013736415": 5,
+      "3011834594": 1
+    },
+    "response_timeliness_business_days": {
+      "3010683157": 15,
+      "3013736415": 14,
+      "3011834594": 14
+    },
+    "response_letter_dates": {
+      "3010683157": "2025-11-21",
+      "3013736415": "2023-11-10",
+      "3011834594": "2020-11-05"
+    },
+    "amended_483": {
+      "document": "483_fei3013736415_2018_10_24_sca_pharmaceuticals_llc_112089",
+      "amends_issue_date": "2018-03-05"
+    },
+    "record_date_not_issue_date": [
+      "483_fei3010683157_2015_07_10_sca_pharmaceuticals_llc_88411",
+      "483_fei3010683157_2018_01_08_sca_pharmaceuticals_llc_109984",
+      "483_fei3013736415_2018_04_09_sca_pharmaceuticals_llc_112499"
+    ],
+    "repeat_themes_both_sca_sites": [
+      "Aseptic Practice",
+      "Cleaning and Disinfection",
+      "Environmental Monitoring",
+      "Investigations and OOS",
+      "Smoke Studies and Airflow"
+    ],
+    "shared_procedures": [
+      "ILP-001",
+      "LAB-007"
+    ],
+    "stated_repeat": "FEI3013736415/2024-12-20/OBS1",
+    "disputed_observations": {
+      "3010683157": [
+        "OBS1",
+        "OBS2",
+        "OBS3",
+        "OBS4"
+      ],
+      "3013736415": [
+        "OBS1",
+        "OBS3",
+        "OBS4",
+        "OBS6"
+      ],
+      "3011834594": [
+        "OBS1",
+        "OBS2"
+      ]
+    }
   }
 }

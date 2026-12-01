@@ -74,15 +74,16 @@ claude --plugin-dir ~/Projects/epistract-fda483
 
 ## Tested on
 
-- `tests/corpora/10_fda_483`: 4 single 483s (STAQ Pharma, three Baxter sites);
-  structural floors in `expected.json`. Scenario S10.
-- `tests/corpora/11_fda_483_chains`: 16 real records in three inspection chains
-  (Juno Therapeutics 483 + EIR + response; SCA Pharmaceuticals Little Rock
-  2014–2025 + response; SCA's second site 2018–2026 with an Amended 483 and a
-  response), scored by `score.py` against blind gold labels in `gold/`:
-  67/67 observations, 26/26 repeat findings, 3/3 response timeliness to the day,
-  5/5 gold cross-site themes graded recurring, two shared corporate SOPs found,
-  20/20 response observations answered and disputed correctly. Scenario S11.
+`tests/corpora/10_fda_483` (scenario S10): 20 real records from the FDA reading
+room. Four single 483s (STAQ Pharma, three Baxter sites) and three inspection
+chains: Juno Therapeutics (483, EIR, response), SCA Pharmaceuticals Little Rock
+(five 483s 2014–2025 and a response) and SCA's second site (five inspections
+2018–2026 including an Amended 483, and a response). `expected.json` holds the
+hand-labelled structure the regression test checks: per-document observation
+counts and keys, inspections per site, response dates and business-day
+timeliness, disputes, repeat themes shared by the SCA sites and their shared
+corporate SOPs. Against blind hand labels: 67/67 chain observations, 26/26
+repeat findings, 3/3 response timeliness to the day.
 
 ## Known gaps (v0.2)
 
